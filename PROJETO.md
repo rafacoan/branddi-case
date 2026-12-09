@@ -15,7 +15,7 @@ Legenda usada em todo o documento:
 1. **A equipe 7 + 7 não se sustenta.** O N2 já é gargalo hoje (faltam 30 casos/semana) e, com 7 pessoas, fica
    negativo mesmo no melhor cenário. O N1 com 7 só fecha se os 5 min por ação se confirmarem. [CÁLCULO]
 2. **Agora:** remanejar 2 analistas do N1 para o N2 (N1 = 10, N2 = 11), sem cortes. Isso estanca a fila do N2
-   e elimina o excesso em cerca de 2 semanas. [CÁLCULO]
+   desde a 1ª semana e elimina o excesso em ~5 semanas, já contando a curva de aprendizado. [CÁLCULO]
 3. **Condicionado ao piloto:** reduzir o N1 gradualmente até 7, e só depois de 4 semanas seguidas com tempo medido,
    SLA e qualidade dentro da meta.
 4. **Não faria sem nova evidência:** reduzir o N2. Com +20% de demanda, o N2 precisa de 11 pessoas mesmo com o
@@ -65,7 +65,8 @@ Fila (12 semanas, `saidas/capacidade.md`):
 | Janela de redução | 4 semanas (15 casos/sem extras) | 4 semanas (24 casos/sem extras) | Curta o bastante para estabilizar antes do crescimento; longa o bastante para não exigir hora extra. |
 | Utilização-alvo | ≤ 85% | ≤ 85% | Os 65% já descontam perdas, mas não a variação semanal de demanda. 15% de folga é o que segura 90% no SLA em semanas de pico. |
 
-A espera é estimada como fila ÷ capacidade (FIFO). É aproximação: no piloto, a medição real é a idade dos casos na fila.
+A espera é estimada como fila ÷ capacidade (FIFO). É uma **média**, útil para dimensionar. O compromisso de 90% no SLA depende
+da cauda (P90), por isso o indicador de fila mede idade média **e P90**, e a folga de 15% existe para segurar essa cauda.
 
 ### 1.4 Pessoas necessárias (+20%, excesso de fila eliminado em 4 semanas)
 
@@ -91,9 +92,21 @@ A espera é estimada como fila ÷ capacidade (FIFO). É aproximação: no piloto
 | Momento | N1 | N2 | Total | Condição |
 |---|---|---|---|---|
 | Hoje | 12 | 9 | 21 | N2 acumulando fila |
-| **Agora (semana 1)** | **10** | **11** | 21 | 2 analistas de N1 treinados para N2. N1 a 83% de utilização; N2 a 88% (acima da folga-alvo, aceitável na transição) e zera o excesso em ~2 semanas. |
+| **Agora (semana 1)** | **10** | **11** | 21 | 2 analistas de N1 treinados para N2. N1 a 83% de utilização; N2 a 88% (acima da folga-alvo, aceitável na transição). Excesso de fila zerado em ~2 semanas com produtividade plena, ~5 semanas com a rampa (1.6a). |
 | Após piloto confirmado (≥ 4 semanas) | 7 a 8 | 11 | 18 a 19 | Tempo medido de N1 ≤ 5,5 min, SLA ≥ 90%, qualidade ≥ 97%, sem hora extra. |
 | Proposta preliminar | 7 | 7 | 14 | **Não recomendada**: N2 inviável em qualquer cenário. |
+
+### 1.6a Curva de aprendizado de quem vai do N1 para o N2
+
+Quem chega ao N2 não rende 100% na largada. Premissa conservadora: 50% nas 4 primeiras semanas [HIPÓTESE].
+
+| Semanas | Pessoas efetivas no N2 | Capacidade (12 min) | Saldo | Fila no fim do período |
+|---|---|---|---|---|
+| 1 a 4 | 9 + 2 × 50% = 10 | 433,3 | +13,3 | 180 → 126,7 |
+| 5 em diante | 11 | 476,7 | +56,7 | 70 na 5ª (abaixo da fila-alvo de 84); zera na 7ª |
+
+Nenhuma hora extra é necessária: a fila para de crescer na 1ª semana. Verificado em `test_rampa_dos_remanejados_para_o_n2`. [CÁLCULO]
+No N1, a saída é imediata: 10 pessoas no tempo atual dão 83% de utilização. Com 9 seriam 92%, sem folga para pico.
 
 Teste de estresse (`saidas/capacidade_estresse_pico.md`, +15% nas semanas 3, 7 e 11): com 10/11 e tempos atuais,
 o N2 absorve os picos: a fila nas semanas de pico não passa de 73 casos (0,8 dia útil). [CÁLCULO]
@@ -212,6 +225,10 @@ os dados (tempo, motivos, conflitos) que o piloto precisa e é de baixo risco, p
 - **Fases:** semana 1 em *shadow* (a IA sugere, a pessoa tria sem ver a sugestão, comparamos); semanas 2 a 4 em modo
   assistido (a pessoa vê a sugestão e confirma, corrige ou rejeita).
 - **Grupo de comparação:** os demais analistas, no fluxo atual, no mesmo período.
+- **Tamanho da amostra:** com zero erro em n casos, o erro real pode chegar a ≈ 3/n (regra de três, 95% de confiança).
+  Na amostra do protótipo, 0 erro em 23 automáticos ainda admite até 13% de erro. Para afirmar ≤ 3% são precisos
+  ~100 automáticos sem erro. O squad piloto recebe ~200 casos/semana (3 de 12 analistas), ~135 automáticos:
+  **uma semana de shadow já dá a amostra.**
 
 ### 4.2 Plano de 30 dias
 
@@ -235,7 +252,7 @@ automático, conformidade < 97% por 2 semanas, ou SLA < 90% por 2 semanas atribu
 | # | Indicador | Cálculo | Fonte | Frequência | Decisão apoiada |
 |---|---|---|---|---|---|
 | 1 | Produtividade por nível | casos concluídos ÷ horas de execução apontadas, e min por ação medido | Sistema próprio + apontamento | Semanal | Confirmar ou não o tempo projetado; base para qualquer redução |
-| 2 | Saldo e idade da fila | concluídos − entradas; idade média e P90 em dias úteis | Sistema próprio | Diária | Remanejar entre N1 e N2; acionar reforço |
+| 2 | Saldo e idade da fila | concluídos − entradas; idade média e **P90** em dias úteis | Sistema próprio | Diária | Remanejar entre N1 e N2; acionar reforço |
 | 3 | % no SLA | concluídos no prazo ÷ concluídos (N1: 2 d.u.; N2: 5 d.u.) | Sistema próprio | Semanal | Pausar redução se < 90% |
 | 4 | Conformidade de qualidade | itens conformes ÷ itens auditados; inclui % de erro nos automáticos | Auditoria amostral (10%) | Semanal | Interromper automação se < 97% |
 | 5 | Esforço humano residual | % de casos com revisão humana + min humanos por caso + devolução N2 → N1 | Log de decisões (`decisoes.jsonl`) | Semanal | Saber se o ganho é real ou se o trabalho mudou de lugar |
@@ -292,5 +309,5 @@ da seção 4.4.
 | Tipo | O que é |
 |---|---|
 | **Cálculo teórico** | Capacidades, saldos, filas e pessoas necessárias (seção 1), verificados por `tests/test_capacidade.py`. |
-| **Resultado do protótipo** | Em 34 casos fictícios: 0 erros nos 23 automáticos, 94% de acerto da sugestão antes da revisão, toques humanos de 34 para 10, 4 de 4 inválidos devolvidos (`TESTES.md`). |
+| **Resultado do protótipo** | Em 34 casos fictícios: 0 erros nos 23 automáticos, 94% de acerto da sugestão antes da revisão, toques humanos de 34 para 10, 4 de 4 inválidos devolvidos (`TESTES.md`). Pela regra de três, isso ainda admite até 13% de erro: prova o funcionamento, não a meta de 97%. |
 | **Hipótese para produção** | Tempos por atividade da seção 2, ganho de 3,5 min por caso com M1, 12 → 9 min no N2 com M2, proporção de inválidos e de casos em revisão na operação real. |

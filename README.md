@@ -30,7 +30,7 @@ src/llm.py                 provedores de IA: simulado (padrão), anthropic (opci
 src/medicao.py             comparação antes/depois com critérios fixados antes do teste
 src/dados_ficticios.py     gera dados/casos_amostra.csv (34) e dados/casos_volume.csv (960)
 dados/revisao_exemplo.csv  decisões humanas de exemplo (confirmar/corrigir)
-tests/                     25 testes automatizados
+tests/                     27 testes automatizados
 saidas/                    evidências de execução (relatórios, sugestões, log, exportação, medição)
 ```
 
@@ -64,7 +64,7 @@ python -m src.simulador --equipe N1=10,N2=11 --pico 0.15     # estresse: +15% na
 # 2. Triagem da amostra -> revisão humana -> exportação para o sistema (simulado)
 python -m src.triagem sugerir
 python -m src.triagem revisar --decisoes dados/revisao_exemplo.csv    # ou: --interativo
-python -m src.triagem exportar                                        # rode 2x: não duplica
+python -m src.triagem exportar                                        # rode 2x: não duplica (1 registro por caso)
 
 # 3. Comparação antes/depois e testes
 python -m src.medicao

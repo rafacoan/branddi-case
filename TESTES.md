@@ -1,6 +1,6 @@
 # TESTES
 
-Tudo aqui é reproduzível com `python -m pytest -q` (25 testes) e com os comandos indicados.
+Tudo aqui é reproduzível com `python -m pytest -q` (27 testes) e com os comandos indicados.
 Evidências de execução em `saidas/` (inclui `saidas/pytest.txt`).
 
 ## 1. Critérios definidos antes dos testes
@@ -32,6 +32,7 @@ Provedor de IA: `simulado` (palavras-chave, sem rede). Amostra: `dados/casos_amo
 | 4c | Componente indisponível ou resposta fora do contrato | IA com timeout; IA devolvendo JSON inválido | Nenhum `AUTO_*`; regras obrigatórias continuam valendo (C017 → N2) | 30 `REVISAO` + 4 `DEVOLVER`; C017 sugerido N2 | `test_4c_*` ✅ |
 | 5 | Maior volume | 960 casos (`dados/casos_volume.csv`, uma semana de N1 com +20%) | Processa em < 5 s; zero erro nos automáticos; exportar 2× não duplica | 0,02 s; 0 erros; 2ª exportação insere 0 | `test_5_*` ✅ |
 | 6 | Kill switch | `--sem-automacao` | Zero `AUTO_*`, sugestão visível, 1 linha de log por caso | Conforme | `test_6_*` ✅ |
+| 7 | Reprocessar com nova versão de regra | Exportar v1 e depois v2 dos mesmos casos | Nenhum registro novo; registros atualizados com o estado anterior em `historico` | 0 inseridos, 27 atualizados, 1 registro por caso | `test_7_*` ✅ |
 
 Saídas de cada cenário: `saidas/` (amostra), `saidas/volume/`, `saidas/teste_ia_indisponivel/`, `saidas/teste_kill_switch/`.
 
@@ -63,6 +64,10 @@ Comando: `python -m src.medicao` (resultado em `saidas/medicao/`).
 
 Veredito pelos critérios: **sucesso na amostra → seguir para piloto controlado.**
 
+**Por que isso não prova os 97%:** com zero erro em n casos, o limite superior do erro (95% de confiança) é ≈ 3/n
+(regra de três). Com 23 automáticos, o erro real ainda pode chegar a ~13%. Para afirmar ≤ 3% são precisos ~100
+automáticos sem erro, o que o squad piloto atinge em cerca de uma semana de shadow (PROJETO.md, 4.1).
+
 ### Tempo
 
 Ainda **não medido**. O protótipo tem dois modos cronometrados para medir com os mesmos casos:
@@ -79,6 +84,8 @@ Mesmo medido, será 1 pessoa e uma amostra pequena: serve para comparar, não pa
 | Aviso "IA sugere N1, regra mantém N2" mandava casos à revisão sem necessidade | Virou aviso não bloqueante; a regra obrigatória decide | Revisões na amostra caíram para 7; `test_4c` |
 | Exportação contava casos devolvidos como "pendentes de revisão" | Destino final gravado já na triagem para `AUTO_*` e `DEVOLVER` | Exportar antes e depois da revisão: 27 + 7 = 34, sem duplicar |
 | Ganho do protótipo aplicado às 1,8 ações do caso (contagem dupla) | Ganho da triagem só na ação 1 | PROJETO.md seção 2: 7,1 min/ação com M1, não 5 |
+| Chave de idempotência usava caso + versão da regra: reprocessar com regra nova duplicaria o caso no sistema | Chave só pelo caso; versão vira atributo; mudança atualiza o registro e guarda histórico | `test_7_*` |
+| Remanejamento supunha produtividade plena desde a 1ª semana | Rampa de 50% nas 4 primeiras semanas | `test_rampa_dos_remanejados_para_o_n2`: excesso zera em ~5 semanas, não 2 |
 
 **Limites conhecidos:**
 1. A IA da demonstração é **simulada** (palavras-chave). O modo com LLM real (`--provedor anthropic`) está implementado,

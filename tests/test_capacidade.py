@@ -59,3 +59,15 @@ def test_desvio_n2_nao_conta_ganho_duas_vezes():
     k2 = ("N2", "atual (12 min)", 1.0)
     assert com[k1]["acoes_por_caso"] > sem[k1]["acoes_por_caso"]
     assert com[k2]["casos_semana"] < sem[k2]["casos_semana"]
+
+
+def test_rampa_dos_remanejados_para_o_n2():
+    """2 analistas vindos do N1 rendem 50% nas 4 primeiras semanas (9 + 1 efetivo), depois 100% (11)."""
+    n = P["niveis"]["N2"]
+    cap_rampa = capacidade_casos(10, n["acoes_por_caso"], n["min_por_acao_atual"], MD)
+    cap_cheia = capacidade_casos(11, n["acoes_por_caso"], n["min_por_acao_atual"], MD)
+    f1 = simular_fila(cap_rampa, [420] * 4, n["fila_inicial"])
+    f2 = simular_fila(cap_cheia, [420] * 4, f1[-1]["fila_fim"])
+    assert cap_rampa == pytest.approx(433.3, abs=0.05)
+    assert f1[-1]["fila_fim"] == pytest.approx(126.7, abs=0.1)          # fila para de crescer e cai
+    assert f2[0]["fila_fim"] <= 84                                       # na 5ª semana abaixo da fila-alvo

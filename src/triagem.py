@@ -276,33 +276,43 @@ def triagem_manual(casos: list[dict], entrada=input, pasta: Path = SAIDAS) -> li
 
 
 # ---------------------------------------------------------------- integração (simulada)
-def chave(caso_id: str, versao: str) -> str:
-    return hashlib.sha256(f"{caso_id}|{versao}".encode()).hexdigest()[:16]
+def chave(caso_id: str) -> str:
+    """Chave de idempotência = o caso. A versão da regra é atributo, não identidade."""
+    return hashlib.sha256(caso_id.encode()).hexdigest()[:16]
 
 
 def exportar(sug: list[dict], destino: Path) -> dict:
-    """Upsert idempotente no 'sistema próprio' (simulado por um JSON). Rodar duas vezes não duplica."""
+    """Upsert idempotente no 'sistema próprio' (simulado por um JSON).
+    Mesmo caso e mesmo conteúdo: ignora. Mesmo caso com fila ou versão de regra diferente: atualiza o registro
+    e guarda o estado anterior em 'historico'. Nunca cria um segundo registro para o mesmo caso."""
     atual = json.loads(destino.read_text(encoding="utf-8")) if destino.exists() else []
-    existentes = {r["chave_idempotencia"] for r in atual}
-    novos, ignorados, pendentes = 0, 0, 0
+    por_chave = {r["chave_idempotencia"]: r for r in atual}
+    novos = atualizados = ignorados = pendentes = 0
     for s in sug:
         final = s.get("destino_final")
         if not final:
             pendentes += 1
             continue
-        k = chave(s["caso_id"], s["versao_regras"])
-        if k in existentes:
+        k = chave(s["caso_id"])
+        reg = {"chave_idempotencia": k, "caso_id": s["caso_id"], "fila": final,
+               "playbook": s.get("playbook"), "prioridade": s.get("prioridade"),
+               "motivos": s.get("motivos"), "pacote_passagem": s.get("pacote_passagem"),
+               "versao_regras": s["versao_regras"], "decisao": s.get("decisao_humana", "automatica"),
+               "revisor": s.get("revisor", ""), "exportado_em": agora(), "historico": []}
+        ant = por_chave.get(k)
+        if ant is None:
+            atual.append(reg)
+            por_chave[k] = reg
+            novos += 1
+        elif (ant["fila"], ant["versao_regras"]) == (final, s["versao_regras"]):
             ignorados += 1
-            continue
-        atual.append({"chave_idempotencia": k, "caso_id": s["caso_id"], "fila": final,
-                      "playbook": s.get("playbook"), "prioridade": s.get("prioridade"),
-                      "motivos": s.get("motivos"), "pacote_passagem": s.get("pacote_passagem"),
-                      "origem": f"triagem_{s['versao_regras']}", "decisao": s.get("decisao_humana", "automatica"),
-                      "revisor": s.get("revisor", ""), "exportado_em": agora()})
-        existentes.add(k)
-        novos += 1
+        else:
+            hist = ant.get("historico", []) + [{x: ant[x] for x in ("fila", "versao_regras", "decisao", "exportado_em")}]
+            ant.update(reg, historico=hist)
+            atualizados += 1
     destino.write_text(json.dumps(atual, ensure_ascii=False, indent=2), encoding="utf-8")
-    res = {"inseridos": novos, "ja_existentes": ignorados, "pendentes_revisao": pendentes, "total": len(atual)}
+    res = {"inseridos": novos, "atualizados": atualizados, "ja_existentes": ignorados,
+           "pendentes_revisao": pendentes, "total": len(atual)}
     registrar({"evento": "EXPORTACAO", **res}, destino.parent / "decisoes.jsonl")
     print("exportação:", res)
     return res

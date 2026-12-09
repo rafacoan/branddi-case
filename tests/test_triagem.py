@@ -82,3 +82,16 @@ def test_6_kill_switch_desliga_automacao_sem_perder_historico(tmp_path):
     assert all(s["destino_sugerido"] for s in out)                      # sugestão continua visível
     linhas = (tmp_path / "decisoes.jsonl").read_text(encoding="utf-8").splitlines()
     assert len(linhas) == len(out)
+
+
+def test_7_nova_versao_de_regra_atualiza_sem_duplicar(tmp_path):
+    out = [triar(c, SIM, CFG) for c in CASOS.values()]
+    destino = tmp_path / "integracao.json"
+    exportar(out, destino)
+    cfg2 = dict(CFG, versao_regras="v2")
+    out2 = [triar(c, SIM, cfg2) for c in CASOS.values()]
+    r = exportar(out2, destino)
+    regs = json.loads(destino.read_text(encoding="utf-8"))
+    assert r["inseridos"] == 0 and r["atualizados"] == r["total"] == len(regs)
+    assert len({x["caso_id"] for x in regs}) == len(regs)               # um registro por caso
+    assert all(x["versao_regras"] == "v2" and x["historico"][0]["versao_regras"] == "v1" for x in regs)

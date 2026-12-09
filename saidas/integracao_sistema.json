@@ -1,149 +1,160 @@
 [
   {
-    "chave_idempotencia": "44acdb306e32de0d",
+    "chave_idempotencia": "a4906a54b9b8416b",
     "caso_id": "C001",
     "fila": "N1",
     "playbook": "PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios",
     "prioridade": "normal",
     "motivos": [],
     "pacote_passagem": null,
-    "origem": "triagem_v1",
+    "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:17:11+00:00"
+    "exportado_em": "2026-12-09T14:32:16+00:00",
+    "historico": []
   },
   {
-    "chave_idempotencia": "a48e940d68fe065e",
+    "chave_idempotencia": "fdc98571fc93e848",
     "caso_id": "C002",
     "fila": "N1",
     "playbook": "PB-MKT: denúncia de propriedade intelectual no marketplace",
     "prioridade": "normal",
     "motivos": [],
     "pacote_passagem": null,
-    "origem": "triagem_v1",
+    "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:17:11+00:00"
+    "exportado_em": "2026-12-09T14:32:16+00:00",
+    "historico": []
   },
   {
-    "chave_idempotencia": "ba6f449b0bfea174",
+    "chave_idempotencia": "64604487c74ef2fb",
     "caso_id": "C003",
     "fila": "N1",
     "playbook": "PB-SOC: denúncia de perfil/página por uso indevido de marca",
     "prioridade": "normal",
     "motivos": [],
     "pacote_passagem": null,
-    "origem": "triagem_v1",
+    "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:17:11+00:00"
+    "exportado_em": "2026-12-09T14:32:16+00:00",
+    "historico": []
   },
   {
-    "chave_idempotencia": "d6e80eb1da334e65",
+    "chave_idempotencia": "f12ce50422ff0b23",
     "caso_id": "C004",
     "fila": "N1",
     "playbook": "PB-DOM: notificação ao registrante e ao provedor de hospedagem",
     "prioridade": "normal",
     "motivos": [],
     "pacote_passagem": null,
-    "origem": "triagem_v1",
+    "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:17:11+00:00"
+    "exportado_em": "2026-12-09T14:32:16+00:00",
+    "historico": []
   },
   {
-    "chave_idempotencia": "1d67b0b439bd0937",
+    "chave_idempotencia": "95adbabc0d9bd895",
     "caso_id": "C005",
     "fila": "N1",
     "playbook": "PB-APP: denúncia à loja de aplicativos",
     "prioridade": "normal",
     "motivos": [],
     "pacote_passagem": null,
-    "origem": "triagem_v1",
+    "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:17:11+00:00"
+    "exportado_em": "2026-12-09T14:32:16+00:00",
+    "historico": []
   },
   {
-    "chave_idempotencia": "29a6f2d6fb6c7fb4",
+    "chave_idempotencia": "2db7a28cc4284c07",
     "caso_id": "C006",
     "fila": "N1",
     "playbook": "PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios",
     "prioridade": "normal",
     "motivos": [],
     "pacote_passagem": null,
-    "origem": "triagem_v1",
+    "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:17:11+00:00"
+    "exportado_em": "2026-12-09T14:32:16+00:00",
+    "historico": []
   },
   {
-    "chave_idempotencia": "4845f4daa97baee1",
+    "chave_idempotencia": "ac8d2a6d24e8a318",
     "caso_id": "C007",
     "fila": "N1",
     "playbook": "PB-MKT: denúncia de propriedade intelectual no marketplace",
     "prioridade": "normal",
     "motivos": [],
     "pacote_passagem": null,
-    "origem": "triagem_v1",
+    "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:17:11+00:00"
+    "exportado_em": "2026-12-09T14:32:16+00:00",
+    "historico": []
   },
   {
-    "chave_idempotencia": "94722d37f5b69f96",
+    "chave_idempotencia": "8d9e24cf98ed83b5",
     "caso_id": "C008",
     "fila": "N1",
     "playbook": "PB-SOC: denúncia de perfil/página por uso indevido de marca",
     "prioridade": "normal",
     "motivos": [],
     "pacote_passagem": null,
-    "origem": "triagem_v1",
+    "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:17:11+00:00"
+    "exportado_em": "2026-12-09T14:32:16+00:00",
+    "historico": []
   },
   {
-    "chave_idempotencia": "3da691b970b14354",
+    "chave_idempotencia": "de36046be14c2817",
     "caso_id": "C009",
     "fila": "N1",
     "playbook": "PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios",
     "prioridade": "normal",
     "motivos": [],
     "pacote_passagem": null,
-    "origem": "triagem_v1",
+    "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:17:11+00:00"
+    "exportado_em": "2026-12-09T14:32:16+00:00",
+    "historico": []
   },
   {
-    "chave_idempotencia": "48f6e66aa89e88ea",
+    "chave_idempotencia": "e5f231360af6b3cc",
     "caso_id": "C010",
     "fila": "N1",
     "playbook": "PB-DOM: notificação ao registrante e ao provedor de hospedagem",
     "prioridade": "normal",
     "motivos": [],
     "pacote_passagem": null,
-    "origem": "triagem_v1",
+    "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:17:11+00:00"
+    "exportado_em": "2026-12-09T14:32:16+00:00",
+    "historico": []
   },
   {
-    "chave_idempotencia": "316b3b491e246af9",
+    "chave_idempotencia": "89870e378593b983",
     "caso_id": "C011",
     "fila": "N1",
     "playbook": "PB-MKT: denúncia de propriedade intelectual no marketplace",
     "prioridade": "normal",
     "motivos": [],
     "pacote_passagem": null,
-    "origem": "triagem_v1",
+    "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:17:11+00:00"
+    "exportado_em": "2026-12-09T14:32:16+00:00",
+    "historico": []
   },
   {
-    "chave_idempotencia": "af31ee392b838173",
+    "chave_idempotencia": "9d89773572ba3a77",
     "caso_id": "C012",
     "fila": "N1",
     "playbook": "N2: análise/mediação",
@@ -162,65 +173,70 @@
       "resumo": "Página usando o nome Gama para divulgar ofertas de terceiros com link de afiliado de outra loja.",
       "checklist_completo": true
     },
-    "origem": "triagem_v1",
+    "versao_regras": "v1",
     "decisao": "corrigir",
     "revisor": "analista.n1.a",
-    "exportado_em": "2026-12-08T21:17:11+00:00"
+    "exportado_em": "2026-12-09T14:32:16+00:00",
+    "historico": []
   },
   {
-    "chave_idempotencia": "ad6c2a4de388fcce",
+    "chave_idempotencia": "6b277c9c12c7ce44",
     "caso_id": "C013",
     "fila": "N1",
     "playbook": "PB-APP: denúncia à loja de aplicativos",
     "prioridade": "normal",
     "motivos": [],
     "pacote_passagem": null,
-    "origem": "triagem_v1",
+    "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:17:11+00:00"
+    "exportado_em": "2026-12-09T14:32:16+00:00",
+    "historico": []
   },
   {
-    "chave_idempotencia": "4d0af15dff6fc74c",
+    "chave_idempotencia": "1bae4df88a1d76b9",
     "caso_id": "C014",
     "fila": "N1",
     "playbook": "PB-DOM: notificação ao registrante e ao provedor de hospedagem",
     "prioridade": "normal",
     "motivos": [],
     "pacote_passagem": null,
-    "origem": "triagem_v1",
+    "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:17:11+00:00"
+    "exportado_em": "2026-12-09T14:32:16+00:00",
+    "historico": []
   },
   {
-    "chave_idempotencia": "3c809dc848d2a137",
+    "chave_idempotencia": "ee4dd2a61b8e0265",
     "caso_id": "C015",
     "fila": "N1",
     "playbook": "PB-MKT: denúncia de propriedade intelectual no marketplace",
     "prioridade": "normal",
     "motivos": [],
     "pacote_passagem": null,
-    "origem": "triagem_v1",
+    "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:17:11+00:00"
+    "exportado_em": "2026-12-09T14:32:16+00:00",
+    "historico": []
   },
   {
-    "chave_idempotencia": "6cf812bbba43f3e4",
+    "chave_idempotencia": "0c3e56106144e48b",
     "caso_id": "C016",
     "fila": "N1",
     "playbook": "PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios",
     "prioridade": "normal",
     "motivos": [],
     "pacote_passagem": null,
-    "origem": "triagem_v1",
+    "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:17:11+00:00"
+    "exportado_em": "2026-12-09T14:32:16+00:00",
+    "historico": []
   },
   {
-    "chave_idempotencia": "d902e40d4d57c85d",
+    "chave_idempotencia": "2794c95608059939",
     "caso_id": "C017",
     "fila": "N2",
     "playbook": "N2: análise/mediação",
@@ -239,13 +255,14 @@
       "resumo": "Página imitando o login da Delta pede CPF e senha; clientes relatam boleto falso.",
       "checklist_completo": true
     },
-    "origem": "triagem_v1",
+    "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:17:11+00:00"
+    "exportado_em": "2026-12-09T14:32:16+00:00",
+    "historico": []
   },
   {
-    "chave_idempotencia": "c21e10fab3cab000",
+    "chave_idempotencia": "32da8a5adf759c9b",
     "caso_id": "C018",
     "fila": "N2",
     "playbook": "N2: análise/mediação",
@@ -264,13 +281,14 @@
       "resumo": "Perfil oferecendo segunda via de apólice com pagamento por PIX para chave de pessoa física.",
       "checklist_completo": true
     },
-    "origem": "triagem_v1",
+    "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:17:11+00:00"
+    "exportado_em": "2026-12-09T14:32:16+00:00",
+    "historico": []
   },
   {
-    "chave_idempotencia": "7aba09162d15c373",
+    "chave_idempotencia": "39eb8e00dd87b36e",
     "caso_id": "C019",
     "fila": "N2",
     "playbook": "N2: análise/mediação",
@@ -289,13 +307,14 @@
       "resumo": "Afiliado do programa da Alfa comprando o termo da marca, o que o regulamento proíbe.",
       "checklist_completo": true
     },
-    "origem": "triagem_v1",
+    "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:17:11+00:00"
+    "exportado_em": "2026-12-09T14:32:16+00:00",
+    "historico": []
   },
   {
-    "chave_idempotencia": "3d1bf9bab4f6ccce",
+    "chave_idempotencia": "0c7cd539bb306a40",
     "caso_id": "C020",
     "fila": "N2",
     "playbook": "N2: análise/mediação",
@@ -314,13 +333,14 @@
       "resumo": "Revendedor vendendo abaixo da política de preço mínimo da Beta.",
       "checklist_completo": true
     },
-    "origem": "triagem_v1",
+    "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:17:11+00:00"
+    "exportado_em": "2026-12-09T14:32:16+00:00",
+    "historico": []
   },
   {
-    "chave_idempotencia": "ec504d02a850c66a",
+    "chave_idempotencia": "308fff13bc7355dd",
     "caso_id": "C021",
     "fila": "N2",
     "playbook": "N2: análise/mediação",
@@ -339,13 +359,14 @@
       "resumo": "Quinta vez que o mesmo vendedor relista réplicas da coleção atual.",
       "checklist_completo": true
     },
-    "origem": "triagem_v1",
+    "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:17:11+00:00"
+    "exportado_em": "2026-12-09T14:32:16+00:00",
+    "historico": []
   },
   {
-    "chave_idempotencia": "faf7b4c6de34dbdc",
+    "chave_idempotencia": "d320965ac71296cf",
     "caso_id": "C022",
     "fila": "N2",
     "playbook": "N2: análise/mediação",
@@ -364,13 +385,14 @@
       "resumo": "Loja parceira está usando a marca Gama em campanha própria fora do combinado.",
       "checklist_completo": true
     },
-    "origem": "triagem_v1",
+    "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:17:11+00:00"
+    "exportado_em": "2026-12-09T14:32:16+00:00",
+    "historico": []
   },
   {
-    "chave_idempotencia": "9ac1e6a3d85522d0",
+    "chave_idempotencia": "8734b1f080570938",
     "caso_id": "C023",
     "fila": "N2",
     "playbook": "N2: análise/mediação",
@@ -389,13 +411,14 @@
       "resumo": "Concorrente voltou a usar a marca no anúncio pela terceira vez no trimestre.",
       "checklist_completo": true
     },
-    "origem": "triagem_v1",
+    "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:17:11+00:00"
+    "exportado_em": "2026-12-09T14:32:16+00:00",
+    "historico": []
   },
   {
-    "chave_idempotencia": "89827ed0f12143c0",
+    "chave_idempotencia": "3d0e505303c83a22",
     "caso_id": "C024",
     "fila": "N2",
     "playbook": "N2: análise/mediação",
@@ -414,13 +437,14 @@
       "resumo": "Revendedor fora da rede vendendo coleção que ainda não foi lançada.",
       "checklist_completo": true
     },
-    "origem": "triagem_v1",
+    "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:17:11+00:00"
+    "exportado_em": "2026-12-09T14:32:16+00:00",
+    "historico": []
   },
   {
-    "chave_idempotencia": "a9b91a6c24254243",
+    "chave_idempotencia": "2af0738387a73e7a",
     "caso_id": "C025",
     "fila": "N2",
     "playbook": "N2: análise/mediação",
@@ -439,13 +463,14 @@
       "resumo": "O anunciante contestou a remoção e alega que tem direito de uso do termo por ter registro próprio.",
       "checklist_completo": true
     },
-    "origem": "triagem_v1",
+    "versao_regras": "v1",
     "decisao": "confirmar",
     "revisor": "analista.n1.a",
-    "exportado_em": "2026-12-08T21:17:11+00:00"
+    "exportado_em": "2026-12-09T14:32:16+00:00",
+    "historico": []
   },
   {
-    "chave_idempotencia": "21415b3c50335e1e",
+    "chave_idempotencia": "2cfdbf6afdfc4875",
     "caso_id": "C026",
     "fila": "N2",
     "playbook": "N2: análise/mediação",
@@ -464,13 +489,14 @@
       "resumo": "Dono do perfil respondeu à notificação com carta de advogado ameaçando processo por danos.",
       "checklist_completo": true
     },
-    "origem": "triagem_v1",
+    "versao_regras": "v1",
     "decisao": "confirmar",
     "revisor": "analista.n1.a",
-    "exportado_em": "2026-12-08T21:17:11+00:00"
+    "exportado_em": "2026-12-09T14:32:16+00:00",
+    "historico": []
   },
   {
-    "chave_idempotencia": "1d155fd3fd177821",
+    "chave_idempotencia": "b96fc1f6ddf5caa2",
     "caso_id": "C027",
     "fila": "N2",
     "playbook": "N2: análise/mediação",
@@ -489,65 +515,70 @@
       "resumo": "Loja informa ser distribuidor com contrato vigente com a Épsilon desde 2024 e pede verificação.",
       "checklist_completo": true
     },
-    "origem": "triagem_v1",
+    "versao_regras": "v1",
     "decisao": "confirmar",
     "revisor": "analista.n1.a",
-    "exportado_em": "2026-12-08T21:17:11+00:00"
+    "exportado_em": "2026-12-09T14:32:16+00:00",
+    "historico": []
   },
   {
-    "chave_idempotencia": "b4f3dbf20a6af9df",
+    "chave_idempotencia": "8efdb1905daee7df",
     "caso_id": "C028",
     "fila": "DEVOLVER",
     "playbook": "",
     "prioridade": null,
     "motivos": [],
     "pacote_passagem": null,
-    "origem": "triagem_v1",
+    "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:17:11+00:00"
+    "exportado_em": "2026-12-09T14:32:16+00:00",
+    "historico": []
   },
   {
-    "chave_idempotencia": "7c9c4dea9887a286",
+    "chave_idempotencia": "75b3c6d41b56fbd9",
     "caso_id": "C029",
     "fila": "DEVOLVER",
     "playbook": "",
     "prioridade": null,
     "motivos": [],
     "pacote_passagem": null,
-    "origem": "triagem_v1",
+    "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:17:11+00:00"
+    "exportado_em": "2026-12-09T14:32:16+00:00",
+    "historico": []
   },
   {
-    "chave_idempotencia": "183235cf6c0afc53",
+    "chave_idempotencia": "70c29e9726cf1c8b",
     "caso_id": "C030",
     "fila": "DEVOLVER",
     "playbook": "",
     "prioridade": null,
     "motivos": [],
     "pacote_passagem": null,
-    "origem": "triagem_v1",
+    "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:17:11+00:00"
+    "exportado_em": "2026-12-09T14:32:16+00:00",
+    "historico": []
   },
   {
-    "chave_idempotencia": "a972694318d4490a",
+    "chave_idempotencia": "cc82a4ca16abce97",
     "caso_id": "C031",
     "fila": "DEVOLVER",
     "playbook": "",
     "prioridade": null,
     "motivos": [],
     "pacote_passagem": null,
-    "origem": "triagem_v1",
+    "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:17:11+00:00"
+    "exportado_em": "2026-12-09T14:32:16+00:00",
+    "historico": []
   },
   {
-    "chave_idempotencia": "19b4a6e53a9e7753",
+    "chave_idempotencia": "f04e3f678e4970f7",
     "caso_id": "C032",
     "fila": "N1",
     "playbook": "N2: análise/mediação",
@@ -566,26 +597,28 @@
       "resumo": "Anúncio de concorrente com a marca no texto. Não há acordo nem parceria entre as empresas, confirmado pelo cliente.",
       "checklist_completo": true
     },
-    "origem": "triagem_v1",
+    "versao_regras": "v1",
     "decisao": "corrigir",
     "revisor": "analista.n1.a",
-    "exportado_em": "2026-12-08T21:17:11+00:00"
+    "exportado_em": "2026-12-09T14:32:16+00:00",
+    "historico": []
   },
   {
-    "chave_idempotencia": "73433bfc92695123",
+    "chave_idempotencia": "35a4a9e2d704f08f",
     "caso_id": "C033",
     "fila": "N1",
     "playbook": "PB-MKT: denúncia de propriedade intelectual no marketplace",
     "prioridade": "normal",
     "motivos": [],
     "pacote_passagem": null,
-    "origem": "triagem_v1",
+    "versao_regras": "v1",
     "decisao": "confirmar",
     "revisor": "analista.n1.a",
-    "exportado_em": "2026-12-08T21:17:11+00:00"
+    "exportado_em": "2026-12-09T14:32:16+00:00",
+    "historico": []
   },
   {
-    "chave_idempotencia": "6e293c45bd360165",
+    "chave_idempotencia": "b28ab9b9dffdc712",
     "caso_id": "C034",
     "fila": "N2",
     "playbook": "N2: análise/mediação",
@@ -604,9 +637,10 @@
       "resumo": "Perfil falso da Delta pedindo PIX para liberar indenização de sinistro.",
       "checklist_completo": true
     },
-    "origem": "triagem_v1",
+    "versao_regras": "v1",
     "decisao": "confirmar",
     "revisor": "analista.n1.a",
-    "exportado_em": "2026-12-08T21:17:11+00:00"
+    "exportado_em": "2026-12-09T14:32:16+00:00",
+    "historico": []
   }
 ]

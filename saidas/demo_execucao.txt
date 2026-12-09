@@ -518,17 +518,17 @@ capacidade 635.6 | saldo 131.6 | utilização 79% (alvo ≤ 85%: ok) | cabe no S
 ======================================================================
 2. Triagem: amostra, falhas e volume
 ======================================================================
-34 casos em 0.000s | AUTO_N1: 0 | AUTO_N2: 0 | REVISAO: 30 | DEVOLVER: 4
-34 casos em 0.000s | AUTO_N1: 0 | AUTO_N2: 0 | REVISAO: 30 | DEVOLVER: 4
-960 casos em 0.016s | AUTO_N1: 430 | AUTO_N2: 226 | REVISAO: 176 | DEVOLVER: 128
+34 casos em 0.001s | AUTO_N1: 0 | AUTO_N2: 0 | REVISAO: 30 | DEVOLVER: 4
+34 casos em 0.001s | AUTO_N1: 0 | AUTO_N2: 0 | REVISAO: 30 | DEVOLVER: 4
+960 casos em 0.039s | AUTO_N1: 430 | AUTO_N2: 226 | REVISAO: 176 | DEVOLVER: 128
 34 casos em 0.001s | AUTO_N1: 15 | AUTO_N2: 8 | REVISAO: 7 | DEVOLVER: 4
 
 ======================================================================
 3. Revisão humana e exportação (2x, sem duplicar)
 ======================================================================
 7 decisões aplicadas | pendentes de revisão: 0 
-exportação: {'inseridos': 34, 'ja_existentes': 0, 'pendentes_revisao': 0, 'total': 34}
-exportação: {'inseridos': 0, 'ja_existentes': 34, 'pendentes_revisao': 0, 'total': 34}
+exportação: {'inseridos': 34, 'atualizados': 0, 'ja_existentes': 0, 'pendentes_revisao': 0, 'total': 34}
+exportação: {'inseridos': 0, 'atualizados': 0, 'ja_existentes': 34, 'pendentes_revisao': 0, 'total': 34}
 
 ======================================================================
 4. Antes x depois
