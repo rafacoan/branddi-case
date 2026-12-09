@@ -1,0 +1,3 @@
+pytest>=8
+# opcional, só para o modo com LLM real:
+# anthropic>=0.40

@@ -1,0 +1,33 @@
+{
+  "_comentario": "Parâmetros do case (base simulada). Altere aqui e rode de novo o simulador: todas as contas saem deste arquivo.",
+  "jornada_horas_semana": 40,
+  "disponibilidade_execucao": 0.65,
+  "crescimento_entradas": 0.20,
+  "utilizacao_alvo": 0.85,
+  "janela_reducao_fila_semanas": 4,
+  "semanas_simuladas": 12,
+  "niveis": {
+    "N1": {
+      "analistas_atuais": 12,
+      "equipe_proposta": 7,
+      "entradas_semana": 800,
+      "acoes_por_caso": 1.8,
+      "min_por_acao_atual": 9,
+      "min_por_acao_projetado": 5,
+      "fila_inicial": 140,
+      "sla_dias_uteis": 2,
+      "fila_alvo_dias_uteis": 0.5
+    },
+    "N2": {
+      "analistas_atuais": 9,
+      "equipe_proposta": 7,
+      "entradas_semana": 420,
+      "acoes_por_caso": 3.0,
+      "min_por_acao_atual": 12,
+      "min_por_acao_projetado": 9,
+      "fila_inicial": 180,
+      "sla_dias_uteis": 5,
+      "fila_alvo_dias_uteis": 1
+    }
+  }
+}
