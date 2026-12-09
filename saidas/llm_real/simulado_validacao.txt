@@ -1,0 +1,19 @@
+0 decisões aplicadas | pendentes de revisão: 7 ['H008', 'H010', 'H014', 'H015', 'H016', 'H017', 'H018']
+
+Amostra: 20 casos fictícios | IA: simulado
+
+ANTES DA REVISÃO HUMANA: automático 55.0% | revisão 35.0% | erros no automático 1 | N2 em automático para N1 1 | acerto da sugestão 90.0%
+
+indicador                                    antes (v0)  depois (v1)
+acurácia do destino final (%)                      55.0         60.0
+transferências indevidas ao N2                        0            0
+casos de N2 que iriam para N1                         7            1
+inválidos que chegam ao analista                      2            0
+toques humanos na triagem                            20            9
+
+automático: 55.0% | revisão: 35.0% | erros no automático: ['H009']
+acurácia da sugestão antes da revisão: 90.0% | corrigidos pelo humano: []
+ATENÇÃO: casos em revisão sem decisão humana (contam como erro): ['H008', 'H010', 'H014', 'H015', 'H016', 'H017', 'H018'] -> rode 'revisar --interativo' e use --decisoes saidas/revisao_decisoes.csv
+tempos: {'status': "não medido: rode 'python -m src.triagem manual' e 'revisar --interativo'"}
+checks: {'n2_perdidos_auto': False, 'erro_auto': False, 'acuracia_final': False, 'toques_humanos': False, 'invalidos': True}
+VEREDITO: FALHA: interromper a automação e revisar regras/prompt

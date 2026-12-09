@@ -183,7 +183,7 @@ Arquivos gerados: `sugestoes.json/.csv`, `fila_revisao.csv` (o que a pessoa prec
 
 - A IA padrão é **simulada** por palavras-chave (erra negações de propósito, para demonstrar a trava).
   Há uma rodada com LLM real (Muse Spark via MCP, prompt v2), documentada em TESTES.md 4b; ela reprovou no critério de esforço
-  e originou o prompt v3.
+  e originou o prompt v3; o reteste do v3, inclusive em 20 casos novos, está em TESTES.md 4c.
 - Dados, gabarito e decisões humanas de exemplo são fictícios e escritos pelo autor: há viés; a validação real é o piloto.
 - Tempo humano ainda não medido (modos cronometrados disponíveis). Nenhum número da amostra é extrapolado para a operação.
 - Integração com o sistema próprio simulada por arquivo; sem autenticação, filas reais ou concorrência.

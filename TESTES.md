@@ -116,6 +116,35 @@ Decisões:
    depois desta rodada e com redação diferente, inclusive 3 falsificações à venda e 3 golpes que não são do tipo phishing.
    O prompt v3 só conta como melhora se melhorar também nesse conjunto.
 
+## 4c. Reteste: prompt v3 na amostra e no conjunto de validação (09/12/2026)
+
+Mesmo agente (Muse Spark via MCP), 54 análises (34 da amostra + 20 novos), 0 recusadas. Regras e limiar (0,85) inalterados.
+Evidência: `dados/respostas_llm_prompt_v3.json`, `saidas/llm_real/`.
+
+| Antes da revisão humana | Amostra: simulada | Amostra: v2 | **Amostra: v3** | Validação: simulada | **Validação: v3** |
+|---|---|---|---|---|---|
+| Para revisão | 21% | 50% | **26%** | 35% | **40%** |
+| Toques humanos (revisão + auditoria) | 29% | 50% | **32%** | 45% | **50%** |
+| Erros nos automáticos | 0 | 0 | **0** | **1 (H009)** | **0** |
+| Casos de N2 em automático para N1 | 0 | 0 | **0** | **1** | **0** |
+| Acerto da sugestão | 94% | 85% | **100%** | 90% | **100%** |
+
+Leitura:
+1. **A correção generalizou na qualidade:** acerto de 100% nos 20 casos novos, sem erro automático.
+2. **A IA simulada reprovou no conjunto novo:** H009 (perfil que pede o número do cartão) foi sozinho para N1, porque a
+   palavra-chave não cobria a frase. Pelo critério fixado, isso desliga a automação. Palavra-chave não generaliza;
+   o LLM real com regra auditável, sim. Isso justifica usar LLM e manter as regras obrigatórias.
+3. **Esforço na amostra:** 32% de toques, dentro do limite de 40%.
+4. **Esforço na validação:** 50%, **acima do limite**. Não mudei o critério depois do teste. A composição explica: das 8
+   revisões, 6 são conflitos legítimos (golpe, contestação, ameaça jurídica, contrato informado só no texto), que o
+   conjunto de validação tem de propósito em proporção maior que a amostra, e só 2 são de confiança baixa. Revisão de
+   conflito gasta minutos do N1 para não desperdiçar minutos do N2, que é o gargalo, então ela fica.
+5. **Proposta para o piloto (não aplicada a este teste):** dividir o indicador de esforço em revisão *evitável*
+   (confiança baixa com regra e IA de acordo) e *necessária* (conflito). Meta só para a evitável. A proporção real de
+   casos com sinal só no texto vem do shadow, não da amostra.
+6. O veredito "REVISAR" na amostra v3 vem de 4 revisões sem decisão humana registrada (C003, C005, C015, C020): o arquivo
+   de exemplo foi escrito para a rodada simulada. Ao decidir esses casos na aplicação, o veredito é recalculado.
+
 ## 5. Falhas, limites, correções e reteste
 
 | Encontrado | Correção | Reteste |

@@ -44,6 +44,8 @@ Trecho do prompt usado na etapa de IA do protótipo (completo em `prompts/triage
 | 6b | Prompt v2 rodado num LLM real (Muse Spark via MCP): 50% dos casos foram para revisão | **Corrigido** | Prompt v3: fronteira explícita de `risco_consumidor` e âncoras de confiança | TESTES.md 4b: diagnóstico por motivo de revisão |
 | 6c | Baixar o limiar de confiança para 0,75 para reduzir revisões | **Rejeitado** | Limiar mantido em 0,85; calibração no piloto com ≥ 100 casos | Seria ajustar o limiar aos mesmos 34 casos (sobreajuste) |
 | 6d | Validar a melhoria só na amostra | **Corrigido** | Conjunto de validação com 20 casos novos | `dados/casos_validacao.csv` |
+| 6e | Prompt v3 | **Aceito** | Revisão na amostra 50% → 26%; acerto 100% nos 20 casos novos; 0 erro automático | TESTES.md 4c |
+| 6f | Mudar o critério de esforço depois de ver a validação a 50% | **Rejeitado** | Critério mantido; proposta de separar revisão evitável e necessária só para o piloto | TESTES.md 4c, item 5 |
 | 7 | Proposta preliminar de 7 + 7 | **Rejeitado** como recomendação | 10/11 agora; N1 até 7 só após piloto; N2 sem redução | `saidas/capacidade_proposta_7x7.md` |
 
 ## Revisão do autor

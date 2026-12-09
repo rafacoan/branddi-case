@@ -1,0 +1,19 @@
+0 decisões aplicadas | pendentes de revisão: 8 ['H003', 'H009', 'H010', 'H014', 'H015', 'H016', 'H017', 'H018']
+
+Amostra: 20 casos fictícios | IA: gravado (Muse Spark, prompt v3, 2026-12-09)
+
+ANTES DA REVISÃO HUMANA: automático 50.0% | revisão 40.0% | erros no automático 0 | N2 em automático para N1 0 | acerto da sugestão 100.0%
+
+indicador                                    antes (v0)  depois (v1)
+acurácia do destino final (%)                      55.0         60.0
+transferências indevidas ao N2                        0            0
+casos de N2 que iriam para N1                         7            0
+inválidos que chegam ao analista                      2            0
+toques humanos na triagem                            20           10
+
+automático: 50.0% | revisão: 40.0% | erros no automático: []
+acurácia da sugestão antes da revisão: 100.0% | corrigidos pelo humano: []
+ATENÇÃO: casos em revisão sem decisão humana (contam como erro): ['H003', 'H009', 'H010', 'H014', 'H015', 'H016', 'H017', 'H018'] -> rode 'revisar --interativo' e use --decisoes saidas/revisao_decisoes.csv
+tempos: {'status': "não medido: rode 'python -m src.triagem manual' e 'revisar --interativo'"}
+checks: {'n2_perdidos_auto': True, 'erro_auto': True, 'acuracia_final': False, 'toques_humanos': False, 'invalidos': True}
+VEREDITO: REVISAR: ajustar antes do piloto
