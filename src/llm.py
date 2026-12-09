@@ -6,6 +6,7 @@
   e a revisão humana seguram o erro.
 - ProvedorAnthropic: chama um LLM real (Claude) com prompts/triagem_llm.md.
   Só é usado com --provedor anthropic e ANTHROPIC_API_KEY no ambiente. Custo estimado: centavos por execução da amostra.
+- ProvedorGravado: respostas de um LLM real coletadas via chat, sem API (src/llm_lote.py).
 - ProvedorIndisponivel / ProvedorQuebrado: usados nos testes de falha.
 
 Todo provedor devolve um dict validado por `validar_resposta`. Se a resposta for inválida,
@@ -107,6 +108,29 @@ class ProvedorQuebrado:
         return validar_resposta({"destino": "N2", "confianca": "alta"})
 
 
+class ProvedorGravado:
+    """Respostas de um LLM real coletadas via chat (src/llm_lote.py), reproduzidas sem rede.
+    Casos sem resposta gravada contam como IA indisponível (vão para regras + revisão)."""
+    nome = "gravado"
+
+    def __init__(self, arquivo: Path | None = None, casos: Path | None = None):
+        import csv
+        arq = arquivo or RAIZ / "dados" / "respostas_llm.json"
+        if not arq.exists():
+            raise FalhaLLM(f"{arq.name} não existe: rode 'python -m src.llm_lote exportar' e depois 'importar'")
+        d = json.loads(arq.read_text(encoding="utf-8"))
+        self.nome = f"gravado ({d.get('modelo', '?')}, {d.get('data', '?')})"
+        with open(casos or RAIZ / "dados" / "casos_amostra.csv", encoding="utf-8", newline="") as f:
+            desc_para_id = {l["descricao"].strip(): l["caso_id"] for l in csv.DictReader(f)}
+        self.por_desc = {desc: d["respostas"][cid] for desc, cid in desc_para_id.items() if cid in d["respostas"]}
+
+    def analisar(self, descricao: str) -> dict:
+        r = self.por_desc.get((descricao or "").strip())
+        if r is None:
+            raise FalhaLLM("sem resposta gravada para este caso")
+        return validar_resposta(dict(r))
+
+
 def obter_provedor(nome: str):
-    return {"simulado": ProvedorSimulado, "anthropic": ProvedorAnthropic,
+    return {"simulado": ProvedorSimulado, "anthropic": ProvedorAnthropic, "gravado": ProvedorGravado,
             "indisponivel": ProvedorIndisponivel, "quebrado": ProvedorQuebrado}[nome]()

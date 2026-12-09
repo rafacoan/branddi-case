@@ -26,11 +26,12 @@ config/triagem.json        regras, limiares, playbooks e o kill switch (automaca
 prompts/triagem_llm.md     prompt da etapa de IA
 src/simulador.py           contas de capacidade e fila
 src/triagem.py             triagem, revisão humana, triagem manual cronometrada, exportação
-src/llm.py                 provedores de IA: simulado (padrão), anthropic (opcional), falhas para teste
+src/llm.py                 provedores de IA: simulado (padrão), gravado (LLM via chat), anthropic (API), falhas para teste
+src/llm_lote.py            exporta prompt em lote e importa a resposta de um chat de LLM (sem API)
 src/medicao.py             comparação antes/depois com critérios fixados antes do teste
 src/dados_ficticios.py     gera dados/casos_amostra.csv (34) e dados/casos_volume.csv (960)
 dados/revisao_exemplo.csv  decisões humanas de exemplo (confirmar/corrigir)
-tests/                     27 testes automatizados
+tests/                     28 testes automatizados
 saidas/                    evidências de execução (relatórios, sugestões, log, exportação, medição)
 ```
 
@@ -77,6 +78,20 @@ python -m src.triagem sugerir --entrada dados/casos_volume.csv --saida saidas/vo
 python -m src.triagem manual --limite 15                      # linha de base cronometrada
 python -m src.triagem sugerir --provedor anthropic            # LLM real (opcional)
 ```
+
+### LLM real sem API (via chat)
+
+```bash
+python -m src.llm_lote exportar          # gera saidas/llm_lote_prompt.md (sem o gabarito)
+# cole o conteúdo num chat NOVO de LLM, sem contexto deste projeto,
+# e salve a resposta inteira em dados/respostas_llm.json
+python -m src.llm_lote importar --modelo "nome do modelo" --data AAAA-MM-DD
+python -m src.triagem sugerir --provedor gravado
+python -m src.triagem revisar --interativo        # salva saidas/revisao_decisoes.csv
+python -m src.medicao --provedor gravado --decisoes saidas/revisao_decisoes.csv
+```
+
+Respostas fora do contrato JSON são recusadas na importação; casos sem resposta válida caem para regras + revisão humana.
 
 Para mudar um parâmetro ao vivo, edite `config/parametros.json` (ex.: `min_por_acao_projetado` do N1) ou
 `config/triagem.json` (ex.: `limiar_confianca_auto`) e rode o comando de novo.

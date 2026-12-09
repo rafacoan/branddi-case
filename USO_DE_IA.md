@@ -20,7 +20,7 @@ não passam por LLM.
 | 3. Simulador | Calcular capacidade, saldo, fila e pessoas necessárias a partir de um JSON de parâmetros | `src/simulador.py` + relatórios |
 | 4. Triagem | Validação, regras, sinais do LLM, trava de conflito, revisão humana, log e exportação idempotente | `src/triagem.py`, `src/llm.py` |
 | 5. Dados | 34 casos fictícios cobrindo padrão, exceções, inválidos e casos difíceis, com gabarito | `src/dados_ficticios.py` |
-| 6. Testes | Os 5 cenários mínimos do case + kill switch + contas de capacidade | `tests/` (27 testes) |
+| 6. Testes | Os 5 cenários mínimos do case + kill switch + contas de capacidade | `tests/` (28 testes) |
 | 7. Documentação | README, PROJETO, TESTES e este arquivo | Arquivos `.md` |
 
 Trecho do prompt usado na etapa de IA do protótipo (completo em `prompts/triagem_llm.md`):

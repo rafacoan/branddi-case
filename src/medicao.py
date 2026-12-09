@@ -71,6 +71,7 @@ def medir(casos_csv: Path = RAIZ / "dados" / "casos_amostra.csv",
         "sugestoes_corrigidas_pelo_humano": [s["caso_id"] for s in revis if s.get("decisao_humana") == "corrigir"],
         "acuracia_sugestao_pct": _pct(sum(s["destino_sugerido"] == gab[s["caso_id"]] for s in sug), n),
         "acuracia_final_pct": _pct(sum(final[k] == gab[k] for k in gab), n),
+        "pendentes_sem_decisao": [k for k in gab if not final[k]],
         "transferencias_indevidas_n2": sum(final[k] == "N2" and gab[k] == "N1" for k in gab),
         "invalidos_devolvidos_pct": _pct(sum(final[k] == "DEVOLVER" for k in invalidos), len(invalidos)),
         "auditoria_amostral": sum(1 for s in sug if s.get("auditoria")),
@@ -117,9 +118,11 @@ def main() -> None:
     import argparse
     ap = argparse.ArgumentParser()
     ap.add_argument("--provedor", default="simulado")
+    ap.add_argument("--decisoes", default=str(RAIZ / "dados" / "revisao_exemplo.csv"))
+    args = ap.parse_args()
     from .llm import FalhaLLM
     try:
-        r = medir(provedor=ap.parse_args().provedor)
+        r = medir(provedor=args.provedor, decisoes_csv=Path(args.decisoes))
     except FalhaLLM as e:
         raise SystemExit(f"provedor de IA indisponível: {e}")
     a, d = r["antes_v0"], r["depois_v1"]
@@ -133,6 +136,9 @@ def main() -> None:
         print(f"{rot:42} {x:>12} {y:>12}")
     print(f"\nautomático: {d['auto_pct']}% | revisão: {d['revisao_pct']}% | erros no automático: {d['erros_em_automatico']}")
     print(f"acurácia da sugestão antes da revisão: {d['acuracia_sugestao_pct']}% | corrigidos pelo humano: {d['sugestoes_corrigidas_pelo_humano']}")
+    if d["pendentes_sem_decisao"]:
+        print("ATENÇÃO: casos em revisão sem decisão humana (contam como erro):", d["pendentes_sem_decisao"],
+              "-> rode 'revisar --interativo' e use --decisoes saidas/revisao_decisoes.csv")
     print("tempos:", r["tempos"])
     print("checks:", r["checks"])
     print("VEREDITO:", r["veredito"])

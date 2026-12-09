@@ -28,6 +28,7 @@
     ],
     "acuracia_sugestao_pct": 94.1,
     "acuracia_final_pct": 100.0,
+    "pendentes_sem_decisao": [],
     "transferencias_indevidas_n2": 0,
     "invalidos_devolvidos_pct": 100.0,
     "auditoria_amostral": 3,

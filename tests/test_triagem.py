@@ -95,3 +95,19 @@ def test_7_nova_versao_de_regra_atualiza_sem_duplicar(tmp_path):
     assert r["inseridos"] == 0 and r["atualizados"] == r["total"] == len(regs)
     assert len({x["caso_id"] for x in regs}) == len(regs)               # um registro por caso
     assert all(x["versao_regras"] == "v2" and x["historico"][0]["versao_regras"] == "v1" for x in regs)
+
+
+def test_8_provedor_gravado_reproduz_respostas_de_chat(tmp_path):
+    from src.llm import ProvedorGravado
+    from src.llm_lote import importar
+    itens = []
+    for c in CASOS.values():
+        r = SIM.analisar(c["descricao"]); r["caso_id"] = c["caso_id"]; itens.append(r)
+    itens[0]["confianca"] = "alta"                                   # uma resposta fora do contrato
+    d = importar("texto antes\n" + json.dumps(itens, ensure_ascii=False), "teste", "2026-12-09")
+    assert len(d["respostas"]) == len(CASOS) - 1 and len(d["invalidas"]) == 1
+    arq = tmp_path / "r.json"; arq.write_text(json.dumps(d), encoding="utf-8")
+    g = ProvedorGravado(arq)
+    s = triar(CASOS["C001"], g, CFG)                                 # sem resposta válida -> regras + revisão
+    assert s["status"] == "REVISAO"
+    assert triar(CASOS["C025"], g, CFG)["status"] == "REVISAO"

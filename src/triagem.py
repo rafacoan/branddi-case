@@ -352,7 +352,15 @@ def main(argv: list[str] | None = None) -> None:
     elif a.cmd == "revisar":
         pasta = Path(a.saida)
         sug = json.loads((pasta / "sugestoes.json").read_text(encoding="utf-8"))
-        decs = revisar_interativo(sug) if a.interativo else carregar_casos(Path(a.decisoes))
+        if a.interativo:
+            decs = revisar_interativo(sug)
+            with open(pasta / "revisao_decisoes.csv", "w", encoding="utf-8", newline="") as f:
+                w = csv.DictWriter(f, fieldnames=["caso_id", "decisao", "destino_final", "motivo", "revisor", "tempo_s"])
+                w.writeheader()
+                w.writerows(decs)
+            print(f"decisões salvas em {pasta / 'revisao_decisoes.csv'} (use em: python -m src.medicao --decisoes ...)")
+        else:
+            decs = carregar_casos(Path(a.decisoes))
         aplicar_decisoes(sug, decs, pasta)
     elif a.cmd == "exportar":
         pasta = Path(a.saida)
