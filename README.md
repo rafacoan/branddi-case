@@ -189,4 +189,4 @@ Arquivos gerados: `sugestoes.json/.csv`, `fila_revisao.csv` (o que a pessoa prec
 - Integração com o sistema próprio simulada por arquivo; sem autenticação, filas reais ou concorrência.
 - A espera em fila é estimada por FIFO (fila ÷ capacidade); no piloto, medir a idade real dos casos.
 
-Documentos: [PROJETO.md](PROJETO.md) · [TESTES.md](TESTES.md) · [USO_DE_IA.md](USO_DE_IA.md)
+Documentos: [GUIA_TRIAGEM.md](GUIA_TRIAGEM.md) · [PROJETO.md](PROJETO.md) · [TESTES.md](TESTES.md) · [USO_DE_IA.md](USO_DE_IA.md)

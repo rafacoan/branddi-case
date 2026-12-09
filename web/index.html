@@ -80,6 +80,7 @@ tr.clic{cursor:pointer}tr.clic:hover td{background:#f6f8fb}
 .veredito{font-size:18px;font-weight:700;padding:12px 14px;border-radius:var(--r)}
 svg text{font:12px "Source Sans 3",system-ui,sans-serif;fill:var(--suave)}
 pre{white-space:pre-wrap;font-size:12.5px;margin:0}
+.guia summary{cursor:pointer}.guia ol{margin:8px 0 0;padding-left:20px}.guia li{margin:4px 0}
 @media (max-width:820px){.app{grid-template-columns:1fr}aside{position:static}.caso{grid-template-columns:1fr}.placar{grid-template-columns:repeat(2,1fr)}main{padding:18px}}
 @media (prefers-reduced-motion:no-preference){.sugestao{transition:background .2s}}
 </style>
@@ -127,6 +128,13 @@ pre{white-space:pre-wrap;font-size:12.5px;margin:0}
   <h2>Fila de revisão</h2>
   <p class="sub">Um caso por vez. O tempo de cada decisão é medido do momento em que o caso aparece até o clique.</p>
   <div id="caso-atual"></div>
+  <details class="bloco guia"><summary><b>Guia de triagem</b> <span class="mut">pare no primeiro "sim"</span></summary>
+<ol>
+<li><b>Dados permitem trabalhar?</b> Sem URL, URL sem http(s), print "nao", ou captura com mais de 30 dias ou depois da entrada → <b>Devolver</b>.</li>
+<li><b>Regra obrigatória?</b> Tipo phishing; infrator afiliado, parceiro comercial ou revendedor; 3 ou mais reincidências → <b>N2</b>.</li>
+<li><b>Exceção no texto?</b> Golpe (pede PIX, boleto, cartão, senha, CPF); contestação ("discorda", "alega que tem direito"); advogado ou notificação; diz ter contrato ou ser distribuidor → <b>N2</b>. Negação ("não há acordo") não conta.</li>
+<li><b>Nenhum?</b> → <b>N1</b>. Inclui produto falsificado à venda, anúncio ou perfil usando a marca, reabertura sem contestação.</li>
+</ol></details>
 </section>
 
 <!-- LINHA DE BASE -->
@@ -134,6 +142,13 @@ pre{white-space:pre-wrap;font-size:12.5px;margin:0}
   <h2>Linha de base: triagem sem sugestão</h2>
   <p class="sub">Para comparar o tempo com os mesmos casos: você tria os casos crus, sem ver a sugestão da IA. Faça antes da fila de revisão.</p>
   <div id="base-atual"></div>
+  <details class="bloco guia" open><summary><b>Guia de triagem</b> <span class="mut">pare no primeiro "sim"</span></summary>
+<ol>
+<li><b>Dados permitem trabalhar?</b> Sem URL, URL sem http(s), print "nao", ou captura com mais de 30 dias ou depois da entrada → <b>Devolver</b>.</li>
+<li><b>Regra obrigatória?</b> Tipo phishing; infrator afiliado, parceiro comercial ou revendedor; 3 ou mais reincidências → <b>N2</b>.</li>
+<li><b>Exceção no texto?</b> Golpe (pede PIX, boleto, cartão, senha, CPF); contestação ("discorda", "alega que tem direito"); advogado ou notificação; diz ter contrato ou ser distribuidor → <b>N2</b>. Negação ("não há acordo") não conta.</li>
+<li><b>Nenhum?</b> → <b>N1</b>. Inclui produto falsificado à venda, anúncio ou perfil usando a marca, reabertura sem contestação.</li>
+</ol></details>
 </section>
 
 <!-- RESULTADO -->
