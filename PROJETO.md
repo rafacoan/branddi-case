@@ -187,6 +187,30 @@ Regras para não transferir ao N2 o trabalho poupado no N1:
 **Escolhida para construir: M1.** Motivo: é pré-condição do resto. Protege o gargalo (N2) de entradas indevidas, gera
 os dados (tempo, motivos, conflitos) que o piloto precisa e é de baixo risco, porque não envia nada para fora.
 
+### 3.1a Visão de terceira fase: agente de execução do N1 [HIPÓTESE]
+
+Depois da triagem (M1) e do dossiê (M2), o próximo passo é um agente que **executa** a tratativa padrão do N1: escolhe o
+playbook, monta a notificação ou a denúncia com as evidências, preenche o formulário da plataforma (por API onde houver),
+volta para checar a remoção e registra tudo no sistema.
+
+| Casos do N1 resolvidos pelo agente | Minutos humanos por caso (aprovação ~1,5 min) | Pessoas no N1 (+20%, utilização 85%) |
+|---|---|---|
+| 0% (hoje) | 16,2 | 12 |
+| 30% | 11,8 | ~9 |
+| 50% | 8,8 | ~6 a 7 |
+| 70% | 5,9 | ~4 a 5 |
+
+Condições:
+- **Aprovação humana em lote.** Denúncia de propriedade intelectual exige declaração de boa-fé de quem representa a marca,
+  e denúncia indevida gera passivo. O agente prepara; uma pessoa aprova lotes e responde pelo envio.
+- **Termos de uso e limites de cada plataforma.** Onde não houver API, a automação é frágil e fica fora do escopo.
+- **Melhoria contínua medida, não "aprendizado" livre.** Cada correção humana vira regra ou exemplo, testado num
+  conjunto fixo antes de entrar em produção (como do prompt v2 para o v3).
+
+**O que essa fase não faz: reduzir o N2.** O que chega ao N2 (contestação, relação comercial, reincidência, golpe) nasce
+do infrator, não da velocidade do N1. Um N1 mais rápido derruba mais anúncios e pode aumentar as contestações. O que
+reduz o N2 é a qualidade da primeira ação (evidência completa, playbook certo, menos reabertura), a triagem e o dossiê.
+
 ### 3.2 Como levaria os requisitos a Tecnologia e Produto
 
 1. **Um problema, uma página:** problema, métrica que move, quem usa, critérios de aceite e o que *não* está no escopo.
