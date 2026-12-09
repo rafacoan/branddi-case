@@ -1,6 +1,6 @@
 # TESTES
 
-Tudo aqui é reproduzível com `python -m pytest -q` (28 testes) e com os comandos indicados.
+Tudo aqui é reproduzível com `python -m pytest -q` (32 testes) e com os comandos indicados.
 Evidências de execução em `saidas/` (inclui `saidas/pytest.txt`).
 
 ## 1. Critérios definidos antes dos testes
@@ -35,6 +35,13 @@ Provedor de IA: `simulado` (palavras-chave, sem rede). Amostra: `dados/casos_amo
 | 7 | Reprocessar com nova versão de regra | Exportar v1 e depois v2 dos mesmos casos | Nenhum registro novo; registros atualizados com o estado anterior em `historico` | 0 inseridos, 27 atualizados, 1 registro por caso | `test_7_*` ✅ |
 
 Saídas de cada cenário: `saidas/` (amostra), `saidas/volume/`, `saidas/teste_ia_indisponivel/`, `saidas/teste_kill_switch/`.
+
+## 2b. Aplicação web e servidor MCP
+
+`tests/test_app_mcp.py`: triagem pela API (34 casos, 7 em revisão); correção sem motivo recusada (HTTP 400); tempo de
+decisão gravado; exportar 2× não duplica; kill switch pela API zera os automáticos; linha de base não expõe o gabarito;
+capacidade pela API confere com o simulador (N2 7 pessoas: −99,6; N1 com 6 min: 1.011,1); servidor MCP testado por um
+cliente MCP real via stdio: lista as 4 ferramentas, entrega 34 casos sem gabarito, grava análise válida e recusa destino "N3".
 
 ## 3. Contas de capacidade
 

@@ -18,6 +18,45 @@ não foi comprovado. Detalhes em [PROJETO.md](PROJETO.md).
 Por que este recorte: protege o gargalo (N2) de transferências indevidas e de casos com dados ruins, e gera os dados
 de tempo e de esforço humano que o piloto precisa antes de qualquer redução de equipe.
 
+## Aplicação web (recomendado para a demonstração)
+
+```bash
+python -m src.app            # abra http://127.0.0.1:8000
+```
+
+| Tela | Para quê |
+|---|---|
+| Triagem | Roda a triagem dos 34 casos com a fonte de IA escolhida e envia ao sistema (simulado, sem duplicar) |
+| Fila de revisão | Um caso por vez: confirmar, corrigir (motivo obrigatório), devolver ou rejeitar. Atalhos C, 1, 2, D, R. Mede o tempo de cada decisão |
+| Linha de base | Triagem dos mesmos casos **sem** sugestão, cronometrada (fazer antes da revisão) |
+| Antes e depois | Qualidade, esforço humano, tempo medido e critérios definidos antes do teste |
+| Capacidade N1/N2 | Mesmas contas do simulador; mude qualquer parâmetro e veja saldo, fila em 12 semanas e pessoas necessárias |
+| Registro de decisões | Trilha de auditoria (sugestões, decisões humanas, exportações, kill switch) |
+
+O interruptor "Automação ligada" é o kill switch.
+
+## Integração com um agente de IA via MCP
+
+`src/mcp_server.py` expõe a triagem como servidor MCP. Quem chama é o agente (ex.: Muse): ele lê os casos, analisa com o próprio
+modelo e registra a análise. O servidor valida cada resposta com o mesmo contrato JSON e grava em `dados/respostas_llm.json`;
+a aplicação usa essas respostas como fonte "LLM real" (provedor `gravado`). O agente nunca decide o destino final.
+
+| Ferramenta | O que faz |
+|---|---|
+| `instrucoes_analise()` | Devolve o prompt e o contrato de saída |
+| `casos_pendentes(limite)` | Casos ainda sem análise: só `caso_id` e descrição (sem gabarito) |
+| `registrar_analise(caso_id, contestacao, relacao_comercial, ameaca_juridica, risco_consumidor, destino_sugerido, confianca, resumo, justificativa, modelo)` | Valida e grava; resposta fora do contrato é recusada |
+| `progresso()` | Registradas, faltando e recusadas |
+
+```bash
+python -m src.mcp_server                      # stdio: o agente sobe o processo na mesma máquina
+python -m src.mcp_server --http --porta 8765  # Streamable HTTP, para expor por túnel/HTTPS
+```
+
+Fluxo usado com um agente em nuvem: o agente clona o repositório, sobe o servidor por stdio na própria máquina, analisa os
+casos, faz commit de `dados/respostas_llm.json` e envia por push. Localmente: `git pull` e, na aplicação, escolher a fonte
+"LLM real". Integração com o sistema próprio continua simulada.
+
 ## Estrutura
 
 ```
@@ -27,18 +66,20 @@ prompts/triagem_llm.md     prompt da etapa de IA
 src/simulador.py           contas de capacidade e fila
 src/triagem.py             triagem, revisão humana, triagem manual cronometrada, exportação
 src/llm.py                 provedores de IA: simulado (padrão), gravado (LLM via chat), anthropic (API), falhas para teste
+src/app.py                 aplicação web (FastAPI) + web/index.html
+src/mcp_server.py          servidor MCP para um agente de IA analisar os casos
 src/llm_lote.py            exporta prompt em lote e importa a resposta de um chat de LLM (sem API)
 src/medicao.py             comparação antes/depois com critérios fixados antes do teste
 src/dados_ficticios.py     gera dados/casos_amostra.csv (34) e dados/casos_volume.csv (960)
 dados/revisao_exemplo.csv  decisões humanas de exemplo (confirmar/corrigir)
-tests/                     28 testes automatizados
+tests/                     32 testes automatizados
 saidas/                    evidências de execução (relatórios, sugestões, log, exportação, medição)
 ```
 
 ## Pré-requisitos, custos e dependências externas
 
-- Python 3.10 ou superior. Única dependência: `pytest` (só para os testes).
-- **Custo zero** no modo padrão: sem rede, sem serviço pago, sem credencial.
+- Python 3.10 ou superior. Dependências em `requirements.txt` (FastAPI e Uvicorn para a aplicação, `mcp` para o servidor MCP, `pytest` e `httpx` para os testes).
+- **Custo zero** no modo padrão: sem rede, sem serviço pago, sem credencial. O agente via MCP usa a assinatura do próprio agente; não há chave no repositório.
 - Opcional: LLM real via API da Anthropic (`pip install anthropic` e `ANTHROPIC_API_KEY`). Custo estimado:
   centavos de dólar para os 34 casos. **Integração com o sistema próprio é simulada** (arquivo JSON).
 

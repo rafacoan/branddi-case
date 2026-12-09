@@ -6,6 +6,7 @@
 |---|---|---|
 | Análise do case, cálculos, código, dados fictícios, testes e documentação | Claude (Anthropic), modelo Claude Opus 5.5, no app Claude, com execução de código em ambiente isolado | 08/12/2026 |
 | Etapa de IA dentro do protótipo (opcional) | API da Anthropic, modelo configurável em `ANTHROPIC_MODEL` (padrão `claude-haiku-5-5`), prompt em `prompts/triagem_llm.md` | – |
+| Etapa de IA via agente (opcional) | Muse, conectado ao servidor MCP do projeto (`src/mcp_server.py`); modelo registrado em `dados/respostas_llm.json` | – |
 | Etapa de IA na demonstração padrão | **Provedor simulado** (`src/llm.py`), sem LLM, para rodar sem custo e sem rede | – |
 
 O LLM ajudou a construir; ele não está presente em toda execução. Os cálculos de capacidade são determinísticos e
@@ -20,7 +21,7 @@ não passam por LLM.
 | 3. Simulador | Calcular capacidade, saldo, fila e pessoas necessárias a partir de um JSON de parâmetros | `src/simulador.py` + relatórios |
 | 4. Triagem | Validação, regras, sinais do LLM, trava de conflito, revisão humana, log e exportação idempotente | `src/triagem.py`, `src/llm.py` |
 | 5. Dados | 34 casos fictícios cobrindo padrão, exceções, inválidos e casos difíceis, com gabarito | `src/dados_ficticios.py` |
-| 6. Testes | Os 5 cenários mínimos do case + kill switch + contas de capacidade | `tests/` (28 testes) |
+| 6. Testes | Os 5 cenários mínimos do case + kill switch + contas de capacidade | `tests/` (32 testes) |
 | 7. Documentação | README, PROJETO, TESTES e este arquivo | Arquivos `.md` |
 
 Trecho do prompt usado na etapa de IA do protótipo (completo em `prompts/triagem_llm.md`):

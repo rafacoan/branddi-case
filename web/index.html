@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Triagem de casos · proteção de marca</title>
+<style>
+:root{
+  --fundo:#eef1f5;--papel:#ffffff;--tinta:#18213a;--suave:#5d6880;--linha:#d6dce6;
+  --n1:#17797a;--n1-claro:#e1f1f1;--n2:#5b3fa0;--n2-claro:#ece7f7;
+  --alerta:#a35f00;--alerta-claro:#fbf0dc;--risco:#b42318;--risco-claro:#fbe6e4;--ok:#2e7d32;--ok-claro:#e5f3e6;
+  --r:10px
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font:15px/1.5 "Source Sans 3","Segoe UI",system-ui,-apple-system,sans-serif;color:var(--tinta);background:var(--fundo);font-variant-numeric:tabular-nums}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--n2);outline-offset:2px}
+.app{display:grid;grid-template-columns:220px 1fr;min-height:100vh}
+aside{background:var(--tinta);color:#dfe4ee;padding:18px 14px;display:flex;flex-direction:column;gap:4px}
+aside h1{font-size:17px;line-height:1.25;margin:0 0 4px;color:#fff;font-weight:700}
+aside p{margin:0 0 16px;font-size:13px;color:#9aa6bd}
+aside nav button{display:flex;justify-content:space-between;width:100%;text-align:left;background:none;border:0;color:#dfe4ee;padding:9px 10px;border-radius:8px;cursor:pointer}
+aside nav button:hover{background:#26304d}
+aside nav button.on{background:#fff;color:var(--tinta);font-weight:600}
+.cont{background:#3a4566;border-radius:999px;padding:0 8px;font-size:12px;min-width:22px;text-align:center}
+aside nav button.on .cont{background:var(--n2);color:#fff}
+.chave{margin-top:auto;border-top:1px solid #313b5a;padding-top:14px;font-size:13px}
+.chave label{display:flex;gap:10px;align-items:center;cursor:pointer}
+.chave small{display:block;color:#9aa6bd;margin-top:4px}
+main{padding:26px 32px 60px;max-width:1180px;min-width:0}
+h2{font-size:24px;margin:0 0 4px;font-weight:700}
+.sub{color:var(--suave);margin:0 0 20px;max-width:72ch}
+.tela{display:none}.tela.on{display:block}
+.bloco{background:var(--papel);border:1px solid var(--linha);border-radius:var(--r);padding:16px 18px;margin-bottom:16px;overflow-x:auto;min-width:0}
+.linha{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.btn{border:1px solid var(--linha);background:var(--papel);padding:8px 14px;border-radius:8px;cursor:pointer;font-weight:600}
+.btn:hover{border-color:var(--tinta)}
+.btn.pri{background:var(--tinta);color:#fff;border-color:var(--tinta)}
+.btn.n1{background:var(--n1);color:#fff;border-color:var(--n1)}
+.btn.n2{background:var(--n2);color:#fff;border-color:var(--n2)}
+.btn kbd{font:12px system-ui;opacity:.75;margin-left:6px;border:1px solid currentColor;border-radius:4px;padding:0 4px}
+select{padding:7px 10px;border:1px solid var(--linha);border-radius:8px;background:var(--papel)}
+.placar{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+.placar div{background:var(--papel);border:1px solid var(--linha);border-radius:var(--r);padding:12px 14px;border-top:4px solid var(--c)}
+.placar b{display:block;font-size:30px;line-height:1.1}
+.placar span{color:var(--suave);font-size:13px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--linha);vertical-align:top;font-size:14px}
+th{color:var(--suave);font-weight:600;font-size:13px}
+tr.clic{cursor:pointer}tr.clic:hover td{background:#f6f8fb}
+.selo{display:inline-block;padding:1px 9px;border-radius:999px;font-size:12.5px;font-weight:600;white-space:nowrap}
+.s-N1,.s-AUTO_N1{background:var(--n1-claro);color:var(--n1)}
+.s-N2,.s-AUTO_N2{background:var(--n2-claro);color:var(--n2)}
+.s-REVISAO{background:var(--alerta-claro);color:var(--alerta)}
+.s-DEVOLVER{background:#e9ecf2;color:#4a5570}
+.s-DECIDIDO{background:var(--ok-claro);color:var(--ok)}
+.s-TRIAGEM_MANUAL{background:var(--risco-claro);color:var(--risco)}
+.mut{color:var(--suave);font-size:13px}
+.filtros{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.filtros button{border:1px solid var(--linha);background:var(--papel);border-radius:999px;padding:3px 11px;cursor:pointer;font-size:13px}
+.filtros button.on{background:var(--tinta);color:#fff;border-color:var(--tinta)}
+/* revisão: o momento principal */
+.caso{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:16px}
+.caso .desc{font-size:19px;line-height:1.45;margin:6px 0 14px;max-width:60ch}
+.campos{display:grid;grid-template-columns:auto 1fr;gap:3px 14px;font-size:14px}
+.campos dt{color:var(--suave)}.campos dd{margin:0;word-break:break-all}
+.sugestao{border-radius:var(--r);padding:14px 16px;border:2px solid var(--c);background:var(--cc)}
+.sugestao .dest{font-size:34px;font-weight:700;color:var(--c);line-height:1}
+.alerta{background:var(--alerta-claro);color:#6b3e00;border-radius:8px;padding:7px 10px;margin:8px 0 0;font-size:14px}
+.acoes{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;align-items:center}
+.motivo{flex:1 1 260px;padding:8px 10px;border:1px solid var(--linha);border-radius:8px}
+.relogio{margin-left:auto;font-size:14px;color:var(--suave)}
+.vazio{text-align:center;padding:40px 10px;color:var(--suave)}
+.erro{background:var(--risco-claro);color:var(--risco);border-radius:8px;padding:8px 12px;margin:8px 0}
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.par{display:flex;justify-content:space-between;gap:8px;margin:3px 0;font-size:14px}
+.par input{width:84px;padding:4px 6px;border:1px solid var(--linha);border-radius:6px;text-align:right}
+.ok{color:var(--ok)}.ruim{color:var(--risco)}.atencao{color:var(--alerta)}
+.veredito{font-size:18px;font-weight:700;padding:12px 14px;border-radius:var(--r)}
+svg text{font:12px "Source Sans 3",system-ui,sans-serif;fill:var(--suave)}
+pre{white-space:pre-wrap;font-size:12.5px;margin:0}
+@media (max-width:820px){.app{grid-template-columns:1fr}aside{position:static}.caso{grid-template-columns:1fr}.placar{grid-template-columns:repeat(2,1fr)}main{padding:18px}}
+@media (prefers-reduced-motion:no-preference){.sugestao{transition:background .2s}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside>
+  <h1>Triagem de casos</h1>
+  <p>Proteção de marca · operação N1/N2<br>Cenário fictício do case</p>
+  <nav id="nav">
+    <button data-t="triagem" class="on">Triagem <span class="cont" id="c-total">0</span></button>
+    <button data-t="revisao">Fila de revisão <span class="cont" id="c-rev">0</span></button>
+    <button data-t="base">Linha de base <span class="cont" id="c-base">0</span></button>
+    <button data-t="resultado">Antes e depois</button>
+    <button data-t="capacidade">Capacidade N1/N2</button>
+    <button data-t="registro">Registro de decisões</button>
+  </nav>
+  <div class="chave">
+    <label><input type="checkbox" id="automacao" checked> Automação ligada</label>
+    <small>Desligada, todo caso vai para revisão humana. O histórico é mantido.</small>
+  </div>
+</aside>
+
+<main>
+<!-- TRIAGEM -->
+<section class="tela on" id="triagem">
+  <h2>Triagem</h2>
+  <p class="sub">Valida os dados, aplica as regras obrigatórias e lê o texto com IA. Quando regra e IA discordam, ou a confiança é baixa, o caso vai para uma pessoa.</p>
+  <div class="bloco linha">
+    <label>Fonte da análise de texto <select id="provedor"></select></label>
+    <button class="btn pri" id="rodar">Triar os 34 casos</button>
+    <button class="btn" id="exportar">Enviar ao sistema</button>
+    <span class="mut" id="msg-triagem"></span>
+  </div>
+  <div class="placar" id="placar"></div>
+  <div class="bloco">
+    <div class="filtros" id="filtros"></div>
+    <table><thead><tr><th>Caso</th><th>Canal · tipo</th><th>Situação</th><th>Destino</th><th>Por quê</th></tr></thead><tbody id="tabela"></tbody></table>
+  </div>
+</section>
+
+<!-- REVISÃO -->
+<section class="tela" id="revisao">
+  <h2>Fila de revisão</h2>
+  <p class="sub">Um caso por vez. O tempo de cada decisão é medido do momento em que o caso aparece até o clique.</p>
+  <div id="caso-atual"></div>
+</section>
+
+<!-- LINHA DE BASE -->
+<section class="tela" id="base">
+  <h2>Linha de base: triagem sem sugestão</h2>
+  <p class="sub">Para comparar o tempo com os mesmos casos: você tria os casos crus, sem ver a sugestão da IA. Faça antes da fila de revisão.</p>
+  <div id="base-atual"></div>
+</section>
+
+<!-- RESULTADO -->
+<section class="tela" id="resultado">
+  <h2>Antes e depois</h2>
+  <p class="sub">Mesmos 34 casos. Critérios fixados antes do teste. Amostra pequena: autoriza piloto, não redução de equipe.</p>
+  <div class="bloco linha"><button class="btn pri" id="medir">Calcular com as decisões atuais</button><span class="mut" id="msg-medir"></span></div>
+  <div id="medicao"></div>
+</section>
+
+<!-- CAPACIDADE -->
+<section class="tela" id="capacidade">
+  <h2>Capacidade N1/N2</h2>
+  <p class="sub">Mesmas contas do simulador. Mude um parâmetro e veja o saldo e a fila das próximas 12 semanas, com o crescimento de entradas.</p>
+  <div class="grade">
+    <div class="bloco" id="par-comuns"></div>
+    <div class="bloco" id="par-N1"></div>
+    <div class="bloco" id="par-N2"></div>
+  </div>
+  <div class="bloco"><div class="linha" style="justify-content:space-between"><b>Fila nas próximas 12 semanas</b><span class="mut" id="leg"></span></div><div id="grafico"></div></div>
+  <div class="bloco"><b>Pessoas necessárias</b> <span class="mut">(com crescimento e excesso de fila reduzido na janela)</span><div id="dimens"></div></div>
+</section>
+
+<!-- REGISTRO -->
+<section class="tela" id="registro">
+  <h2>Registro de decisões</h2>
+  <p class="sub">Tudo o que a triagem sugeriu e o que cada pessoa decidiu, com motivo e tempo. É a trilha de auditoria.</p>
+  <div class="bloco"><table><thead><tr><th>Quando</th><th>Evento</th><th>Caso</th><th>Detalhe</th></tr></thead><tbody id="log"></tbody></table></div>
+</section>
+</main>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmt = (x, d = 1) => Number(x).toLocaleString("pt-BR", {maximumFractionDigits: d});
+async function api(url, opt = {}) {
+  const r = await fetch(url, {headers: {"Content-Type": "application/json"}, ...opt, body: opt.body ? JSON.stringify(opt.body) : undefined});
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(j.detail || r.statusText);
+  return j;
+}
+const NOMES = {AUTO_N1: "Automático N1", AUTO_N2: "Automático N2", REVISAO: "Aguarda revisão", DEVOLVER: "Devolvido", DECIDIDO: "Decidido por pessoa", TRIAGEM_MANUAL: "Triagem manual"};
+const selo = (v, txt) => `<span class="selo s-${esc(v)}">${esc(txt ?? NOMES[v] ?? v)}</span>`;
+let SUG = [], filtro = "todos";
+
+// navegação
+document.querySelectorAll("#nav button").forEach(b => b.onclick = () => abrir(b.dataset.t));
+function abrir(t) {
+  document.querySelectorAll("#nav button").forEach(x => x.classList.toggle("on", x.dataset.t === t));
+  document.querySelectorAll(".tela").forEach(x => x.classList.toggle("on", x.id === t));
+  ({revisao: proximoCaso, base: proximoBase, registro: carregarLog, capacidade: calcCap})[t]?.();
+}
+
+// estado
+async function estado() {
+  const e = await api("/api/estado");
+  $("#automacao").checked = e.automacao_ativa;
+  const sel = $("#provedor"), atual = sel.value || e.provedor;
+  sel.innerHTML = Object.entries(e.provedores).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join("");
+  if (e.provedores[atual]) sel.value = atual;
+}
+$("#automacao").onchange = async ev => { await api("/api/automacao", {method: "POST", body: {ativa: ev.target.checked}}); $("#msg-triagem").textContent = ev.target.checked ? "Automação ligada. Rode a triagem de novo." : "Automação desligada: a próxima triagem manda tudo para revisão."; };
+
+// triagem
+async function carregarSug() { SUG = await api("/api/sugestoes"); desenharTriagem(); }
+function desenharTriagem() {
+  const c = k => SUG.filter(s => s.status === k).length;
+  const decididos = SUG.filter(s => s.status === "DECIDIDO").length;
+  $("#c-total").textContent = SUG.length;
+  $("#c-rev").textContent = c("REVISAO");
+  $("#placar").innerHTML = [
+    ["Automático N1", c("AUTO_N1"), "var(--n1)"], ["Automático N2", c("AUTO_N2"), "var(--n2)"],
+    ["Para revisão", c("REVISAO") + (decididos ? ` <small class="mut">+${decididos} decididos</small>` : ""), "var(--alerta)"],
+    ["Devolvidos por dados", c("DEVOLVER"), "#8a94a8"]].map(([t, v, cor]) => `<div style="--c:${cor}"><b>${v}</b><span>${t}</span></div>`).join("");
+  const grupos = {todos: SUG.length, REVISAO: c("REVISAO"), DECIDIDO: decididos, AUTO_N1: c("AUTO_N1"), AUTO_N2: c("AUTO_N2"), DEVOLVER: c("DEVOLVER")};
+  $("#filtros").innerHTML = Object.entries(grupos).map(([k, v]) => `<button data-f="${k}" class="${k === filtro ? "on" : ""}">${k === "todos" ? "Todos" : NOMES[k]} (${v})</button>`).join("");
+  $("#filtros").querySelectorAll("button").forEach(b => b.onclick = () => { filtro = b.dataset.f; desenharTriagem(); });
+  const lista = SUG.filter(s => filtro === "todos" || s.status === filtro);
+  $("#tabela").innerHTML = lista.length ? lista.map(s => {
+    const dest = s.destino_final || s.destino_sugerido;
+    const pq = [...(s.erros_validacao || []), ...(s.alertas || []).filter(a => !a.startsWith("dados insuficientes")), ...(s.motivos || []).map(m => m.split(":")[0])];
+    return `<tr class="${s.status === "REVISAO" ? "clic" : ""}" data-id="${esc(s.caso_id)}"><td><b>${esc(s.caso_id)}</b><div class="mut">${esc(s.cliente)}</div></td><td>${esc(s.canal)}<div class="mut">${esc(s.tipo_infracao)}</div></td><td>${selo(s.status)}${s.auditoria ? ' <span class="mut">auditoria</span>' : ""}</td><td>${selo(dest, dest)}</td><td class="mut">${esc(pq.join(" · ") || s.playbook?.split(":")[0] || "")}${s.motivo_humano ? `<div>Pessoa: ${esc(s.motivo_humano)}</div>` : ""}</td></tr>`;
+  }).join("") : `<tr><td colspan="5" class="vazio">Nenhum caso aqui. Rode a triagem para começar.</td></tr>`;
+  $("#tabela").querySelectorAll("tr.clic").forEach(tr => tr.onclick = () => { focoCaso = tr.dataset.id; abrir("revisao"); });
+}
+$("#rodar").onclick = async () => {
+  $("#msg-triagem").textContent = "Triando…";
+  try { await api("/api/triagem", {method: "POST", body: {provedor: $("#provedor").value}}); await carregarSug(); $("#msg-triagem").textContent = "Triagem concluída. Decisões anteriores foram descartadas."; }
+  catch (e) { $("#msg-triagem").innerHTML = `<span class="erro">${esc(e.message)}</span>`; }
+};
+$("#exportar").onclick = async () => {
+  const r = await api("/api/exportar", {method: "POST"});
+  $("#msg-triagem").textContent = `Enviado ao sistema (simulado): ${r.inseridos} novos, ${r.atualizados} atualizados, ${r.ja_existentes} já existiam, ${r.pendentes_revisao} aguardam revisão.`;
+};
+
+// revisão
+let focoCaso = null, t0 = 0, relogio = null;
+function cronometrar(el) { t0 = performance.now(); clearInterval(relogio); relogio = setInterval(() => { const e = document.querySelector(el); if (e) e.textContent = `${fmt((performance.now() - t0) / 1000, 0)} s neste caso`; }, 500); }
+function proximoCaso() {
+  const fila = SUG.filter(s => s.status === "REVISAO");
+  const s = fila.find(x => x.caso_id === focoCaso) || fila[0];
+  focoCaso = null;
+  if (!s) { clearInterval(relogio); $("#caso-atual").innerHTML = `<div class="bloco vazio">${SUG.length ? "Fila vazia. Todos os casos em revisão foram decididos. Veja o resultado em <b>Antes e depois</b>." : "Rode a triagem para gerar a fila."}</div>`; return; }
+  const d = s.destino_sugerido, n2 = d === "N2", sinais = Object.entries(s.sinais_ia || {}).filter(([, v]) => v).map(([k]) => k.replace("_", " "));
+  const p = s.pacote_passagem || {};
+  $("#caso-atual").innerHTML = `<div class="bloco">
+    <div class="linha" style="justify-content:space-between"><div><b style="font-size:18px">${esc(s.caso_id)}</b> <span class="mut">${esc(s.cliente)} · ${esc(s.canal)} · ${esc(s.tipo_infracao)}</span></div><span class="mut">${fila.length} na fila</span></div>
+    <div class="caso">
+      <div><p class="desc">${esc(s.resumo_ia || "(sem texto)")}</p>
+        <dl class="campos"><dt>Prioridade</dt><dd>${esc(s.prioridade)}</dd><dt>Infrator</dt><dd>${esc(p.infrator_tipo || "—")}</dd><dt>Reincidências</dt><dd>${esc(p.reincidencias ?? "—")}</dd><dt>URL</dt><dd>${esc(p.url || "—")}</dd><dt>Regras</dt><dd>${esc((s.motivos || []).join("; ") || "nenhuma regra obrigatória: N1")}</dd></dl></div>
+      <div class="sugestao" style="--c:var(--${n2 ? "n2" : "n1"});--cc:var(--${n2 ? "n2" : "n1"}-claro)">
+        <div class="mut">Sugestão</div><div class="dest">${esc(d)}</div>
+        <div class="mut" style="margin-top:6px">IA: ${esc(sinais.join(", ") || "sem sinais de exceção")} · confiança ${s.confianca_ia == null ? "—" : fmt(s.confianca_ia, 2)}</div>
+        ${(s.alertas || []).map(a => `<div class="alerta">${esc(a)}</div>`).join("")}
+      </div>
+    </div>
+    <div class="acoes">
+      <button class="btn pri" data-a="confirmar">Confirmar ${esc(d)}<kbd>C</kbd></button>
+      <button class="btn n1" data-a="N1">Corrigir para N1<kbd>1</kbd></button>
+      <button class="btn n2" data-a="N2">Corrigir para N2<kbd>2</kbd></button>
+      <button class="btn" data-a="DEVOLVER">Devolver<kbd>D</kbd></button>
+      <button class="btn" data-a="rejeitar">Rejeitar sugestão<kbd>R</kbd></button>
+      <input class="motivo" id="motivo" placeholder="Motivo (obrigatório para corrigir)">
+      <span class="relogio" id="relogio"></span>
+    </div><div id="erro-rev"></div></div>`;
+  cronometrar("#relogio");
+  $("#caso-atual").querySelectorAll("[data-a]").forEach(b => b.onclick = () => decidir(s, b.dataset.a));
+}
+async function decidir(s, a) {
+  const tempo = Math.round((performance.now() - t0) / 100) / 10, motivo = $("#motivo").value.trim();
+  let body = {caso_id: s.caso_id, tempo_s: tempo, motivo};
+  if (a === "confirmar" || a === s.destino_sugerido) body.decisao = "confirmar";
+  else if (a === "rejeitar") body.decisao = "rejeitar";
+  else { if (!motivo) { $("#erro-rev").innerHTML = `<div class="erro">Escreva o motivo da correção. Ele vai para o registro e para o ajuste das regras.</div>`; $("#motivo").focus(); return; } body = {...body, decisao: "corrigir", destino_final: a}; }
+  try { await api("/api/revisao", {method: "POST", body}); await carregarSug(); proximoCaso(); }
+  catch (e) { $("#erro-rev").innerHTML = `<div class="erro">${esc(e.message)}</div>`; }
+}
+document.addEventListener("keydown", e => {
+  if (e.target.tagName === "INPUT" || !$("#revisao").classList.contains("on") && !$("#base").classList.contains("on")) return;
+  const m = {c: "confirmar", "1": "N1", "2": "N2", d: "DEVOLVER", r: "rejeitar"}[e.key.toLowerCase()];
+  if (!m) return;
+  const b = document.querySelector(`.tela.on [data-a="${m}"]`); if (b) { e.preventDefault(); b.click(); }
+});
+
+// linha de base
+let BASE = [], feitosBase = new Set();
+async function proximoBase() {
+  if (!BASE.length) BASE = await api("/api/linha-base/casos?limite=15");
+  const c = BASE.find(x => !feitosBase.has(x.caso_id));
+  $("#c-base").textContent = feitosBase.size;
+  if (!c) { clearInterval(relogio); $("#base-atual").innerHTML = `<div class="bloco vazio">${feitosBase.size} casos cronometrados. Agora faça a <b>Fila de revisão</b> e depois veja <b>Antes e depois</b>.<div style="margin-top:12px"><button class="btn" id="refazer">Refazer a linha de base</button></div></div>`; $("#refazer").onclick = async () => { await api("/api/linha-base", {method: "DELETE"}); feitosBase.clear(); proximoBase(); }; return; }
+  $("#base-atual").innerHTML = `<div class="bloco">
+    <div class="linha" style="justify-content:space-between"><b style="font-size:18px">${esc(c.caso_id)}</b><span class="mut">${feitosBase.size + 1} de ${BASE.length}</span></div>
+    <p class="desc" style="font-size:19px;max-width:60ch">${esc(c.descricao)}</p>
+    <dl class="campos"><dt>Cliente</dt><dd>${esc(c.cliente)} (${esc(c.plano)})</dd><dt>Canal · tipo</dt><dd>${esc(c.canal)} · ${esc(c.tipo_infracao)}</dd><dt>Infrator</dt><dd>${esc(c.infrator_tipo)}</dd><dt>Reincidências</dt><dd>${esc(c.reincidencias)}</dd><dt>URL</dt><dd>${esc(c.url_infracao || "—")}</dd><dt>Print</dt><dd>${esc(c.evidencia_print)}</dd><dt>Captura · entrada</dt><dd>${esc(c.data_captura)} · ${esc(c.data_entrada)}</dd></dl>
+    <div class="acoes"><button class="btn n1" data-a="N1">N1<kbd>1</kbd></button><button class="btn n2" data-a="N2">N2<kbd>2</kbd></button><button class="btn" data-a="DEVOLVER">Devolver<kbd>D</kbd></button><span class="relogio" id="relogio-b"></span></div></div>`;
+  cronometrar("#relogio-b");
+  $("#base-atual").querySelectorAll("[data-a]").forEach(b => b.onclick = async () => {
+    await api("/api/linha-base", {method: "POST", body: {caso_id: c.caso_id, destino: b.dataset.a, tempo_s: Math.round((performance.now() - t0) / 100) / 10}});
+    feitosBase.add(c.caso_id); proximoBase();
+  });
+}
+
+// resultado
+$("#medir").onclick = async () => {
+  $("#msg-medir").textContent = "Calculando…";
+  try {
+    const r = await api("/api/medicao"), a = r.antes_v0, d = r.depois_v1;
+    $("#msg-medir").textContent = `Fonte da IA: ${r.provedor_ia} · decisões: ${r.fonte_decisoes}`;
+    const linhas = [["Acerto do destino antes da revisão", a.acuracia_pct + "%", d.acuracia_sugestao_pct + "%"],
+      ["Acerto do destino final", a.acuracia_pct + "%", d.acuracia_final_pct + "%"],
+      ["Casos de N2 que iriam para N1", a.n2_perdidos, d.n2_perdidos_em_automatico],
+      ["Inválidos que chegam ao analista", a.invalidos_que_chegam_ao_analista, 0],
+      ["Toques humanos na triagem", a.toques_humanos_triagem, d.toques_humanos_triagem]];
+    const t = r.tempos, tempo = t.media_triagem_manual_s != null
+      ? `<table><tr><th></th><th>Antes (sem sugestão)</th><th>Depois (revisão)</th></tr><tr><td>Segundos por decisão (média)</td><td>${fmt(t.media_triagem_manual_s)}</td><td>${fmt(t.media_revisao_s)}</td></tr><tr><td>Segundos humanos na amostra</td><td>${fmt(t.segundos_humanos_amostra_antes, 0)}</td><td>${fmt(t.segundos_humanos_amostra_depois, 0)}</td></tr></table><p class="mut">${esc(t.status)}. ${t.casos_cronometrados_manual} casos na linha de base, ${t.revisoes_cronometradas} revisões.</p>`
+      : `<p class="mut">Tempo ainda não medido: faça a Linha de base e a Fila de revisão.</p>`;
+    const cor = r.veredito.startsWith("SUCESSO") ? "ok" : r.veredito.startsWith("FALHA") ? "risco" : "alerta";
+    const nomes = {n2_perdidos_auto: "Nenhum caso de N2 em automático para N1", erro_auto: "Erro no automático ≤ 3%", acuracia_final: "Acerto final ≥ 97%", toques_humanos: "Toques humanos ≤ 40% da base", invalidos: "100% dos inválidos devolvidos"};
+    $("#medicao").innerHTML = `<div class="veredito" style="background:var(--${cor}-claro);color:var(--${cor === "alerta" ? "alerta" : cor})">${esc(r.veredito)}</div>
+      <div class="grade" style="margin-top:16px"><div class="bloco"><b>Qualidade e esforço</b><table><tr><th></th><th>Antes (v0)</th><th>Depois (v1)</th></tr>${linhas.map(l => `<tr><td>${l[0]}</td><td>${l[1]}</td><td><b>${l[2]}</b></td></tr>`).join("")}</table>
+      <p class="mut">Automático ${d.auto_pct}% · revisão ${d.revisao_pct}% · corrigidos pela pessoa: ${esc(d.sugestoes_corrigidas_pelo_humano.join(", ") || "nenhum")}${d.pendentes_sem_decisao?.length ? ` · <span class="ruim">sem decisão: ${esc(d.pendentes_sem_decisao.join(", "))}</span>` : ""}</p></div>
+      <div class="bloco"><b>Critérios definidos antes</b><table>${Object.entries(r.checks).map(([k, v]) => `<tr><td>${nomes[k]}</td><td class="${v ? "ok" : "ruim"}">${v ? "atende" : "não atende"}</td></tr>`).join("")}</table>
+      <p class="mut">Com 0 erro em ${Math.round(d.auto_pct * r.amostra / 100)} automáticos, o erro real ainda pode chegar a ~${fmt(300 / Math.max(1, Math.round(d.auto_pct * r.amostra / 100)), 0)}% (regra de três). Para afirmar ≤ 3%, são precisos ~100 automáticos sem erro.</p></div>
+      <div class="bloco"><b>Tempo</b>${tempo}</div></div>`;
+  } catch (e) { $("#msg-medir").innerHTML = `<span class="erro">${esc(e.message)}</span>`; }
+};
+
+// capacidade
+let P = null;
+const CAMPOS_N = [["analistas_atuais", "Analistas hoje"], ["equipe", "Equipe a testar"], ["entradas_semana", "Entradas/semana"], ["acoes_por_caso", "Ações por caso"], ["min_por_acao_atual", "Min por ação hoje"], ["min_por_acao_projetado", "Min por ação projetado"], ["fila_inicial", "Fila inicial"], ["fila_alvo_dias_uteis", "Fila-alvo (dias úteis)"]];
+const CAMPOS_C = [["jornada_horas_semana", "Horas por semana", 1], ["disponibilidade_execucao", "Disponível para casos (%)", 100], ["crescimento_entradas", "Crescimento de entradas (%)", 100], ["utilizacao_alvo", "Utilização-alvo (%)", 100], ["janela_reducao_fila_semanas", "Janela da fila (semanas)", 1]];
+const EQ = {N1: 10, N2: 11};
+async function calcCap(ev) {
+  if (!P) { P = (await api("/api/capacidade", {method: "POST", body: {}})).parametros; desenharPar(); }
+  const r = await api("/api/capacidade", {method: "POST", body: {parametros: P, equipe: EQ}});
+  const cores = ["var(--n1)", "var(--n1)", "var(--n2)", "var(--n2)"], tra = ["", "6 4", "", "6 4"];
+  const series = Object.entries(r.filas), W = 760, H = 240, pad = 40;
+  const max = Math.max(50, ...series.flatMap(([, v]) => v.fila.map(f => f.fila_fim)));
+  const x = i => pad + i * (W - pad - 10) / 11, y = v => H - 24 - v / max * (H - 40);
+  let svg = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Fila por semana">`;
+  for (let k = 0; k <= 4; k++) { const v = max * k / 4; svg += `<line x1="${pad}" x2="${W - 10}" y1="${y(v)}" y2="${y(v)}" stroke="var(--linha)"/><text x="${pad - 6}" y="${y(v) + 4}" text-anchor="end">${fmt(v, 0)}</text>`; }
+  for (let i = 0; i < 12; i++) svg += `<text x="${x(i)}" y="${H - 6}" text-anchor="middle">${i + 1}</text>`;
+  series.forEach(([, v], j) => { svg += `<polyline fill="none" stroke="${cores[j]}" stroke-width="2.5" stroke-dasharray="${tra[j]}" points="${v.fila.map((f, i) => `${x(i)},${y(f.fila_fim)}`).join(" ")}"/>`; });
+  $("#grafico").innerHTML = svg + "</svg>";
+  $("#leg").innerHTML = series.map(([k, v], j) => `<span style="color:${cores[j]};margin-left:12px">${j % 2 ? "- - -" : "——"} ${esc(k)}: saldo <b class="${v.resultado.saldo >= 0 ? "ok" : "ruim"}">${fmt(v.resultado.saldo)}</b>/sem, utilização ${fmt(v.resultado.utilizacao * 100, 0)}%</span>`).join("<br>");
+  $("#dimens").innerHTML = `<table><tr><th>Nível</th><th>Tempo por ação</th><th>Utilização</th><th>Casos/semana</th><th>Pessoas</th></tr>${r.dimensionamento.map(d => `<tr><td>${selo(d.nivel, d.nivel)}</td><td>${esc(d.tempo)}</td><td>${fmt(d.utilizacao * 100, 0)}%</td><td>${fmt(d.casos_semana)}</td><td><b>${d.pessoas}</b> <span class="mut">(${fmt(d.fte, 2)})</span></td></tr>`).join("")}</table><p class="mut">Minutos de execução por analista: ${fmt(r.min_disponiveis, 0)} por semana.</p>`;
+}
+function desenharPar() {
+  $("#par-comuns").innerHTML = "<b>Premissas</b>" + CAMPOS_C.map(([k, l, m]) => `<label class="par">${l}<input type="number" step="any" data-c="${k}" data-m="${m}" value="${+(P[k] * m).toFixed(2)}"></label>`).join("");
+  for (const n of ["N1", "N2"]) $("#par-" + n).innerHTML = `<b>${selo(n, n)}</b>` + CAMPOS_N.map(([k, l]) => `<label class="par">${l}<input type="number" step="any" data-n="${n}" data-k="${k}" value="${k === "equipe" ? EQ[n] : P.niveis[n][k]}"></label>`).join("");
+  document.querySelectorAll("#capacidade input").forEach(i => i.oninput = () => {
+    const v = parseFloat(i.value); if (isNaN(v)) return;
+    if (i.dataset.c) P[i.dataset.c] = v / +i.dataset.m;
+    else if (i.dataset.k === "equipe") EQ[i.dataset.n] = v;
+    else P.niveis[i.dataset.n][i.dataset.k] = v;
+    calcCap();
+  });
+}
+
+// registro
+async function carregarLog() {
+  const l = await api("/api/log?n=80");
+  $("#log").innerHTML = l.length ? l.map(e => {
+    const det = e.evento === "SUGESTAO" ? `${e.status} → ${e.destino}${e.alertas?.length ? " · " + e.alertas.join("; ") : ""}`
+      : e.evento === "DECISAO_HUMANA" ? `${e.decisao}: ${e.sugerido} → ${e.final}${e.motivo ? " · " + e.motivo : ""}${e.tempo_s != null ? ` · ${e.tempo_s} s` : ""} · ${e.revisor}`
+      : JSON.stringify(Object.fromEntries(Object.entries(e).filter(([k]) => !["em", "evento", "caso_id"].includes(k))));
+    return `<tr><td class="mut">${esc(new Date(e.em).toLocaleString("pt-BR"))}</td><td>${esc(e.evento)}</td><td>${esc(e.caso_id || "")}</td><td>${esc(det)}</td></tr>`;
+  }).join("") : `<tr><td colspan="4" class="vazio">Sem eventos ainda.</td></tr>`;
+}
+
+estado().then(carregarSug);
+</script>
+</body>
+</html>
