@@ -118,6 +118,9 @@ python -m src.triagem sugerir --provedor indisponivel         # IA fora do ar
 python -m src.triagem sugerir --entrada dados/casos_volume.csv --saida saidas/volume
 python -m src.triagem manual --limite 15                      # linha de base cronometrada
 python -m src.triagem sugerir --provedor anthropic            # LLM real (opcional)
+python -m src.triagem sugerir --provedor gravado:prompt_v2    # respostas reais gravadas (Muse via MCP)
+python -m src.medicao --provedor gravado:prompt_v2            # medição com o LLM real
+python -m src.medicao --casos dados/casos_validacao.csv        # conjunto de validação (20 casos novos)
 ```
 
 ### LLM real sem API (via chat)
@@ -179,7 +182,8 @@ Arquivos gerados: `sugestoes.json/.csv`, `fila_revisao.csv` (o que a pessoa prec
 ## Limitações
 
 - A IA padrão é **simulada** por palavras-chave (erra negações de propósito, para demonstrar a trava).
-  O provedor Anthropic está implementado, mas os resultados documentados não vêm dele.
+  Há uma rodada com LLM real (Muse Spark via MCP, prompt v2), documentada em TESTES.md 4b; ela reprovou no critério de esforço
+  e originou o prompt v3.
 - Dados, gabarito e decisões humanas de exemplo são fictícios e escritos pelo autor: há viés; a validação real é o piloto.
 - Tempo humano ainda não medido (modos cronometrados disponíveis). Nenhum número da amostra é extrapolado para a operação.
 - Integração com o sistema próprio simulada por arquivo; sem autenticação, filas reais ou concorrência.

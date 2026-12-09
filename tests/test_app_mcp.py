@@ -74,6 +74,8 @@ def test_mcp_lista_registra_e_recusa(tmp_path):
                             confianca=0.9, resumo="r", justificativa="j", modelo="teste")
                 ok = json.loads((await s.call_tool("registrar_analise", {**base, "caso_id": "C001", "destino_sugerido": "N1"})).content[0].text)
                 ruim = json.loads((await s.call_tool("registrar_analise", {**base, "caso_id": "C002", "destino_sugerido": "N3"})).content[0].text)
+                val = json.loads((await s.call_tool("casos_pendentes", {"conjunto": "validacao", "limite": 100})).content[0].text)
+                assert val["pendentes_total"] == 20 and val["casos"][0]["caso_id"] == "H001"
                 return nomes, pend, ok, ruim
 
     nomes, pend, ok, ruim = asyncio.run(rodar())

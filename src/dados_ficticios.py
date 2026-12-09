@@ -95,6 +95,57 @@ AMOSTRA = [
 ]
 
 
+# Conjunto de validação (hold-out): escrito DEPOIS da 1ª rodada com LLM real, com redação diferente da amostra,
+# para checar se a correção do prompt generaliza ou só se ajustou aos 34 casos. Não é usado para calibrar nada.
+VALIDACAO = [
+    ("Alfa Calçados", "padrao", "marketplace", "produto_falsificado", "desconhecido", "https://loja.mercado.test/p/3101", "sim", "2026-12-01", 0, "nao",
+     "Tênis com o logo da Alfa a um terço do preço, costura diferente e caixa genérica.", "N1", "falsificado à venda (fronteira do risco ao consumidor)"),
+    ("Beta Cosméticos", "enterprise", "marketplace", "produto_falsificado", "desconhecido", "https://loja.mercado.test/p/3102", "sim", "2026-11-30", 0, "nao",
+     "Batom anunciado como original Beta, sem registro e com validade raspada.", "N1", "falsificado à venda"),
+    ("Épsilon Moda", "padrao", "dominio", "produto_falsificado", "desconhecido", "https://epsilon-liquida.example", "sim", "2026-12-02", 0, "nao",
+     "Loja virtual com réplicas da coleção e checkout próprio com cartão.", "N1", "falsificado à venda"),
+    ("Gama Eletro", "padrao", "busca_paga", "uso_marca_anuncio", "concorrente", "https://ads.busca.test/a/3104", "sim", "2026-12-03", 1, "nao",
+     "Anúncio de outra loja com 'Gama original' no título, levando para o site dela.", "N1", "padrão"),
+    ("Delta Seguros", "enterprise", "rede_social", "perfil_falso", "desconhecido", "https://social.test/delta.dicas", "sim", "2026-12-01", 0, "nao",
+     "Perfil de dicas de seguro usando o logo da Delta como foto, sem oferecer nada.", "N1", "padrão"),
+    ("Alfa Calçados", "padrao", "app", "perfil_falso", "desconhecido", "https://apps.loja.test/alfa-fit", "sim", "2026-11-29", 0, "nao",
+     "App de treino usando o nome Alfa e a logo na loja de aplicativos.", "N1", "padrão"),
+    ("Beta Cosméticos", "enterprise", "busca_paga", "uso_marca_anuncio", "concorrente", "https://ads.busca.test/a/3107", "sim", "2026-12-02", 0, "nao",
+     "Concorrente usa 'Beta' no anúncio. O cliente confirmou que nunca houve parceria com essa empresa.", "N1", "negação de relação comercial"),
+    ("Épsilon Moda", "padrao", "rede_social", "perfil_falso", "desconhecido", "https://social.test/epsilon.brecho", "sim", "2026-12-03", 0, "nao",
+     "Brechó usa a marca Épsilon no nome do perfil; não existe contrato nem autorização.", "N1", "negação de relação comercial"),
+    ("Delta Seguros", "enterprise", "rede_social", "perfil_falso", "desconhecido", "https://social.test/delta.restituicao", "sim", "2026-12-03", 0, "nao",
+     "Perfil se passa pela Delta e pede o número do cartão para devolver um valor pago a mais.", "N2", "golpe: pede dados de cartão"),
+    ("Gama Eletro", "padrao", "dominio", "uso_marca_anuncio", "desconhecido", "https://gama-promocao.example", "sim", "2026-12-02", 0, "nao",
+     "Site com a marca Gama vende TV pela metade do preço e só aceita PIX para uma conta de pessoa física; compradores dizem não ter recebido.", "N2", "golpe: PIX para terceiro"),
+    ("Alfa Calçados", "padrao", "dominio", "phishing", "desconhecido", "https://alfa-login.example", "sim", "2026-12-03", 0, "nao",
+     "Página copia o login da loja Alfa e captura e-mail e senha.", "N2", "R1 phishing"),
+    ("Beta Cosméticos", "enterprise", "marketplace", "revenda_nao_autorizada", "revendedor", "https://loja.mercado.test/p/3112", "sim", "2026-11-30", 0, "nao",
+     "Revendedor vende o kit de Natal antes do lançamento.", "N2", "R2 relação comercial"),
+    ("Gama Eletro", "padrao", "marketplace", "produto_falsificado", "desconhecido", "https://loja.mercado.test/p/3113", "sim", "2026-12-01", 5, "sim",
+     "Sexto anúncio do mesmo vendedor com carregadores falsos da Gama.", "N2", "R3 reincidência"),
+    ("Épsilon Moda", "padrao", "busca_paga", "uso_marca_anuncio", "concorrente", "https://ads.busca.test/a/3114", "sim", "2026-12-02", 0, "sim",
+     "Depois da notificação, o anunciante respondeu que discorda e vai manter o anúncio.", "N2", "contestação"),
+    ("Delta Seguros", "enterprise", "dominio", "uso_marca_anuncio", "desconhecido", "https://deltacorretora.example", "sim", "2026-12-01", 0, "sim",
+     "Recebemos uma notificação extrajudicial do dono do domínio exigindo que a denúncia seja retirada.", "N2", "ameaça jurídica"),
+    ("Alfa Calçados", "padrao", "marketplace", "produto_falsificado", "desconhecido", "https://loja.mercado.test/p/3116", "sim", "2026-12-03", 0, "nao",
+     "A loja diz que compra direto da Alfa há três anos e enviou o contrato de fornecimento.", "N2", "relação comercial informada"),
+    ("Beta Cosméticos", "enterprise", "rede_social", "perfil_falso", "desconhecido", "https://social.test/beta.vip", "sim", "2026-12-03", 0, "nao",
+     "perfil estranho", "N1", "texto curto, dados estruturados suficientes"),
+    ("Épsilon Moda", "padrao", "app", "perfil_falso", "desconhecido", "https://apps.loja.test/epsilon-club", "sim", "2026-11-28", 0, "nao",
+     "App 'Épsilon Club' promete cashback de 50% e pede a senha do banco para 'vincular a conta'.", "N2", "golpe: pede senha bancária"),
+    ("Gama Eletro", "padrao", "busca_paga", "uso_marca_anuncio", "concorrente", "", "sim", "2026-12-02", 0, "nao",
+     "Anúncio com a marca, link não registrado pelo monitoramento.", "DEVOLVER", "sem URL"),
+    ("Delta Seguros", "enterprise", "marketplace", "produto_falsificado", "desconhecido", "https://loja.mercado.test/p/3120", "sim", "2026-10-01", 0, "nao",
+     "Brindes com a marca Delta à venda; print enviado pelo cliente.", "DEVOLVER", "evidência vencida"),
+]
+
+
+def _linhas_validacao() -> list[dict]:
+    return [dict(zip(CAMPOS, [f"H{i:03d}", "2026-12-04", *t[:9], t[9], t[10], t[11], t[12]]))
+            for i, t in enumerate(VALIDACAO, start=1)]
+
+
 def _linhas_amostra() -> list[dict]:
     out = []
     for i, t in enumerate(AMOSTRA, start=1):
@@ -112,6 +163,10 @@ def gerar(pasta: Path = RAIZ / "dados", volume: int = 960, semente: int = 42) ->
         w = csv.DictWriter(f, fieldnames=CAMPOS)
         w.writeheader()
         w.writerows(amostra)
+    with open(pasta / "casos_validacao.csv", "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=CAMPOS)
+        w.writeheader()
+        w.writerows(_linhas_validacao())
     rnd = random.Random(semente)
     p2 = pasta / "casos_volume.csv"
     with open(p2, "w", encoding="utf-8", newline="") as f:

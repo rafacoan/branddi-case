@@ -108,7 +108,7 @@ def medir(casos_csv: Path = RAIZ / "dados" / "casos_amostra.csv",
         veredito = "SUCESSO NA AMOSTRA: seguir para piloto controlado (não autoriza reduzir equipe)"
     else:
         veredito = "REVISAR: ajustar antes do piloto"
-    res = {"amostra": n, "provedor_ia": provedor, "criterios": c, "antes_v0": antes, "depois_v1": depois,
+    res = {"amostra": n, "provedor_ia": getattr(prov, "nome", provedor), "criterios": c, "antes_v0": antes, "depois_v1": depois,
            "tempos": tempos, "checks": checks, "veredito": veredito}
     (pasta / "resultado.json").write_text(json.dumps(res, ensure_ascii=False, indent=2), encoding="utf-8")
     return res
@@ -119,14 +119,18 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--provedor", default="simulado")
     ap.add_argument("--decisoes", default=str(RAIZ / "dados" / "revisao_exemplo.csv"))
+    ap.add_argument("--casos", default=str(RAIZ / "dados" / "casos_amostra.csv"))
     args = ap.parse_args()
     from .llm import FalhaLLM
     try:
-        r = medir(provedor=args.provedor, decisoes_csv=Path(args.decisoes))
+        r = medir(casos_csv=Path(args.casos), provedor=args.provedor, decisoes_csv=Path(args.decisoes))
     except FalhaLLM as e:
         raise SystemExit(f"provedor de IA indisponível: {e}")
     a, d = r["antes_v0"], r["depois_v1"]
     print(f"\nAmostra: {r['amostra']} casos fictícios | IA: {r['provedor_ia']}\n")
+    print(f"ANTES DA REVISÃO HUMANA: automático {d['auto_pct']}% | revisão {d['revisao_pct']}% | erros no automático "
+          f"{len(d['erros_em_automatico'])} | N2 em automático para N1 {d['n2_perdidos_em_automatico']} | "
+          f"acerto da sugestão {d['acuracia_sugestao_pct']}%\n")
     print(f"{'indicador':42} {'antes (v0)':>12} {'depois (v1)':>12}")
     for rot, x, y in [("acurácia do destino final (%)", a["acuracia_pct"], d["acuracia_final_pct"]),
                       ("transferências indevidas ao N2", a["transferencias_indevidas_n2"], d["transferencias_indevidas_n2"]),

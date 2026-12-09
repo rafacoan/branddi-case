@@ -1,7 +1,9 @@
-# Prompt da etapa de IA da triagem (versão 2)
+# Prompt da etapa de IA da triagem (versão 3)
 
-Usado por `src/llm.py` (`ProvedorAnthropic`). O provedor simulado não usa este texto: ele imita
-o formato de saída com regras de palavras-chave, para a demonstração rodar sem custo e sem rede.
+Usado pelo servidor MCP (`src/mcp_server.py`), pelo modo em lote (`src/llm_lote.py`) e pelo `ProvedorAnthropic`.
+Mudanças em relação à v2 (`prompts/historico/triagem_llm_v2.md`), a partir das revisões da 1ª rodada com LLM real:
+1. `risco_consumidor` passou a ter fronteira explícita: produto falsificado à venda NÃO é risco ao consumidor neste sinal.
+2. A escala de `confianca` ganhou âncoras, porque a v2 não dizia o que 0,85 significa.
 
 ---
 
@@ -14,13 +16,19 @@ Sinais (true/false):
 - `relacao_comercial`: o texto indica que o infrator tem acordo, contrato ou parceria ATIVA com o cliente.
   Atenção a negações: "não há acordo" é false.
 - `ameaca_juridica`: menção a advogado, processo, notificação judicial ou extrajudicial recebida.
-- `risco_consumidor`: golpe, coleta de dados, pagamento falso, risco direto ao consumidor final.
+- `risco_consumidor`: o consumidor é induzido a PAGAR ou ENTREGAR DADOS a um golpista (PIX ou boleto para terceiro,
+  pedido de senha, CPF ou cartão, falso atendimento, falsa indenização). Venda de produto falsificado, réplica,
+  preço muito baixo, embalagem diferente ou anúncio usando a marca NÃO tornam este sinal true: esses casos são
+  tratativa padrão de propriedade intelectual.
 
 Campos:
 - `resumo`: até 25 palavras, factual, sem inventar dados que não estão no texto.
 - `destino_sugerido`: "N1" se for tratativa padronizada; "N2" se algum sinal acima for true.
-- `confianca`: número de 0 a 1. Use menos de 0.7 se o texto for curto, ambíguo ou contraditório.
-- `justificativa`: uma frase citando o trecho que motivou cada sinal true.
+- `confianca`: número de 0 a 1, com estas âncoras:
+  - 0,9 a 1: o texto é claro e você conseguiu confirmar ou descartar cada sinal com um trecho específico.
+  - 0,7 a 0,89: o texto é claro em geral, mas algum sinal depende de interpretação.
+  - abaixo de 0,7: texto curto, ambíguo ou contraditório; uma pessoa precisa ler.
+- `justificativa`: uma frase citando o trecho que motivou cada sinal true, ou dizendo por que nenhum se aplica.
 
 Formato:
 ```json

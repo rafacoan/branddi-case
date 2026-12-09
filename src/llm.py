@@ -108,20 +108,38 @@ class ProvedorQuebrado:
         return validar_resposta({"destino": "N2", "confianca": "alta"})
 
 
+def versao_prompt() -> str:
+    """Lê 'versão N' do cabeçalho de prompts/triagem_llm.md."""
+    m = re.search(r"vers[aã]o\s+(\d+)", (RAIZ / "prompts" / "triagem_llm.md").read_text(encoding="utf-8").splitlines()[0])
+    return f"v{m.group(1)}" if m else "v?"
+
+
+def arquivo_respostas(versao: str | None = None) -> Path:
+    return RAIZ / "dados" / f"respostas_llm_prompt_{versao or versao_prompt()}.json"
+
+
+def arquivos_respostas() -> list[Path]:
+    return sorted((RAIZ / "dados").glob("respostas_llm_prompt_v*.json"))
+
+
 class ProvedorGravado:
     """Respostas de um LLM real coletadas via chat (src/llm_lote.py), reproduzidas sem rede.
     Casos sem resposta gravada contam como IA indisponível (vão para regras + revisão)."""
     nome = "gravado"
 
-    def __init__(self, arquivo: Path | None = None, casos: Path | None = None):
+    def __init__(self, arquivo: Path | None = None):
         import csv
-        arq = arquivo or RAIZ / "dados" / "respostas_llm.json"
+        arq = arquivo or (arquivos_respostas() or [arquivo_respostas()])[-1]
         if not arq.exists():
-            raise FalhaLLM(f"{arq.name} não existe: rode 'python -m src.llm_lote exportar' e depois 'importar'")
+            raise FalhaLLM(f"{arq.name} não existe: rode o agente via MCP ou 'python -m src.llm_lote'")
         d = json.loads(arq.read_text(encoding="utf-8"))
-        self.nome = f"gravado ({d.get('modelo', '?')}, {d.get('data', '?')})"
-        with open(casos or RAIZ / "dados" / "casos_amostra.csv", encoding="utf-8", newline="") as f:
-            desc_para_id = {l["descricao"].strip(): l["caso_id"] for l in csv.DictReader(f)}
+        self.nome = f"gravado ({d.get('modelo', '?')}, prompt {d.get('versao_prompt', '?')}, {d.get('data', '?')})"
+        desc_para_id = {}
+        for nome in ("casos_amostra.csv", "casos_validacao.csv"):
+            p = RAIZ / "dados" / nome
+            if p.exists():
+                with open(p, encoding="utf-8", newline="") as f:
+                    desc_para_id.update({l["descricao"].strip(): l["caso_id"] for l in csv.DictReader(f)})
         self.por_desc = {desc: d["respostas"][cid] for desc, cid in desc_para_id.items() if cid in d["respostas"]}
 
     def analisar(self, descricao: str) -> dict:
@@ -132,5 +150,7 @@ class ProvedorGravado:
 
 
 def obter_provedor(nome: str):
+    if nome.startswith("gravado:"):           # ex.: gravado:prompt_v2
+        return ProvedorGravado(RAIZ / "dados" / f"respostas_llm_{nome.split(':', 1)[1]}.json")
     return {"simulado": ProvedorSimulado, "anthropic": ProvedorAnthropic, "gravado": ProvedorGravado,
             "indisponivel": ProvedorIndisponivel, "quebrado": ProvedorQuebrado}[nome]()

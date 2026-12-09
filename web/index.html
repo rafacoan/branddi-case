@@ -109,8 +109,9 @@ pre{white-space:pre-wrap;font-size:12.5px;margin:0}
   <h2>Triagem</h2>
   <p class="sub">Valida os dados, aplica as regras obrigatórias e lê o texto com IA. Quando regra e IA discordam, ou a confiança é baixa, o caso vai para uma pessoa.</p>
   <div class="bloco linha">
+    <label>Casos <select id="conjunto"><option value="amostra">Amostra (34)</option><option value="validacao">Validação, casos novos (20)</option></select></label>
     <label>Fonte da análise de texto <select id="provedor"></select></label>
-    <button class="btn pri" id="rodar">Triar os 34 casos</button>
+    <button class="btn pri" id="rodar">Triar os casos</button>
     <button class="btn" id="exportar">Enviar ao sistema</button>
     <span class="mut" id="msg-triagem"></span>
   </div>
@@ -138,7 +139,7 @@ pre{white-space:pre-wrap;font-size:12.5px;margin:0}
 <!-- RESULTADO -->
 <section class="tela" id="resultado">
   <h2>Antes e depois</h2>
-  <p class="sub">Mesmos 34 casos. Critérios fixados antes do teste. Amostra pequena: autoriza piloto, não redução de equipe.</p>
+  <p class="sub">Mesmos casos da última triagem. Critérios fixados antes do teste. Amostra pequena: autoriza piloto, não redução de equipe.</p>
   <div class="bloco linha"><button class="btn pri" id="medir">Calcular com as decisões atuais</button><span class="mut" id="msg-medir"></span></div>
   <div id="medicao"></div>
 </section>
@@ -194,6 +195,7 @@ async function estado() {
   const sel = $("#provedor"), atual = sel.value || e.provedor;
   sel.innerHTML = Object.entries(e.provedores).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join("");
   if (e.provedores[atual]) sel.value = atual;
+  $("#conjunto").value = e.conjunto || "amostra";
 }
 $("#automacao").onchange = async ev => { await api("/api/automacao", {method: "POST", body: {ativa: ev.target.checked}}); $("#msg-triagem").textContent = ev.target.checked ? "Automação ligada. Rode a triagem de novo." : "Automação desligada: a próxima triagem manda tudo para revisão."; };
 
@@ -221,7 +223,7 @@ function desenharTriagem() {
 }
 $("#rodar").onclick = async () => {
   $("#msg-triagem").textContent = "Triando…";
-  try { await api("/api/triagem", {method: "POST", body: {provedor: $("#provedor").value}}); await carregarSug(); $("#msg-triagem").textContent = "Triagem concluída. Decisões anteriores foram descartadas."; }
+  try { await api("/api/triagem", {method: "POST", body: {provedor: $("#provedor").value, conjunto: $("#conjunto").value}}); await carregarSug(); $("#msg-triagem").textContent = "Triagem concluída. Decisões anteriores foram descartadas."; }
   catch (e) { $("#msg-triagem").innerHTML = `<span class="erro">${esc(e.message)}</span>`; }
 };
 $("#exportar").onclick = async () => {
@@ -302,7 +304,7 @@ $("#medir").onclick = async () => {
   $("#msg-medir").textContent = "Calculando…";
   try {
     const r = await api("/api/medicao"), a = r.antes_v0, d = r.depois_v1;
-    $("#msg-medir").textContent = `Fonte da IA: ${r.provedor_ia} · decisões: ${r.fonte_decisoes}`;
+    $("#msg-medir").textContent = `Casos: ${r.conjunto} (${r.amostra}) · fonte da IA: ${r.provedor_ia} · decisões: ${r.fonte_decisoes}`;
     const linhas = [["Acerto do destino antes da revisão", a.acuracia_pct + "%", d.acuracia_sugestao_pct + "%"],
       ["Acerto do destino final", a.acuracia_pct + "%", d.acuracia_final_pct + "%"],
       ["Casos de N2 que iriam para N1", a.n2_perdidos, d.n2_perdidos_em_automatico],

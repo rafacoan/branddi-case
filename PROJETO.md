@@ -310,4 +310,5 @@ da seção 4.4.
 |---|---|
 | **Cálculo teórico** | Capacidades, saldos, filas e pessoas necessárias (seção 1), verificados por `tests/test_capacidade.py`. |
 | **Resultado do protótipo** | Em 34 casos fictícios: 0 erros nos 23 automáticos, 94% de acerto da sugestão antes da revisão, toques humanos de 34 para 10, 4 de 4 inválidos devolvidos (`TESTES.md`). Pela regra de três, isso ainda admite até 13% de erro: prova o funcionamento, não a meta de 97%. |
+| **Resultado com LLM real** | Muse Spark via MCP, prompt v2: segurança mantida (0 erro automático), mas 50% dos casos em revisão, acima do limite de 40%. Gerou o prompt v3 e o conjunto de validação (TESTES.md 4b). |
 | **Hipótese para produção** | Tempos por atividade da seção 2, ganho de 3,5 min por caso com M1, 12 → 9 min no N2 com M2, proporção de inválidos e de casos em revisão na operação real. |

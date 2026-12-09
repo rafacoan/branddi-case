@@ -16,10 +16,10 @@ import json
 import re
 from pathlib import Path
 
-from .llm import FalhaLLM, validar_resposta
+from .llm import FalhaLLM, arquivo_respostas, validar_resposta, versao_prompt
 from .triagem import RAIZ, SAIDAS, carregar_casos
 
-RESPOSTAS = RAIZ / "dados" / "respostas_llm.json"
+RESPOSTAS = arquivo_respostas()
 
 
 def exportar(entrada: Path, saida: Path) -> Path:
@@ -46,7 +46,8 @@ def importar(bruto: str, modelo: str, data: str) -> dict:
             out[cid] = validar_resposta(it)
         except FalhaLLM as e:
             erros.append(f"{cid}: {e}")
-    return {"modelo": modelo, "data": data, "coleta": "manual, via chat (sem API)", "respostas": out, "invalidas": erros}
+    return {"modelo": modelo, "data": data, "coleta": "manual, via chat (sem API)", "versao_prompt": versao_prompt(),
+            "respostas": out, "invalidas": erros}
 
 
 def main(argv: list[str] | None = None) -> None:

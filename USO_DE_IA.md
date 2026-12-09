@@ -41,6 +41,9 @@ Trecho do prompt usado na etapa de IA do protótipo (completo em `prompts/triage
 | 5b | Chave de idempotência com caso + versão da regra (reprocessar com regra nova duplicaria) | **Corrigido** (achado no teste de estresse) | Chave só pelo caso; versão como atributo, com histórico | `test_7_*` |
 | 5c | Remanejamento com produtividade plena na 1ª semana | **Corrigido** | Rampa de 50% por 4 semanas: excesso zera em ~5 semanas | `test_rampa_dos_remanejados_para_o_n2` |
 | 6 | Falso positivo da IA simulada em C012 ("link de afiliado" de outra loja) | **Aceito como está** | Mantido de propósito: mostra a trava e a correção humana funcionando | `saidas/decisoes.jsonl`: C012 corrigido para N1 com motivo |
+| 6b | Prompt v2 rodado num LLM real (Muse Spark via MCP): 50% dos casos foram para revisão | **Corrigido** | Prompt v3: fronteira explícita de `risco_consumidor` e âncoras de confiança | TESTES.md 4b: diagnóstico por motivo de revisão |
+| 6c | Baixar o limiar de confiança para 0,75 para reduzir revisões | **Rejeitado** | Limiar mantido em 0,85; calibração no piloto com ≥ 100 casos | Seria ajustar o limiar aos mesmos 34 casos (sobreajuste) |
+| 6d | Validar a melhoria só na amostra | **Corrigido** | Conjunto de validação com 20 casos novos | `dados/casos_validacao.csv` |
 | 7 | Proposta preliminar de 7 + 7 | **Rejeitado** como recomendação | 10/11 agora; N1 até 7 só após piloto; N2 sem redução | `saidas/capacidade_proposta_7x7.md` |
 
 ## Revisão do autor

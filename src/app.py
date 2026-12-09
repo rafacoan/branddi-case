@@ -18,7 +18,7 @@ from fastapi.responses import FileResponse
 from pydantic import BaseModel
 
 from . import simulador
-from .llm import FalhaLLM, obter_provedor
+from .llm import FalhaLLM, arquivos_respostas, obter_provedor
 from .medicao import medir
 from .triagem import (RAIZ, SAIDAS, aplicar_decisoes, carregar_casos, carregar_cfg, exportar, registrar,
                       sugerir)
@@ -30,7 +30,7 @@ BASE = SAIDAS / "linha_base_manual.json"
 CAMPOS_DEC = ["caso_id", "decisao", "destino_final", "motivo", "revisor", "tempo_s"]
 
 app = FastAPI(title="Triagem Branddi (case)")
-ESTADO = {"automacao_ativa": carregar_cfg()["automacao_ativa"], "provedor": "simulado"}
+ESTADO = {"automacao_ativa": carregar_cfg()["automacao_ativa"], "provedor": "simulado", "conjunto": "amostra"}
 
 
 # ------------------------------------------------------------------ util
@@ -41,10 +41,11 @@ def _sug() -> list[dict]:
 
 def _provedores() -> dict:
     disp = {"simulado": "IA simulada (palavras-chave, sem rede)"}
-    r = RAIZ / "dados" / "respostas_llm.json"
-    if r.exists():
+    for r in arquivos_respostas():
         d = json.loads(r.read_text(encoding="utf-8"))
-        disp["gravado"] = f"LLM real: {d.get('modelo')} ({d.get('coleta')}, {d.get('data')}), {len(d.get('respostas', {}))} respostas"
+        chave = "gravado:" + r.stem.removeprefix("respostas_llm_")
+        disp[chave] = (f"LLM real: {d.get('modelo')}, prompt {d.get('versao_prompt')} "
+                       f"({d.get('coleta')}, {d.get('data')}), {len(d.get('respostas', {}))} respostas")
     if os.environ.get("ANTHROPIC_API_KEY"):
         disp["anthropic"] = "LLM real via API Anthropic"
     disp["indisponivel"] = "Teste de falha: IA fora do ar"
@@ -79,6 +80,7 @@ def automacao(a: Automacao):
 # ------------------------------------------------------------------ triagem
 class Triagem(BaseModel):
     provedor: str = "simulado"
+    conjunto: str = "amostra"
 
 
 @app.post("/api/triagem")
@@ -93,7 +95,15 @@ def triagem(t: Triagem):
     for f in ("sugestoes.json", "integracao_sistema.json"):
         (SAIDAS / f).unlink(missing_ok=True)
     DECISOES_UI.unlink(missing_ok=True)
-    return sugerir(carregar_casos(CASOS), prov, cfg, SAIDAS)
+    ESTADO["conjunto"] = t.conjunto
+    return sugerir(carregar_casos(_conj(t.conjunto)), prov, cfg, SAIDAS)
+
+
+def _conj(nome: str) -> Path:
+    p = {"amostra": CASOS, "validacao": RAIZ / "dados" / "casos_validacao.csv"}.get(nome)
+    if p is None:
+        raise HTTPException(400, f"conjunto inválido: {nome}")
+    return p
 
 
 @app.get("/api/sugestoes")
@@ -163,12 +173,17 @@ def base_limpar():
 @app.get("/api/medicao")
 def medicao(provedor: str | None = None):
     prov = provedor or ESTADO["provedor"]
-    dec = DECISOES_UI if DECISOES_UI.exists() else RAIZ / "dados" / "revisao_exemplo.csv"
+    exemplo = RAIZ / "dados" / "revisao_exemplo.csv"
+    dec = DECISOES_UI if DECISOES_UI.exists() else exemplo
+    if ESTADO["conjunto"] != "amostra" and dec == exemplo:
+        dec = SAIDAS / "sem_decisoes.csv"
+        dec.write_text(",".join(CAMPOS_DEC) + "\n", encoding="utf-8")
     try:
-        r = medir(provedor=prov, decisoes_csv=dec)
+        r = medir(casos_csv=_conj(ESTADO["conjunto"]), provedor=prov, decisoes_csv=dec)
     except (FalhaLLM, KeyError) as e:
         raise HTTPException(400, f"provedor indisponível: {e}")
     r["fonte_decisoes"] = dec.name
+    r["conjunto"] = ESTADO["conjunto"]
     return r
 
 

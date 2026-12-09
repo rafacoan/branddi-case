@@ -20,18 +20,18 @@ from pathlib import Path
 
 from mcp.server.mcpserver import MCPServer
 
-from .llm import SINAIS, FalhaLLM, validar_resposta
+from .llm import SINAIS, FalhaLLM, arquivo_respostas, validar_resposta, versao_prompt
 from .triagem import RAIZ, carregar_casos
 
-CASOS = RAIZ / "dados" / "casos_amostra.csv"
-RESPOSTAS = Path(os.environ.get("BRANDDI_RESPOSTAS", RAIZ / "dados" / "respostas_llm.json"))
+CONJUNTOS = {"amostra": RAIZ / "dados" / "casos_amostra.csv", "validacao": RAIZ / "dados" / "casos_validacao.csv"}
+RESPOSTAS = Path(os.environ.get("BRANDDI_RESPOSTAS", arquivo_respostas()))
 PROMPT = RAIZ / "prompts" / "triagem_llm.md"
 
 mcp = MCPServer(
     name="branddi-triagem",
     instructions=(
         "Servidor de triagem de casos de proteção de marca. Use 'instrucoes_analise' uma vez, depois "
-        "'casos_pendentes' e, para cada caso, 'registrar_analise'. Analise SOMENTE a descrição recebida pela "
+        "'casos_pendentes' (conjunto 'amostra' e depois 'validacao') e, para cada caso, 'registrar_analise'. Analise SOMENTE a descrição recebida pela "
         "ferramenta: não leia arquivos do repositório (o gabarito está lá e invalidaria o teste)."),
 )
 
@@ -39,7 +39,12 @@ mcp = MCPServer(
 def _ler() -> dict:
     if RESPOSTAS.exists():
         return json.loads(RESPOSTAS.read_text(encoding="utf-8"))
-    return {"modelo": None, "data": None, "coleta": "agente via MCP", "respostas": {}, "invalidas": []}
+    return {"modelo": None, "data": None, "coleta": "agente via MCP", "versao_prompt": versao_prompt(),
+            "respostas": {}, "invalidas": []}
+
+
+def _todos() -> list[dict]:
+    return [c for p in CONJUNTOS.values() if p.exists() for c in carregar_casos(p)]
 
 
 def _gravar(d: dict) -> None:
@@ -54,11 +59,14 @@ def instrucoes_analise() -> str:
 
 
 @mcp.tool()
-def casos_pendentes(limite: int = 50) -> dict:
-    """Casos ainda sem análise registrada: apenas caso_id e descrição livre (sem gabarito)."""
+def casos_pendentes(conjunto: str = "amostra", limite: int = 50) -> dict:
+    """Casos ainda sem análise registrada: apenas caso_id e descrição livre (sem gabarito).
+    conjunto: "amostra" (34 casos) ou "validacao" (20 casos novos, para checar generalização)."""
+    if conjunto not in CONJUNTOS:
+        return {"erro": f"conjunto inválido: {conjunto}", "opcoes": list(CONJUNTOS)}
     feitos = set(_ler()["respostas"])
     out = [{"caso_id": c["caso_id"], "descricao": c.get("descricao", "")}
-           for c in carregar_casos(CASOS) if c["caso_id"] not in feitos]
+           for c in carregar_casos(CONJUNTOS[conjunto]) if c["caso_id"] not in feitos]
     lote = out[: max(1, min(limite, 200))]
     return {"casos": lote, "neste_lote": len(lote), "pendentes_total": len(out)}
 
@@ -69,7 +77,7 @@ def registrar_analise(caso_id: str, contestacao: bool, relacao_comercial: bool, 
                       justificativa: str, modelo: str) -> dict:
     """Registra a análise de um caso. É validada pelo contrato; resposta inválida é recusada e não é gravada.
     destino_sugerido: "N1" ou "N2". confianca: 0 a 1. modelo: nome do modelo que fez a análise."""
-    ids = {c["caso_id"] for c in carregar_casos(CASOS)}
+    ids = {c["caso_id"] for c in _todos()}
     if caso_id not in ids:
         return {"ok": False, "erro": f"caso inexistente: {caso_id}"}
     r = {"sinais": dict(zip(SINAIS, (contestacao, relacao_comercial, ameaca_juridica, risco_consumidor))),
@@ -82,7 +90,7 @@ def registrar_analise(caso_id: str, contestacao: bool, relacao_comercial: bool, 
         d["invalidas"].append(f"{caso_id}: {e}")
         _gravar(d)
         return {"ok": False, "erro": str(e)}
-    d["modelo"], d["data"], d["coleta"] = modelo, date.today().isoformat(), "agente via MCP"
+    d["modelo"], d["data"], d["coleta"], d["versao_prompt"] = modelo, date.today().isoformat(), "agente via MCP", versao_prompt()
     _gravar(d)
     return {"ok": True, "registradas": len(d["respostas"]), "faltam": len(ids) - len(d["respostas"])}
 
@@ -90,9 +98,11 @@ def registrar_analise(caso_id: str, contestacao: bool, relacao_comercial: bool, 
 @mcp.tool()
 def progresso() -> dict:
     """Quantos casos já têm análise, quantos faltam e quantas respostas foram recusadas."""
-    d, total = _ler(), len(carregar_casos(CASOS))
-    return {"registradas": len(d["respostas"]), "faltam": total - len(d["respostas"]),
-            "recusadas": len(d["invalidas"]), "modelo": d["modelo"]}
+    d = _ler()
+    falta = {k: sum(1 for c in carregar_casos(p) if c["caso_id"] not in d["respostas"])
+             for k, p in CONJUNTOS.items() if p.exists()}
+    return {"registradas": len(d["respostas"]), "faltam_por_conjunto": falta, "recusadas": len(d["invalidas"]),
+            "modelo": d["modelo"], "versao_prompt": versao_prompt(), "arquivo": RESPOSTAS.name}
 
 
 def main() -> None:

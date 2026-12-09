@@ -2,6 +2,8 @@
   "modelo": "Muse Spark",
   "data": "2026-12-09",
   "coleta": "agente via MCP",
+  "versao_prompt": "v2",
+  "conjunto": "amostra",
   "respostas": {
     "C001": {
       "sinais": {

@@ -82,6 +82,40 @@ Ainda **não medido**. O protótipo tem dois modos cronometrados para medir com 
 (a pessoa revisa as sugestões). Rodando os dois, `python -m src.medicao` passa a mostrar a média de segundos por caso.
 Mesmo medido, será 1 pessoa e uma amostra pequena: serve para comparar, não para projetar a operação.
 
+## 4b. Rodada com LLM real: Muse Spark via MCP, prompt v2 (09/12/2026)
+
+O agente analisou só as descrições, recebidas pelo servidor MCP (34 registradas, 0 recusadas). Mesmos casos, mesmas regras,
+mesmo limiar de confiança (0,85). Evidência: `dados/respostas_llm_prompt_v2.json`, `saidas/llm_real/`.
+
+| Antes da revisão humana | IA simulada | LLM real (prompt v2) |
+|---|---|---|
+| Automático | 23 (67,6%) | 13 (38,2%) |
+| Para revisão | 7 (20,6%) | **17 (50,0%)** |
+| Erros nos automáticos | 0 | 0 |
+| Casos de N2 em automático para N1 | 0 | 0 |
+| Acerto da sugestão | 94,1% | 85,3% |
+| Toques humanos (revisão + auditoria) | 10 (29%) | **17 (50%)** |
+
+**Veredito pelos critérios fixados antes: REVISAR.** A segurança aguentou (zero erro automático, nenhum N2 indo sozinho
+para N1, e as regras R2/R3 seguraram C020, C023 e C024 quando o LLM disse N1). O critério de esforço falhou: 50% de
+toques humanos contra o limite de 40%.
+
+Diagnóstico pelo motivo de cada revisão (`saidas/llm_real/prompt_v2_triagem/sugestoes.json`):
+
+| Causa | Casos | Leitura |
+|---|---|---|
+| Conflito por `risco_consumidor` em produto falsificado à venda | C002, C004, C005, C007, C011 | A definição do sinal era ambígua. O LLM tratou falsificação como risco ao consumidor; a regra de negócio trata como tratativa padrão. Problema de especificação, não de modelo |
+| Regra e IA concordam, mas confiança entre 0,4 e 0,8 | C003, C008, C010, C015, C019, C020, C024, C033 | O prompt não dizia o que 0,85 significa; o modelo usa a escala de outro jeito |
+| Conflito legítimo (sinal só no texto) | C025, C026, C027, C034 | Revisão que deveria acontecer |
+
+Decisões:
+1. **Corrigido:** prompt v3 (`prompts/triagem_llm.md`) define a fronteira de `risco_consumidor` e dá âncoras para a confiança.
+2. **Rejeitado:** baixar o limiar para 0,75. Na amostra reduziria a revisão para 13 sem erro, mas seria ajustar o limiar
+   aos mesmos 34 casos. A calibração do limiar fica para o shadow do piloto, com ≥ 100 casos.
+3. **Novo controle contra sobreajuste:** conjunto de validação com 20 casos novos (`dados/casos_validacao.csv`), escrito
+   depois desta rodada e com redação diferente, inclusive 3 falsificações à venda e 3 golpes que não são do tipo phishing.
+   O prompt v3 só conta como melhora se melhorar também nesse conjunto.
+
 ## 5. Falhas, limites, correções e reteste
 
 | Encontrado | Correção | Reteste |
