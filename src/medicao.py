@@ -82,7 +82,7 @@ def medir(casos_csv: Path = RAIZ / "dados" / "casos_amostra.csv",
     tempos = {"status": "não medido: rode 'python -m src.triagem manual' e 'revisar --interativo'"}
     base = SAIDAS / "linha_base_manual.json"
     rev = [s.get("tempo_revisao_s") for s in json.loads((SAIDAS / "sugestoes.json").read_text(encoding="utf-8"))
-           if s.get("tempo_revisao_s")] if (SAIDAS / "sugestoes.json").exists() else []
+           if s.get("tempo_revisao_s") is not None] if (SAIDAS / "sugestoes.json").exists() else []
     if base.exists() and rev:
         b = json.loads(base.read_text(encoding="utf-8"))
         med_b = sum(x["tempo_s"] for x in b) / len(b)
@@ -117,7 +117,11 @@ def main() -> None:
     import argparse
     ap = argparse.ArgumentParser()
     ap.add_argument("--provedor", default="simulado")
-    r = medir(provedor=ap.parse_args().provedor)
+    from .llm import FalhaLLM
+    try:
+        r = medir(provedor=ap.parse_args().provedor)
+    except FalhaLLM as e:
+        raise SystemExit(f"provedor de IA indisponível: {e}")
     a, d = r["antes_v0"], r["depois_v1"]
     print(f"\nAmostra: {r['amostra']} casos fictícios | IA: {r['provedor_ia']}\n")
     print(f"{'indicador':42} {'antes (v0)':>12} {'depois (v1)':>12}")

@@ -1,0 +1,132 @@
+# Triagem assistida por IA + simulador de capacidade (case Branddi)
+
+## Problema
+
+A direção quer operar com um time menor (proposta: de 12 + 9 para 7 + 7 analistas). As contas mostram que o
+**N2 já é gargalo hoje** (capacidade de 390 casos/semana para 420 entradas) e que o ganho de tempo prometido ainda
+não foi comprovado. Detalhes em [PROJETO.md](PROJETO.md).
+
+## Solução
+
+1. **Simulador de capacidade** (`src/simulador.py`): calcula capacidade, saldo, fila semana a semana, espera e
+   pessoas necessárias por nível, para qualquer combinação de equipe, tempo por ação, crescimento e picos.
+   Determinístico, sem IA.
+2. **Triagem assistida por IA** (`src/triagem.py`): valida o caso, aplica regras obrigatórias, lê o texto livre
+   com um LLM, trava conflitos para revisão humana e entrega `AUTO_N1`, `AUTO_N2`, `REVISAO` ou `DEVOLVER`,
+   com playbook, pacote de passagem para o N2, log de decisões e exportação idempotente.
+
+Por que este recorte: protege o gargalo (N2) de transferências indevidas e de casos com dados ruins, e gera os dados
+de tempo e de esforço humano que o piloto precisa antes de qualquer redução de equipe.
+
+## Estrutura
+
+```
+config/parametros.json     parâmetros do case (equipes, tempos, entradas, SLA, fila-alvo)
+config/triagem.json        regras, limiares, playbooks e o kill switch (automacao_ativa)
+prompts/triagem_llm.md     prompt da etapa de IA
+src/simulador.py           contas de capacidade e fila
+src/triagem.py             triagem, revisão humana, triagem manual cronometrada, exportação
+src/llm.py                 provedores de IA: simulado (padrão), anthropic (opcional), falhas para teste
+src/medicao.py             comparação antes/depois com critérios fixados antes do teste
+src/dados_ficticios.py     gera dados/casos_amostra.csv (34) e dados/casos_volume.csv (960)
+dados/revisao_exemplo.csv  decisões humanas de exemplo (confirmar/corrigir)
+tests/                     25 testes automatizados
+saidas/                    evidências de execução (relatórios, sugestões, log, exportação, medição)
+```
+
+## Pré-requisitos, custos e dependências externas
+
+- Python 3.10 ou superior. Única dependência: `pytest` (só para os testes).
+- **Custo zero** no modo padrão: sem rede, sem serviço pago, sem credencial.
+- Opcional: LLM real via API da Anthropic (`pip install anthropic` e `ANTHROPIC_API_KEY`). Custo estimado:
+  centavos de dólar para os 34 casos. **Integração com o sistema próprio é simulada** (arquivo JSON).
+
+## Instalação
+
+```bash
+git clone <url-do-repositorio> && cd branddi-case
+python -m venv .venv
+# Windows: .venv\Scripts\activate   |   Linux/Mac: source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+## Passos exatos para executar
+
+```bash
+# Tudo de uma vez (gera de novo as evidências em saidas/):
+python -m src.demo
+
+# 1. Contas de capacidade (cenários do case) e um dimensionamento a testar
+python -m src.simulador
+python -m src.simulador --equipe N1=10,N2=11
+python -m src.simulador --equipe N1=10,N2=11 --pico 0.15     # estresse: +15% nas semanas 3, 7 e 11
+
+# 2. Triagem da amostra -> revisão humana -> exportação para o sistema (simulado)
+python -m src.triagem sugerir
+python -m src.triagem revisar --decisoes dados/revisao_exemplo.csv    # ou: --interativo
+python -m src.triagem exportar                                        # rode 2x: não duplica
+
+# 3. Comparação antes/depois e testes
+python -m src.medicao
+python -m pytest -q
+
+# Variações
+python -m src.triagem sugerir --sem-automacao                 # kill switch
+python -m src.triagem sugerir --provedor indisponivel         # IA fora do ar
+python -m src.triagem sugerir --entrada dados/casos_volume.csv --saida saidas/volume
+python -m src.triagem manual --limite 15                      # linha de base cronometrada
+python -m src.triagem sugerir --provedor anthropic            # LLM real (opcional)
+```
+
+Para mudar um parâmetro ao vivo, edite `config/parametros.json` (ex.: `min_por_acao_projetado` do N1) ou
+`config/triagem.json` (ex.: `limiar_confianca_auto`) e rode o comando de novo.
+
+## Entrada de exemplo
+
+`dados/casos_amostra.csv`:
+
+```
+caso_id,data_entrada,cliente,plano,canal,tipo_infracao,infrator_tipo,url_infracao,evidencia_print,data_captura,reincidencias,reabertura,descricao,...
+C025,2026-12-04,Alfa Calçados,padrao,busca_paga,uso_marca_anuncio,concorrente,https://ads.busca.test/a/1008,sim,2026-12-01,1,sim,"O anunciante contestou a remoção e alega que tem direito de uso do termo...",...
+```
+
+Campos obrigatórios: `caso_id, data_entrada, cliente, canal, tipo_infracao, url_infracao, evidencia_print, data_captura`.
+Validações: URL com http(s) e domínio; print = `sim`; captura até 30 dias antes da entrada e não posterior a ela;
+canal e tipo dentro das listas; reincidência numérica. A coluna `gabarito_destino` só é usada pela medição.
+
+## Saída esperada
+
+```
+$ python -m src.triagem sugerir
+34 casos em 0.001s | AUTO_N1: 15 | AUTO_N2: 8 | REVISAO: 7 | DEVOLVER: 4
+```
+
+`saidas/sugestoes.json` (trecho do C025):
+
+```json
+{"caso_id": "C025", "status": "REVISAO", "destino_sugerido": "N2",
+ "motivos": ["R4: sinal no texto lido pela IA (...)"],
+ "alertas": ["conflito: regras=N1, IA=N2 (contestacao)"],
+ "pacote_passagem": {"motivo_codigos": ["R4"], "url": "https://ads.busca.test/a/1008", "...": "..."}}
+```
+
+Arquivos gerados: `sugestoes.json/.csv`, `fila_revisao.csv` (o que a pessoa precisa decidir),
+`decisoes.jsonl` (log de tudo), `integracao_sistema.json` (registros com chave de idempotência),
+`capacidade*.md`, `medicao/resultado.json`.
+
+## Onde a pessoa decide
+
+- `REVISAO`: confirma, corrige (destino + motivo obrigatório) ou rejeita (volta para triagem manual).
+- `AUTO_*`: 10% entram em auditoria amostral.
+- `DEVOLVER`: volta ao monitoramento/cliente para completar dados; não consome N1 nem N2.
+
+## Limitações
+
+- A IA padrão é **simulada** por palavras-chave (erra negações de propósito, para demonstrar a trava).
+  O provedor Anthropic está implementado, mas os resultados documentados não vêm dele.
+- Dados, gabarito e decisões humanas de exemplo são fictícios e escritos pelo autor: há viés; a validação real é o piloto.
+- Tempo humano ainda não medido (modos cronometrados disponíveis). Nenhum número da amostra é extrapolado para a operação.
+- Integração com o sistema próprio simulada por arquivo; sem autenticação, filas reais ou concorrência.
+- A espera em fila é estimada por FIFO (fila ÷ capacidade); no piloto, medir a idade real dos casos.
+
+Documentos: [PROJETO.md](PROJETO.md) · [TESTES.md](TESTES.md) · [USO_DE_IA.md](USO_DE_IA.md)

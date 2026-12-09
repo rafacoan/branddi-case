@@ -10,7 +10,7 @@
     "origem": "triagem_v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:13:01+00:00"
+    "exportado_em": "2026-12-08T21:17:11+00:00"
   },
   {
     "chave_idempotencia": "a48e940d68fe065e",
@@ -23,7 +23,7 @@
     "origem": "triagem_v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:13:01+00:00"
+    "exportado_em": "2026-12-08T21:17:11+00:00"
   },
   {
     "chave_idempotencia": "ba6f449b0bfea174",
@@ -36,7 +36,7 @@
     "origem": "triagem_v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:13:01+00:00"
+    "exportado_em": "2026-12-08T21:17:11+00:00"
   },
   {
     "chave_idempotencia": "d6e80eb1da334e65",
@@ -49,7 +49,7 @@
     "origem": "triagem_v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:13:01+00:00"
+    "exportado_em": "2026-12-08T21:17:11+00:00"
   },
   {
     "chave_idempotencia": "1d67b0b439bd0937",
@@ -62,7 +62,7 @@
     "origem": "triagem_v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:13:01+00:00"
+    "exportado_em": "2026-12-08T21:17:11+00:00"
   },
   {
     "chave_idempotencia": "29a6f2d6fb6c7fb4",
@@ -75,7 +75,7 @@
     "origem": "triagem_v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:13:01+00:00"
+    "exportado_em": "2026-12-08T21:17:11+00:00"
   },
   {
     "chave_idempotencia": "4845f4daa97baee1",
@@ -88,7 +88,7 @@
     "origem": "triagem_v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:13:01+00:00"
+    "exportado_em": "2026-12-08T21:17:11+00:00"
   },
   {
     "chave_idempotencia": "94722d37f5b69f96",
@@ -101,7 +101,7 @@
     "origem": "triagem_v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:13:01+00:00"
+    "exportado_em": "2026-12-08T21:17:11+00:00"
   },
   {
     "chave_idempotencia": "3da691b970b14354",
@@ -114,7 +114,7 @@
     "origem": "triagem_v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:13:01+00:00"
+    "exportado_em": "2026-12-08T21:17:11+00:00"
   },
   {
     "chave_idempotencia": "48f6e66aa89e88ea",
@@ -127,7 +127,7 @@
     "origem": "triagem_v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:13:01+00:00"
+    "exportado_em": "2026-12-08T21:17:11+00:00"
   },
   {
     "chave_idempotencia": "316b3b491e246af9",
@@ -140,7 +140,7 @@
     "origem": "triagem_v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:13:01+00:00"
+    "exportado_em": "2026-12-08T21:17:11+00:00"
   },
   {
     "chave_idempotencia": "af31ee392b838173",
@@ -165,7 +165,7 @@
     "origem": "triagem_v1",
     "decisao": "corrigir",
     "revisor": "analista.n1.a",
-    "exportado_em": "2026-12-08T21:13:01+00:00"
+    "exportado_em": "2026-12-08T21:17:11+00:00"
   },
   {
     "chave_idempotencia": "ad6c2a4de388fcce",
@@ -178,7 +178,7 @@
     "origem": "triagem_v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:13:01+00:00"
+    "exportado_em": "2026-12-08T21:17:11+00:00"
   },
   {
     "chave_idempotencia": "4d0af15dff6fc74c",
@@ -191,7 +191,7 @@
     "origem": "triagem_v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:13:01+00:00"
+    "exportado_em": "2026-12-08T21:17:11+00:00"
   },
   {
     "chave_idempotencia": "3c809dc848d2a137",
@@ -204,7 +204,7 @@
     "origem": "triagem_v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:13:01+00:00"
+    "exportado_em": "2026-12-08T21:17:11+00:00"
   },
   {
     "chave_idempotencia": "6cf812bbba43f3e4",
@@ -217,7 +217,7 @@
     "origem": "triagem_v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:13:01+00:00"
+    "exportado_em": "2026-12-08T21:17:11+00:00"
   },
   {
     "chave_idempotencia": "d902e40d4d57c85d",
@@ -242,7 +242,7 @@
     "origem": "triagem_v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:13:01+00:00"
+    "exportado_em": "2026-12-08T21:17:11+00:00"
   },
   {
     "chave_idempotencia": "c21e10fab3cab000",
@@ -267,7 +267,7 @@
     "origem": "triagem_v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:13:01+00:00"
+    "exportado_em": "2026-12-08T21:17:11+00:00"
   },
   {
     "chave_idempotencia": "7aba09162d15c373",
@@ -292,7 +292,7 @@
     "origem": "triagem_v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:13:01+00:00"
+    "exportado_em": "2026-12-08T21:17:11+00:00"
   },
   {
     "chave_idempotencia": "3d1bf9bab4f6ccce",
@@ -317,7 +317,7 @@
     "origem": "triagem_v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:13:01+00:00"
+    "exportado_em": "2026-12-08T21:17:11+00:00"
   },
   {
     "chave_idempotencia": "ec504d02a850c66a",
@@ -342,7 +342,7 @@
     "origem": "triagem_v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:13:01+00:00"
+    "exportado_em": "2026-12-08T21:17:11+00:00"
   },
   {
     "chave_idempotencia": "faf7b4c6de34dbdc",
@@ -367,7 +367,7 @@
     "origem": "triagem_v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:13:01+00:00"
+    "exportado_em": "2026-12-08T21:17:11+00:00"
   },
   {
     "chave_idempotencia": "9ac1e6a3d85522d0",
@@ -392,7 +392,7 @@
     "origem": "triagem_v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:13:01+00:00"
+    "exportado_em": "2026-12-08T21:17:11+00:00"
   },
   {
     "chave_idempotencia": "89827ed0f12143c0",
@@ -417,7 +417,7 @@
     "origem": "triagem_v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:13:01+00:00"
+    "exportado_em": "2026-12-08T21:17:11+00:00"
   },
   {
     "chave_idempotencia": "a9b91a6c24254243",
@@ -442,7 +442,7 @@
     "origem": "triagem_v1",
     "decisao": "confirmar",
     "revisor": "analista.n1.a",
-    "exportado_em": "2026-12-08T21:13:01+00:00"
+    "exportado_em": "2026-12-08T21:17:11+00:00"
   },
   {
     "chave_idempotencia": "21415b3c50335e1e",
@@ -467,7 +467,7 @@
     "origem": "triagem_v1",
     "decisao": "confirmar",
     "revisor": "analista.n1.a",
-    "exportado_em": "2026-12-08T21:13:01+00:00"
+    "exportado_em": "2026-12-08T21:17:11+00:00"
   },
   {
     "chave_idempotencia": "1d155fd3fd177821",
@@ -492,7 +492,7 @@
     "origem": "triagem_v1",
     "decisao": "confirmar",
     "revisor": "analista.n1.a",
-    "exportado_em": "2026-12-08T21:13:01+00:00"
+    "exportado_em": "2026-12-08T21:17:11+00:00"
   },
   {
     "chave_idempotencia": "b4f3dbf20a6af9df",
@@ -505,7 +505,7 @@
     "origem": "triagem_v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:13:01+00:00"
+    "exportado_em": "2026-12-08T21:17:11+00:00"
   },
   {
     "chave_idempotencia": "7c9c4dea9887a286",
@@ -518,7 +518,7 @@
     "origem": "triagem_v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:13:01+00:00"
+    "exportado_em": "2026-12-08T21:17:11+00:00"
   },
   {
     "chave_idempotencia": "183235cf6c0afc53",
@@ -531,7 +531,7 @@
     "origem": "triagem_v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:13:01+00:00"
+    "exportado_em": "2026-12-08T21:17:11+00:00"
   },
   {
     "chave_idempotencia": "a972694318d4490a",
@@ -544,7 +544,7 @@
     "origem": "triagem_v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-08T21:13:01+00:00"
+    "exportado_em": "2026-12-08T21:17:11+00:00"
   },
   {
     "chave_idempotencia": "19b4a6e53a9e7753",
@@ -569,7 +569,7 @@
     "origem": "triagem_v1",
     "decisao": "corrigir",
     "revisor": "analista.n1.a",
-    "exportado_em": "2026-12-08T21:13:01+00:00"
+    "exportado_em": "2026-12-08T21:17:11+00:00"
   },
   {
     "chave_idempotencia": "73433bfc92695123",
@@ -582,7 +582,7 @@
     "origem": "triagem_v1",
     "decisao": "confirmar",
     "revisor": "analista.n1.a",
-    "exportado_em": "2026-12-08T21:13:01+00:00"
+    "exportado_em": "2026-12-08T21:17:11+00:00"
   },
   {
     "chave_idempotencia": "6e293c45bd360165",
@@ -607,6 +607,6 @@
     "origem": "triagem_v1",
     "decisao": "confirmar",
     "revisor": "analista.n1.a",
-    "exportado_em": "2026-12-08T21:13:01+00:00"
+    "exportado_em": "2026-12-08T21:17:11+00:00"
   }
 ]

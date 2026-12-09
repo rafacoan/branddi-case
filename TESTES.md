@@ -1,0 +1,90 @@
+# TESTES
+
+Tudo aqui é reproduzível com `python -m pytest -q` (25 testes) e com os comandos indicados.
+Evidências de execução em `saidas/` (inclui `saidas/pytest.txt`).
+
+## 1. Critérios definidos antes dos testes
+
+Fixados em `src/medicao.py` (`CRITERIOS`) antes de rodar a comparação:
+
+| Critério | Sucesso | Necessidade de revisão | Falha (interromper) |
+|---|---|---|---|
+| Casos de N2 enviados sozinhos ao N1 | 0 | – | ≥ 1 |
+| Erro nos casos automáticos | ≤ 3% (coerente com 97% de conformidade) | – | > 3% |
+| Acurácia do destino final | ≥ 97% | 90% a 97% | < 90% |
+| Toques humanos na triagem (vs. 100% manual) | ≤ 40% | 40% a 60% | > 60% |
+| Inválidos devolvidos antes da fila | 100% | < 100% | – |
+
+Regra de leitura: qualquer critério de falha desliga a automação (`automacao_ativa: false`) sem perder o histórico.
+**Sucesso na amostra autoriza piloto controlado, não redução de equipe.**
+
+## 2. Cenários do protótipo (triagem)
+
+Provedor de IA: `simulado` (palavras-chave, sem rede). Amostra: `dados/casos_amostra.csv` (34 casos fictícios).
+
+| # | Cenário | Entrada | Esperado | Obtido | Teste |
+|---|---|---|---|---|---|
+| 1 | Caso padrão | C001: busca paga, concorrente, evidência válida | `AUTO_N1` com playbook PB-ADS, sem pacote N2 | `AUTO_N1`, PB-ADS | `test_1_*` ✅ |
+| 2 | Dado ausente ou inválido | C028 sem URL; C029 sem print; C030 captura com 45 dias; C031 URL sem protocolo | `DEVOLVER` com o erro nomeado | 4 de 4 `DEVOLVER` com o erro certo | `test_2_*` ✅ |
+| 3 | Exceção que exige decisão humana | C025: regras dizem N1, texto traz contestação | `REVISAO`; correção sem motivo é recusada; decisão registrada | `REVISAO`; erro na correção sem motivo; `DECISAO_HUMANA` no log | `test_3_*` ✅ |
+| 4a | Resultado incorreto da IA | C032: "Não há acordo" (a IA simulada não entende negação) | IA sugere N2, a trava manda para `REVISAO`, a pessoa corrige para N1 | Exatamente isso | `test_4a_*` ✅ |
+| 4b | Pessoa rejeita a sugestão | C033 | Caso vai para `TRIAGEM_MANUAL` | `TRIAGEM_MANUAL` | `test_4b_*` ✅ |
+| 4c | Componente indisponível ou resposta fora do contrato | IA com timeout; IA devolvendo JSON inválido | Nenhum `AUTO_*`; regras obrigatórias continuam valendo (C017 → N2) | 30 `REVISAO` + 4 `DEVOLVER`; C017 sugerido N2 | `test_4c_*` ✅ |
+| 5 | Maior volume | 960 casos (`dados/casos_volume.csv`, uma semana de N1 com +20%) | Processa em < 5 s; zero erro nos automáticos; exportar 2× não duplica | 0,02 s; 0 erros; 2ª exportação insere 0 | `test_5_*` ✅ |
+| 6 | Kill switch | `--sem-automacao` | Zero `AUTO_*`, sugestão visível, 1 linha de log por caso | Conforme | `test_6_*` ✅ |
+
+Saídas de cada cenário: `saidas/` (amostra), `saidas/volume/`, `saidas/teste_ia_indisponivel/`, `saidas/teste_kill_switch/`.
+
+## 3. Contas de capacidade
+
+`tests/test_capacidade.py` confere: 1.560 min por analista; capacidades 1.155,6 / 1.213,3 / 674,1 (N1) e 390,0 /
+404,4 / 303,3 (N2); saldo de N2 hoje = −30 e fila 180 → 210 → 540 em 12 semanas; com 7/7 e +20%: N1 +253,3 e
+N2 −99,6; fila nunca negativa; excesso de fila 60 (N1) e 96 (N2); pessoas necessárias 7 (N1) e 11 (N2) com tempo
+projetado e 85% de utilização; hipótese de desvio do N2 move esforço para o N1 em vez de sumir com ele.
+N1 e N2 são calculados separadamente em todos os testes.
+
+## 4. Comparação antes/depois
+
+Comando: `python -m src.medicao` (resultado em `saidas/medicao/`).
+
+**Condições de medição:** mesmos 34 casos fictícios nas duas versões; IA simulada; decisões humanas de
+`dados/revisao_exemplo.csv`; uma execução (o resultado é determinístico).
+**Antes (v0):** versão inicial das regras (só o tipo de infração, sem validar dados, sem ler o texto) e triagem 100% manual.
+**Depois (v1):** validação + regras + sinais da IA + trava + revisão humana por exceção.
+
+| Indicador | Antes (v0) | Depois (v1) |
+|---|---|---|
+| Acurácia do destino (antes da revisão) | 64,7% | 94,1% |
+| Acurácia do destino final | 64,7% | 100% (ver limite 2) |
+| Casos de N2 que iriam ao N1 | 8 | 0 |
+| Inválidos que chegam ao analista | 4 | 0 |
+| Erros nos casos automáticos | – | 0 de 23 |
+| Toques humanos na triagem | 34 (100%) | 10 (7 revisões + 3 auditorias, 29%) |
+
+Veredito pelos critérios: **sucesso na amostra → seguir para piloto controlado.**
+
+### Tempo
+
+Ainda **não medido**. O protótipo tem dois modos cronometrados para medir com os mesmos casos:
+`python -m src.triagem manual --limite 15` (a pessoa tria sem sugestão) e `python -m src.triagem revisar --interativo`
+(a pessoa revisa as sugestões). Rodando os dois, `python -m src.medicao` passa a mostrar a média de segundos por caso.
+Mesmo medido, será 1 pessoa e uma amostra pequena: serve para comparar, não para projetar a operação.
+
+## 5. Falhas, limites, correções e reteste
+
+| Encontrado | Correção | Reteste |
+|---|---|---|
+| Nomes de cenário com "\|" quebravam a tabela do relatório de capacidade | Separador trocado por "·" | Relatório regenerado e conferido |
+| Fila-alvo inicial era "zerar a fila em 4 semanas": pedia 12 pessoas no N2 e fila zero significa ociosidade | Reduzir só o excesso acima da fila-alvo derivada do SLA | `test_excesso_de_fila`, `test_fte_necessario` |
+| Aviso "IA sugere N1, regra mantém N2" mandava casos à revisão sem necessidade | Virou aviso não bloqueante; a regra obrigatória decide | Revisões na amostra caíram para 7; `test_4c` |
+| Exportação contava casos devolvidos como "pendentes de revisão" | Destino final gravado já na triagem para `AUTO_*` e `DEVOLVER` | Exportar antes e depois da revisão: 27 + 7 = 34, sem duplicar |
+| Ganho do protótipo aplicado às 1,8 ações do caso (contagem dupla) | Ganho da triagem só na ação 1 | PROJETO.md seção 2: 7,1 min/ação com M1, não 5 |
+
+**Limites conhecidos:**
+1. A IA da demonstração é **simulada** (palavras-chave). O modo com LLM real (`--provedor anthropic`) está implementado,
+   mas os números acima não vêm dele.
+2. O gabarito e as decisões humanas de exemplo foram escritos por quem escreveu as regras. Por isso os 100% finais
+   **não provam** a qualidade; os números úteis são os automáticos sem erro, os 94% antes da revisão e a queda de
+   toques humanos. A validação de verdade é o piloto em shadow com gabarito de outra pessoa.
+3. 34 casos não representam a distribuição real (ex.: 12% de inválidos na amostra é escolha do autor).
+4. O teste de volume reamostra a amostra; mede robustez e desempenho, não qualidade nova.
