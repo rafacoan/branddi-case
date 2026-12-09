@@ -50,7 +50,35 @@ Trecho do prompt usado na etapa de IA do protótipo (completo em `prompts/triage
 
 ## Revisão do autor
 
-*(em elaboração)*
+Usei o Claude como parceiro de construção e o Muse Spark como LLM da triagem. As decisões abaixo foram minhas.
+
+**O que eu decidi**
+- Recorte do protótipo: triagem com IA + simulador de capacidade, porque o gargalo é o N2 e a triagem protege o N2 de
+  entradas indevidas e gera os dados que faltam para decidir equipe.
+- Python, para conseguir explicar e alterar parâmetros ao vivo; aplicação web para a revisão humana ficar visível.
+- Não aceitar o 7 + 7: a conta mostra o N2 negativo em todos os cenários com 7 pessoas.
+
+**O que eu questionei e mudou**
+- Pedi um teste de estresse antes de publicar. Ele encontrou: chave de idempotência que duplicaria casos ao mudar a
+  versão da regra; remanejamento sem curva de aprendizado (o excesso de fila some em ~5 semanas, não 2); e que 0 erro
+  em 23 casos não prova 97% de qualidade (regra de três).
+- Troquei a IA simulada por um LLM real (Muse Spark via MCP). O prompt v2 reprovou no critério de esforço (50% em
+  revisão). Corrigimos a definição de risco ao consumidor e a escala de confiança (prompt v3) e criamos 20 casos novos
+  para checar se a correção generalizava: revisão na amostra caiu para 26% e o acerto nos casos novos foi de 100%.
+- Rejeitei baixar o limiar de confiança e rejeitei mudar o critério de esforço depois de ver o resultado da validação
+  (50%), para não ajustar o teste aos dados.
+
+**O que foi conferido**
+- Capacidade do N2 hoje, conferível à mão: 40 h × 60 × 65% = 1.560 min; 9 × 1.560 ÷ (3 × 12) = 390 casos/semana,
+  contra 420 entradas (saldo −30).
+- 32 testes automatizados aprovados (`python -m pytest -q`).
+- Linha de base e revisão feitas por mim na aplicação, seguindo `GUIA_TRIAGEM.md`, como um analista recém-treinado:
+  *(medição em andamento; números serão incluídos aqui)*
+  Uma pessoa e amostra pequena: serve para comparar, não para projetar.
+
+**O que ainda não está validado**
+- Tempo por ação na operação real, gabarito feito por outra pessoa e proporção real de casos com sinal só no texto.
+  Tudo isso fica para o shadow do piloto.
 
 ## O que não foi incluído
 
