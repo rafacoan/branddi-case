@@ -94,6 +94,9 @@ corrigida). Pela regra de três, 0 erro em 21 ainda admite até ~14% de erro rea
 3. A linha de base veio antes da revisão e 3 dos 9 casos revisados (C003, C005, C015) estavam entre os 15 da linha de
    base: a pessoa já os tinha lido, o que favorece o "depois".
 4. Os segundos humanos da amostra supõem que cada toque leva o tempo médio de uma revisão.
+5. 5 das 9 revisões levaram menos de 3 s, e nenhuma sugestão foi corrigida. Isso pode ser concordância rápida com
+   casos claros, mas também é o padrão do viés de automação (confirmar sem ler). No piloto, a auditoria amostral
+   olha primeiro as revisões mais rápidas, e a taxa de correção por revisor vira sinal de alerta quando fica perto de zero.
 
 O que a medição mostra com segurança: revisar uma sugestão foi mais rápido que triar do zero, e o número de decisões
 humanas caiu de 34 para 11. O ganho que importa para o dimensionamento é o de minutos por ação, e esse só o shadow mede.

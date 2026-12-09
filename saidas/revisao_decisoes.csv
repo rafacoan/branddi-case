@@ -1,0 +1,10 @@
+caso_id,decisao,destino_final,motivo,revisor,tempo_s
+C003,confirmar,,,analista.app,34.7
+C005,confirmar,,,analista.app,11.8
+C015,confirmar,,,analista.app,1.4
+C020,confirmar,,,analista.app,6.1
+C025,confirmar,,,analista.app,6.3
+C026,confirmar,,,analista.app,1.3
+C027,confirmar,,,analista.app,0.7
+C033,confirmar,,,analista.app,2.7
+C034,confirmar,,,analista.app,1.1
