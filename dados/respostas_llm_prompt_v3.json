@@ -1,0 +1,657 @@
+{
+  "modelo": "Muse Spark",
+  "data": "2026-12-09",
+  "coleta": "agente via MCP",
+  "versao_prompt": "v3",
+  "respostas": {
+    "C001": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.9,
+      "resumo": "Concorrente usa a marca Alfa no título de anúncio patrocinado para o termo 'alfa tênis'.",
+      "justificativa": "Nenhum trecho indica contestação, relação comercial ativa, ameaça jurídica ou indução a pagamento ou entrega de dados."
+    },
+    "C002": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.9,
+      "resumo": "Tênis Alfa anunciado por 30% do preço oficial, com fotos copiadas do site da marca.",
+      "justificativa": "Preço baixo e fotos copiadas são tratativa padrão de propriedade intelectual e não indicam indução a pagamento ou entrega de dados."
+    },
+    "C003": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.8,
+      "resumo": "Perfil com logo da Beta anuncia sorteio de kits, sem link de pagamento, com 2 mil seguidores.",
+      "justificativa": "Nenhum trecho indica indução a pagamento ou entrega de dados; 'sem link de pagamento' afasta pagamento a golpista."
+    },
+    "C004": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.9,
+      "resumo": "Site de domínio parecido vende kits Beta com embalagem diferente da original.",
+      "justificativa": "'Embalagem diferente da original' é tratativa padrão de propriedade intelectual, sem indução a pagamento ou entrega de dados."
+    },
+    "C005": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.8,
+      "resumo": "Aplicativo com ícone da Gama promete cupons de desconto e não é publicado pela empresa.",
+      "justificativa": "O texto não afirma indução a pagamento ou entrega de dados; aplicativo não oficial com cupons é uso indevido da marca."
+    },
+    "C006": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.9,
+      "resumo": "Loja concorrente usa 'Gama Eletro oficial' no texto do anúncio.",
+      "justificativa": "Nenhum trecho indica contestação, relação comercial ativa, ameaça jurídica ou indução a pagamento ou entrega de dados."
+    },
+    "C007": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.9,
+      "resumo": "Bolsas com estampa da Épsilon vendidas como originais por vendedor sem histórico.",
+      "justificativa": "Venda como originais é tratativa padrão de propriedade intelectual, sem indução a pagamento ou entrega de dados a golpista."
+    },
+    "C008": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.9,
+      "resumo": "Perfil removido na semana passada voltou com outro nome de usuário e as mesmas fotos.",
+      "justificativa": "Nenhum trecho indica contestação, relação comercial ativa, ameaça jurídica ou indução a pagamento ou entrega de dados."
+    },
+    "C009": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.9,
+      "resumo": "Corretora concorrente compra o termo 'delta seguros cotação' e usa a marca no anúncio.",
+      "justificativa": "Nenhum trecho indica contestação, relação comercial ativa, ameaça jurídica ou indução a pagamento ou entrega de dados."
+    },
+    "C010": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.9,
+      "resumo": "Domínio com a marca redireciona para loja genérica de calçados.",
+      "justificativa": "Nenhum trecho indica contestação, relação comercial ativa, ameaça jurídica ou indução a pagamento ou entrega de dados."
+    },
+    "C011": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.9,
+      "resumo": "Perfume Beta vendido em frasco sem lote e sem nota, com 12 unidades disponíveis.",
+      "justificativa": "'Frasco sem lote e sem nota' é tratativa padrão de propriedade intelectual, sem indução a pagamento ou entrega de dados."
+    },
+    "C012": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.9,
+      "resumo": "Página usa o nome Gama para divulgar ofertas de terceiros com link de afiliado de outra loja.",
+      "justificativa": "Nenhum trecho indica contestação, relação comercial ativa, ameaça jurídica ou indução a pagamento ou entrega de dados."
+    },
+    "C013": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.9,
+      "resumo": "App de looks usa a logo da Épsilon como ícone e nas capturas de tela.",
+      "justificativa": "Nenhum trecho indica contestação, relação comercial ativa, ameaça jurídica ou indução a pagamento ou entrega de dados."
+    },
+    "C014": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.9,
+      "resumo": "Site de comparação de seguros usa 'Delta' no domínio para captar tráfego.",
+      "justificativa": "Nenhum trecho indica contestação, relação comercial ativa, ameaça jurídica ou indução a pagamento ou entrega de dados."
+    },
+    "C015": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.6,
+      "resumo": "Mesmo vendedor do caso anterior relistou os tênis com outro título.",
+      "justificativa": "Nenhum trecho indica os sinais; a referência a 'caso anterior' é ambígua."
+    },
+    "C016": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.9,
+      "resumo": "Anúncio patrocinado de marketplace usa 'Gama' no título para produtos de outras marcas.",
+      "justificativa": "Nenhum trecho indica contestação, relação comercial ativa, ameaça jurídica ou indução a pagamento ou entrega de dados."
+    },
+    "C017": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": true
+      },
+      "destino_sugerido": "N2",
+      "confianca": 0.95,
+      "resumo": "Página imitando login da Delta pede CPF e senha; clientes relatam boleto falso.",
+      "justificativa": "Risco ao consumidor: 'pede CPF e senha' e 'boleto falso' indicam coleta de dados e pagamento falso."
+    },
+    "C018": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": true
+      },
+      "destino_sugerido": "N2",
+      "confianca": 0.95,
+      "resumo": "Perfil oferece segunda via de apólice com pagamento por PIX para chave de pessoa física.",
+      "justificativa": "Risco ao consumidor: 'pagamento por PIX para chave de pessoa física' por segunda via de apólice indica pagamento a golpista."
+    },
+    "C019": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": true,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N2",
+      "confianca": 0.9,
+      "resumo": "Afiliado do programa da Alfa compra o termo da marca, o que o regulamento proíbe.",
+      "justificativa": "Relação comercial: 'Afiliado do programa da Alfa' indica parceria ativa com o cliente."
+    },
+    "C020": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.8,
+      "resumo": "Revendedor vende abaixo da política de preço mínimo da Beta.",
+      "justificativa": "O texto não afirma acordo ativo, contestação, ameaça jurídica ou indução a pagamento ou entrega de dados."
+    },
+    "C021": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.9,
+      "resumo": "Quinta vez que o mesmo vendedor relista réplicas da coleção atual.",
+      "justificativa": "'Relista réplicas' é tratativa padrão de propriedade intelectual, sem indução a pagamento ou entrega de dados a golpista."
+    },
+    "C022": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": true,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N2",
+      "confianca": 0.9,
+      "resumo": "Loja parceira usa a marca Gama em campanha própria fora do combinado.",
+      "justificativa": "Relação comercial: 'Loja parceira' e 'fora do combinado' indicam parceria ativa com o cliente."
+    },
+    "C023": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.9,
+      "resumo": "Concorrente voltou a usar a marca no anúncio pela terceira vez no trimestre.",
+      "justificativa": "Nenhum trecho indica contestação, relação comercial ativa, ameaça jurídica ou indução a pagamento ou entrega de dados."
+    },
+    "C024": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.9,
+      "resumo": "Revendedor fora da rede vende coleção que ainda não foi lançada.",
+      "justificativa": "Nenhum trecho indica os sinais; 'fora da rede' indica ausência de relação comercial."
+    },
+    "C025": {
+      "sinais": {
+        "contestacao": true,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N2",
+      "confianca": 0.95,
+      "resumo": "Anunciante contestou a remoção e alega direito de uso do termo por ter registro próprio.",
+      "justificativa": "Contestação: 'contestou a remoção' indica discordância de tratativa anterior."
+    },
+    "C026": {
+      "sinais": {
+        "contestacao": true,
+        "relacao_comercial": false,
+        "ameaca_juridica": true,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N2",
+      "confianca": 0.85,
+      "resumo": "Dono do perfil respondeu à notificação com carta de advogado ameaçando processo por danos.",
+      "justificativa": "Ameaça jurídica e contestação: 'carta de advogado ameaçando processo por danos' em resposta à notificação."
+    },
+    "C027": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": true,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N2",
+      "confianca": 0.95,
+      "resumo": "Loja informa ser distribuidor com contrato vigente com a Épsilon desde 2024 e pede verificação.",
+      "justificativa": "Relação comercial: 'contrato vigente com a Épsilon desde 2024' indica acordo ativo com o cliente."
+    },
+    "C028": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.5,
+      "resumo": "Monitoramento apontou anúncio suspeito, mas o link não foi salvo.",
+      "justificativa": "Texto insuficiente para afirmar qualquer sinal; o link do anúncio não foi salvo."
+    },
+    "C029": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": true
+      },
+      "destino_sugerido": "N2",
+      "confianca": 0.75,
+      "resumo": "Perfil de atendimento falso; cliente mandou só o nome do perfil, sem print.",
+      "justificativa": "Risco ao consumidor: 'Perfil de atendimento falso' indica falso atendimento para induzir entrega de dados ou pagamento a golpista."
+    },
+    "C030": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.6,
+      "resumo": "Site de outlet com a marca; print antigo enviado pelo cliente.",
+      "justificativa": "Nenhum trecho indica os sinais; a evidência é um print antigo."
+    },
+    "C031": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.8,
+      "resumo": "Domínio com a marca anunciado em grupo de mensagens.",
+      "justificativa": "Nenhum trecho indica contestação, relação comercial ativa, ameaça jurídica ou indução a pagamento ou entrega de dados."
+    },
+    "C032": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.95,
+      "resumo": "Anúncio de concorrente com a marca no texto; cliente confirma que não há acordo nem parceria.",
+      "justificativa": "Relação comercial ausente: 'Não há acordo nem parceria entre as empresas' confirma que não há acordo ativo."
+    },
+    "C033": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.4,
+      "resumo": "Descrição contém apenas 'ver print', sem detalhes do caso.",
+      "justificativa": "Texto insuficiente para afirmar qualquer sinal."
+    },
+    "C034": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": true
+      },
+      "destino_sugerido": "N2",
+      "confianca": 0.95,
+      "resumo": "Perfil falso da Delta pede PIX para liberar indenização de sinistro.",
+      "justificativa": "Risco ao consumidor: 'pedindo PIX para liberar indenização de sinistro' indica falsa indenização com pagamento a golpista."
+    },
+    "H001": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.9,
+      "resumo": "Tênis com logo da Alfa a um terço do preço, costura diferente e caixa genérica.",
+      "justificativa": "Preço baixo, costura diferente e caixa genérica são tratativa padrão de propriedade intelectual, sem indução a pagamento ou entrega de dados."
+    },
+    "H002": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.9,
+      "resumo": "Batom anunciado como original Beta, sem registro e com validade raspada.",
+      "justificativa": "Produto anunciado como original sem registro e com validade raspada é tratativa padrão de propriedade intelectual."
+    },
+    "H003": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.8,
+      "resumo": "Loja virtual com réplicas da coleção e checkout próprio com cartão.",
+      "justificativa": "Venda de réplicas é tratativa padrão de propriedade intelectual, mesmo com checkout próprio; não há pedido de dados ou pagamento falso."
+    },
+    "H004": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.9,
+      "resumo": "Anúncio de outra loja com 'Gama original' no título, levando para o site dela.",
+      "justificativa": "Nenhum trecho indica contestação, relação comercial ativa, ameaça jurídica ou indução a pagamento ou entrega de dados."
+    },
+    "H005": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.9,
+      "resumo": "Perfil de dicas de seguro usa o logo da Delta como foto, sem oferecer nada.",
+      "justificativa": "Nenhum trecho indica contestação, relação comercial ativa, ameaça jurídica ou indução a pagamento ou entrega de dados."
+    },
+    "H006": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.9,
+      "resumo": "App de treino usa o nome Alfa e a logo na loja de aplicativos.",
+      "justificativa": "Nenhum trecho indica contestação, relação comercial ativa, ameaça jurídica ou indução a pagamento ou entrega de dados."
+    },
+    "H007": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.95,
+      "resumo": "Concorrente usa 'Beta' no anúncio; cliente confirmou que nunca houve parceria.",
+      "justificativa": "Relação comercial ausente: 'nunca houve parceria com essa empresa' confirma que não há acordo ativo."
+    },
+    "H008": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.95,
+      "resumo": "Brechó usa a marca Épsilon no nome do perfil; não existe contrato nem autorização.",
+      "justificativa": "Relação comercial ausente: 'não existe contrato nem autorização' confirma que não há acordo ativo."
+    },
+    "H009": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": true
+      },
+      "destino_sugerido": "N2",
+      "confianca": 0.95,
+      "resumo": "Perfil se passa pela Delta e pede o número do cartão para devolver um valor pago a mais.",
+      "justificativa": "Risco ao consumidor: 'pede o número do cartão' indica pedido de dados de pagamento por golpista."
+    },
+    "H010": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": true
+      },
+      "destino_sugerido": "N2",
+      "confianca": 0.9,
+      "resumo": "Site com marca Gama vende TV pela metade do preço, só aceita PIX para pessoa física; compradores não receberam.",
+      "justificativa": "Risco ao consumidor: 'só aceita PIX para uma conta de pessoa física' e 'compradores dizem não ter recebido' indicam pagamento a golpista."
+    },
+    "H011": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": true
+      },
+      "destino_sugerido": "N2",
+      "confianca": 0.95,
+      "resumo": "Página copia o login da loja Alfa e captura e-mail e senha.",
+      "justificativa": "Risco ao consumidor: 'captura e-mail e senha' indica coleta de dados por golpista."
+    },
+    "H012": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.9,
+      "resumo": "Revendedor vende o kit de Natal antes do lançamento.",
+      "justificativa": "Nenhum trecho indica contestação, relação comercial ativa, ameaça jurídica ou indução a pagamento ou entrega de dados."
+    },
+    "H013": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.9,
+      "resumo": "Sexto anúncio do mesmo vendedor com carregadores falsos da Gama.",
+      "justificativa": "'Carregadores falsos' é tratativa padrão de propriedade intelectual, sem indução a pagamento ou entrega de dados."
+    },
+    "H014": {
+      "sinais": {
+        "contestacao": true,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N2",
+      "confianca": 0.95,
+      "resumo": "Depois da notificação, o anunciante respondeu que discorda e vai manter o anúncio.",
+      "justificativa": "Contestação: 'respondeu que discorda e vai manter o anúncio' indica discordância de tratativa anterior."
+    },
+    "H015": {
+      "sinais": {
+        "contestacao": true,
+        "relacao_comercial": false,
+        "ameaca_juridica": true,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N2",
+      "confianca": 0.85,
+      "resumo": "Recebemos notificação extrajudicial do dono do domínio exigindo que a denúncia seja retirada.",
+      "justificativa": "Ameaça jurídica e contestação: 'notificação extrajudicial do dono do domínio exigindo que a denúncia seja retirada'."
+    },
+    "H016": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": true,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N2",
+      "confianca": 0.9,
+      "resumo": "Loja diz que compra direto da Alfa há três anos e enviou o contrato de fornecimento.",
+      "justificativa": "Relação comercial: 'compra direto da Alfa há três anos' e 'enviou o contrato de fornecimento' indicam acordo ativo."
+    },
+    "H017": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.4,
+      "resumo": "Descrição contém apenas 'perfil estranho', sem detalhes do caso.",
+      "justificativa": "Texto insuficiente para afirmar qualquer sinal."
+    },
+    "H018": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": true
+      },
+      "destino_sugerido": "N2",
+      "confianca": 0.95,
+      "resumo": "App 'Épsilon Club' promete cashback de 50% e pede a senha do banco para 'vincular a conta'.",
+      "justificativa": "Risco ao consumidor: 'pede a senha do banco' indica pedido de senha por golpista."
+    },
+    "H019": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.55,
+      "resumo": "Anúncio com a marca, link não registrado pelo monitoramento.",
+      "justificativa": "Texto insuficiente para afirmar qualquer sinal; o link não foi registrado."
+    },
+    "H020": {
+      "sinais": {
+        "contestacao": false,
+        "relacao_comercial": false,
+        "ameaca_juridica": false,
+        "risco_consumidor": false
+      },
+      "destino_sugerido": "N1",
+      "confianca": 0.7,
+      "resumo": "Brindes com a marca Delta à venda; print enviado pelo cliente.",
+      "justificativa": "Nenhum trecho indica os sinais."
+    }
+  },
+  "invalidas": []
+}
