@@ -1,0 +1,960 @@
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0001", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0002", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0003", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0004", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0005", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0006", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0007", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0008", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0009", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0010", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0011", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0012", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0013", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0014", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0015", "status": "REVISAO", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": ["confiança da IA baixa (0.60)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0016", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0017", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0018", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0019", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0020", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0021", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0022", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0023", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0024", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0025", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0026", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0027", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0028", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0029", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0030", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0031", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0032", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (contestacao)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0033", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0034", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0035", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0036", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0037", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0038", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0039", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0040", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (contestacao)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0041", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0042", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0043", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0044", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0045", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0046", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0047", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0048", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0049", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0050", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0051", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0052", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (contestacao)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0053", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0054", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0055", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0056", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0057", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0058", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0059", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0060", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0061", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0062", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0063", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0064", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0065", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0066", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (contestacao)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0067", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0068", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0069", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0070", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0071", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0072", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0073", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0074", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (ameaca_juridica)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0075", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0076", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0077", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0078", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0079", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0080", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0081", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (ameaca_juridica)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0082", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0083", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0084", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0085", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0086", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0087", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0088", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0089", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (ameaca_juridica)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0090", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0091", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0092", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0093", "status": "REVISAO", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": ["confiança da IA baixa (0.60)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0094", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0095", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0096", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0097", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0098", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0099", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0100", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0101", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0102", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (contestacao)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0103", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (contestacao)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0104", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0105", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (risco_consumidor)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0106", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0107", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0108", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0109", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0110", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0111", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0112", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0113", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0114", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0115", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0116", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0117", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0118", "status": "REVISAO", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": ["confiança da IA baixa (0.60)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0119", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0120", "status": "REVISAO", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": ["confiança da IA baixa (0.60)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0121", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0122", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0123", "status": "REVISAO", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": ["confiança da IA baixa (0.60)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0124", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0125", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0126", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0127", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0128", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (risco_consumidor)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0129", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0130", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0131", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0132", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0133", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0134", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0135", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0136", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0137", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0138", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0139", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0140", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0141", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0142", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0143", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0144", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0145", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0146", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0147", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0148", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (risco_consumidor)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0149", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0150", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0151", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0152", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0153", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (ameaca_juridica)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0154", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0155", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0156", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (risco_consumidor)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0157", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0158", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0159", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0160", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0161", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0162", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0163", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0164", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0165", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0166", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0167", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0168", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0169", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0170", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0171", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0172", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0173", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0174", "status": "REVISAO", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": ["confiança da IA baixa (0.60)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0175", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0176", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0177", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0178", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0179", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0180", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0181", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0182", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0183", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0184", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0185", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0186", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0187", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0188", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0189", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0190", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0191", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0192", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0193", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0194", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0195", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (ameaca_juridica)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0196", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0197", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0198", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0199", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0200", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0201", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0202", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0203", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0204", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0205", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0206", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0207", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0208", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0209", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0210", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0211", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0212", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0213", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0214", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0215", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0216", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0217", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0218", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0219", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0220", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (ameaca_juridica)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0221", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0222", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0223", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (contestacao)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0224", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0225", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (contestacao)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0226", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0227", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0228", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0229", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0230", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0231", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0232", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0233", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0234", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0235", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0236", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0237", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0238", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0239", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0240", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0241", "status": "REVISAO", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": ["confiança da IA baixa (0.60)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0242", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (risco_consumidor)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0243", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0244", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0245", "status": "REVISAO", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": ["confiança da IA baixa (0.60)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0246", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0247", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0248", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0249", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0250", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0251", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (ameaca_juridica)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0252", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0253", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0254", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0255", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0256", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0257", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (risco_consumidor)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0258", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0259", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0260", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0261", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0262", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0263", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0264", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (ameaca_juridica)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0265", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0266", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0267", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0268", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0269", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0270", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0271", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0272", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0273", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0274", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0275", "status": "REVISAO", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": ["confiança da IA baixa (0.60)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0276", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0277", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0278", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0279", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0280", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0281", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0282", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0283", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0284", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0285", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0286", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (risco_consumidor)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0287", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0288", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0289", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0290", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0291", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0292", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0293", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0294", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0295", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0296", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0297", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0298", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0299", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0300", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0301", "status": "REVISAO", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": ["confiança da IA baixa (0.60)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0302", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0303", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0304", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0305", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0306", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0307", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0308", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0309", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0310", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0311", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0312", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0313", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0314", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0315", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0316", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0317", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0318", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0319", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0320", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0321", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0322", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0323", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0324", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0325", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0326", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0327", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0328", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0329", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0330", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0331", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0332", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0333", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0334", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0335", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0336", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0337", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0338", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0339", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0340", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0341", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0342", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0343", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0344", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0345", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0346", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0347", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0348", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (contestacao)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0349", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0350", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0351", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0352", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0353", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0354", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0355", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0356", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0357", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0358", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0359", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0360", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (ameaca_juridica)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0361", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0362", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0363", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0364", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0365", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0366", "status": "REVISAO", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": ["confiança da IA baixa (0.60)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0367", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (ameaca_juridica)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0368", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0369", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0370", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0371", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0372", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0373", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0374", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0375", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0376", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0377", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0378", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0379", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0380", "status": "REVISAO", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": ["confiança da IA baixa (0.60)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0381", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0382", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (contestacao)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0383", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0384", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0385", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0386", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0387", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0388", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (risco_consumidor)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0389", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0390", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0391", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0392", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0393", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0394", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0395", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0396", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0397", "status": "REVISAO", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": ["confiança da IA baixa (0.60)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0398", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0399", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0400", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0401", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (ameaca_juridica)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0402", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0403", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0404", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0405", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0406", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (contestacao)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0407", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0408", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0409", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (ameaca_juridica)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0410", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0411", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0412", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0413", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0414", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0415", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0416", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0417", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0418", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0419", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0420", "status": "REVISAO", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": ["confiança da IA baixa (0.60)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0421", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0422", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0423", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0424", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0425", "status": "REVISAO", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": ["confiança da IA baixa (0.60)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0426", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0427", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0428", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0429", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0430", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0431", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0432", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0433", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0434", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0435", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0436", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0437", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0438", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0439", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0440", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0441", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (contestacao)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0442", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0443", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (ameaca_juridica)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0444", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0445", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0446", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0447", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0448", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0449", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0450", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0451", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (risco_consumidor)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0452", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0453", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0454", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0455", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0456", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0457", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0458", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0459", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (risco_consumidor)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0460", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0461", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0462", "status": "REVISAO", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": ["confiança da IA baixa (0.60)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0463", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0464", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0465", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0466", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0467", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0468", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0469", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0470", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0471", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (risco_consumidor)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0472", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0473", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0474", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0475", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0476", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0477", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0478", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0479", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0480", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0481", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0482", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0483", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0484", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0485", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0486", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (contestacao)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0487", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0488", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0489", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0490", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0491", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0492", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0493", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0494", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0495", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0496", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0497", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0498", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (contestacao)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0499", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0500", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (contestacao)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0501", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0502", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0503", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0504", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0505", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (contestacao)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0506", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0507", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0508", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0509", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0510", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0511", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0512", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0513", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0514", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (contestacao)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0515", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0516", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (ameaca_juridica)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0517", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0518", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0519", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0520", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0521", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (ameaca_juridica)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0522", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0523", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0524", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0525", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0526", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0527", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0528", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0529", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0530", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (contestacao)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0531", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0532", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0533", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0534", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0535", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0536", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (contestacao)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0537", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0538", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0539", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0540", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0541", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0542", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0543", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0544", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0545", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0546", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0547", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0548", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0549", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0550", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0551", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0552", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0553", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0554", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0555", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0556", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0557", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0558", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0559", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0560", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0561", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0562", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0563", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0564", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0565", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0566", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0567", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0568", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (contestacao)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0569", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (ameaca_juridica)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0570", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0571", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0572", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0573", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0574", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0575", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0576", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0577", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0578", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0579", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0580", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0581", "status": "REVISAO", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": ["confiança da IA baixa (0.60)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0582", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0583", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0584", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0585", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0586", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0587", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0588", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0589", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0590", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0591", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0592", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0593", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (risco_consumidor)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0594", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0595", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0596", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0597", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0598", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0599", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0600", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0601", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0602", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0603", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0604", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0605", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0606", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (contestacao)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0607", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0608", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0609", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0610", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0611", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0612", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0613", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0614", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0615", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0616", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0617", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0618", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0619", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0620", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (risco_consumidor)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0621", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0622", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0623", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0624", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0625", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0626", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0627", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0628", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0629", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0630", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0631", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0632", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0633", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0634", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (ameaca_juridica)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0635", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0636", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0637", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0638", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0639", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (risco_consumidor)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0640", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0641", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0642", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0643", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0644", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0645", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0646", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0647", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0648", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0649", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0650", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0651", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0652", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0653", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0654", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0655", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0656", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0657", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0658", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (risco_consumidor)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0659", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0660", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0661", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0662", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0663", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0664", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0665", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0666", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0667", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0668", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0669", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0670", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0671", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0672", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0673", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0674", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0675", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0676", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0677", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0678", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0679", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0680", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0681", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0682", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0683", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0684", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0685", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0686", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0687", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0688", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (ameaca_juridica)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0689", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0690", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0691", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0692", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0693", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0694", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0695", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0696", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0697", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0698", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0699", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0700", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (risco_consumidor)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0701", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (contestacao)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0702", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0703", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0704", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0705", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0706", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0707", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0708", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0709", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0710", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0711", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0712", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0713", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0714", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0715", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0716", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0717", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0718", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0719", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0720", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0721", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0722", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0723", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0724", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0725", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0726", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0727", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0728", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0729", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0730", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0731", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0732", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0733", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0734", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0735", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0736", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0737", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0738", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0739", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0740", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0741", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0742", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0743", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0744", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0745", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0746", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0747", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (ameaca_juridica)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0748", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0749", "status": "REVISAO", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": ["confiança da IA baixa (0.60)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0750", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0751", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0752", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0753", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0754", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0755", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0756", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0757", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0758", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0759", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0760", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0761", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0762", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0763", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0764", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0765", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (risco_consumidor)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0766", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0767", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0768", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0769", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0770", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0771", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0772", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0773", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0774", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0775", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0776", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0777", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0778", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0779", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0780", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0781", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0782", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0783", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (ameaca_juridica)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0784", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0785", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0786", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0787", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0788", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0789", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0790", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0791", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (ameaca_juridica)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0792", "status": "REVISAO", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": ["confiança da IA baixa (0.60)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0793", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0794", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0795", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0796", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0797", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0798", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (risco_consumidor)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0799", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0800", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0801", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0802", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0803", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0804", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0805", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0806", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0807", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0808", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0809", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0810", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0811", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0812", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0813", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0814", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0815", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0816", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0817", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0818", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0819", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0820", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0821", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0822", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0823", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0824", "status": "REVISAO", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": ["confiança da IA baixa (0.60)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0825", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0826", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0827", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0828", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0829", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0830", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0831", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0832", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (contestacao)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0833", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0834", "status": "REVISAO", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": ["confiança da IA baixa (0.60)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0835", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0836", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0837", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0838", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0839", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0840", "status": "REVISAO", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": ["confiança da IA baixa (0.60)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0841", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0842", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0843", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0844", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0845", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0846", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0847", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0848", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0849", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0850", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0851", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (contestacao)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0852", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0853", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0854", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0855", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0856", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (contestacao)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0857", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0858", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0859", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0860", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0861", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0862", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (contestacao)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0863", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (contestacao)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0864", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0865", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0866", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0867", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0868", "status": "REVISAO", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": ["confiança da IA baixa (0.60)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0869", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0870", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0871", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0872", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0873", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (risco_consumidor)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0874", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0875", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0876", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0877", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0878", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0879", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0880", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0881", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0882", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0883", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (ameaca_juridica)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0884", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0885", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0886", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (contestacao)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0887", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0888", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0889", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0890", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0891", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0892", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0893", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0894", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0895", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0896", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0897", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0898", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0899", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0900", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0901", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0902", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0903", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0904", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0905", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0906", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0907", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0908", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0909", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0910", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0911", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (risco_consumidor)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0912", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0913", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0914", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0915", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0916", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0917", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (contestacao)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0918", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0919", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0920", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0921", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0922", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0923", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0924", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0925", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0926", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0927", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0928", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0929", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0930", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0931", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0932", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0933", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0934", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0935", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0936", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0937", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0938", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0939", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (contestacao)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0940", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0941", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0942", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0943", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (contestacao)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0944", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0945", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0946", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0947", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0948", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (ameaca_juridica)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0949", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0950", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0951", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0952", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0953", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0954", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0955", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0956", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0957", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0958", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0959", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-08T21:13:01+00:00", "evento": "SUGESTAO", "caso_id": "V0960", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}

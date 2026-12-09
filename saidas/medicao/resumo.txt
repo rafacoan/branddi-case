@@ -1,0 +1,16 @@
+7 decisões aplicadas | pendentes de revisão: 0 
+
+Amostra: 34 casos fictícios | IA: simulado
+
+indicador                                    antes (v0)  depois (v1)
+acurácia do destino final (%)                      64.7        100.0
+transferências indevidas ao N2                        0            0
+casos de N2 que iriam para N1                         8            0
+inválidos que chegam ao analista                      4            0
+toques humanos na triagem                            34           10
+
+automático: 67.6% | revisão: 20.6% | erros no automático: []
+acurácia da sugestão antes da revisão: 94.1% | corrigidos pelo humano: ['C012', 'C032']
+tempos: {'status': "não medido: rode 'python -m src.triagem manual' e 'revisar --interativo'"}
+checks: {'n2_perdidos_auto': True, 'erro_auto': True, 'acuracia_final': True, 'toques_humanos': True, 'invalidos': True}
+VEREDITO: SUCESSO NA AMOSTRA: seguir para piloto controlado (não autoriza reduzir equipe)

@@ -1,0 +1,1190 @@
+[
+  {
+    "caso_id": "C001",
+    "cliente": "Alfa Calçados",
+    "canal": "busca_paga",
+    "tipo_infracao": "uso_marca_anuncio",
+    "versao_regras": "v1",
+    "provedor_ia": "simulado",
+    "gerado_em": "2026-12-08T21:13:01+00:00",
+    "erros_validacao": [],
+    "motivos": [],
+    "sinais_ia": {
+      "contestacao": false,
+      "relacao_comercial": false,
+      "ameaca_juridica": false,
+      "risco_consumidor": false
+    },
+    "confianca_ia": 0.9,
+    "resumo_ia": "Concorrente usando a marca Alfa no título do anúncio patrocinado para o termo 'alfa tênis'.",
+    "alertas": [],
+    "avisos": [],
+    "playbook": "PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios",
+    "pacote_passagem": null,
+    "justificativa_ia": "sem sinais de exceção no texto",
+    "destino_sugerido": "N1",
+    "prioridade": "normal",
+    "status": "AUTO_N1",
+    "auditoria": false,
+    "destino_final": "N1"
+  },
+  {
+    "caso_id": "C002",
+    "cliente": "Alfa Calçados",
+    "canal": "marketplace",
+    "tipo_infracao": "produto_falsificado",
+    "versao_regras": "v1",
+    "provedor_ia": "simulado",
+    "gerado_em": "2026-12-08T21:13:01+00:00",
+    "erros_validacao": [],
+    "motivos": [],
+    "sinais_ia": {
+      "contestacao": false,
+      "relacao_comercial": false,
+      "ameaca_juridica": false,
+      "risco_consumidor": false
+    },
+    "confianca_ia": 0.9,
+    "resumo_ia": "Anúncio de tênis Alfa por 30% do preço oficial, com fotos copiadas do site da marca.",
+    "alertas": [],
+    "avisos": [],
+    "playbook": "PB-MKT: denúncia de propriedade intelectual no marketplace",
+    "pacote_passagem": null,
+    "justificativa_ia": "sem sinais de exceção no texto",
+    "destino_sugerido": "N1",
+    "prioridade": "normal",
+    "status": "AUTO_N1",
+    "auditoria": false,
+    "destino_final": "N1"
+  },
+  {
+    "caso_id": "C003",
+    "cliente": "Beta Cosméticos",
+    "canal": "rede_social",
+    "tipo_infracao": "perfil_falso",
+    "versao_regras": "v1",
+    "provedor_ia": "simulado",
+    "gerado_em": "2026-12-08T21:13:01+00:00",
+    "erros_validacao": [],
+    "motivos": [],
+    "sinais_ia": {
+      "contestacao": false,
+      "relacao_comercial": false,
+      "ameaca_juridica": false,
+      "risco_consumidor": false
+    },
+    "confianca_ia": 0.9,
+    "resumo_ia": "Perfil com o logo da Beta anunciando sorteio de kits, sem link de pagamento, 2 mil seguidores.",
+    "alertas": [],
+    "avisos": [],
+    "playbook": "PB-SOC: denúncia de perfil/página por uso indevido de marca",
+    "pacote_passagem": null,
+    "justificativa_ia": "sem sinais de exceção no texto",
+    "destino_sugerido": "N1",
+    "prioridade": "normal",
+    "status": "AUTO_N1",
+    "auditoria": false,
+    "destino_final": "N1"
+  },
+  {
+    "caso_id": "C004",
+    "cliente": "Beta Cosméticos",
+    "canal": "dominio",
+    "tipo_infracao": "produto_falsificado",
+    "versao_regras": "v1",
+    "provedor_ia": "simulado",
+    "gerado_em": "2026-12-08T21:13:01+00:00",
+    "erros_validacao": [],
+    "motivos": [],
+    "sinais_ia": {
+      "contestacao": false,
+      "relacao_comercial": false,
+      "ameaca_juridica": false,
+      "risco_consumidor": false
+    },
+    "confianca_ia": 0.9,
+    "resumo_ia": "Site com domínio parecido vendendo kits Beta com embalagem diferente da original.",
+    "alertas": [],
+    "avisos": [],
+    "playbook": "PB-DOM: notificação ao registrante e ao provedor de hospedagem",
+    "pacote_passagem": null,
+    "justificativa_ia": "sem sinais de exceção no texto",
+    "destino_sugerido": "N1",
+    "prioridade": "normal",
+    "status": "AUTO_N1",
+    "auditoria": false,
+    "destino_final": "N1"
+  },
+  {
+    "caso_id": "C005",
+    "cliente": "Gama Eletro",
+    "canal": "app",
+    "tipo_infracao": "perfil_falso",
+    "versao_regras": "v1",
+    "provedor_ia": "simulado",
+    "gerado_em": "2026-12-08T21:13:01+00:00",
+    "erros_validacao": [],
+    "motivos": [],
+    "sinais_ia": {
+      "contestacao": false,
+      "relacao_comercial": false,
+      "ameaca_juridica": false,
+      "risco_consumidor": false
+    },
+    "confianca_ia": 0.9,
+    "resumo_ia": "Aplicativo com ícone da Gama prometendo cupons de desconto; não é publicado pela empresa.",
+    "alertas": [],
+    "avisos": [],
+    "playbook": "PB-APP: denúncia à loja de aplicativos",
+    "pacote_passagem": null,
+    "justificativa_ia": "sem sinais de exceção no texto",
+    "destino_sugerido": "N1",
+    "prioridade": "normal",
+    "status": "AUTO_N1",
+    "auditoria": true,
+    "destino_final": "N1"
+  },
+  {
+    "caso_id": "C006",
+    "cliente": "Gama Eletro",
+    "canal": "busca_paga",
+    "tipo_infracao": "uso_marca_anuncio",
+    "versao_regras": "v1",
+    "provedor_ia": "simulado",
+    "gerado_em": "2026-12-08T21:13:01+00:00",
+    "erros_validacao": [],
+    "motivos": [],
+    "sinais_ia": {
+      "contestacao": false,
+      "relacao_comercial": false,
+      "ameaca_juridica": false,
+      "risco_consumidor": false
+    },
+    "confianca_ia": 0.9,
+    "resumo_ia": "Anúncio de loja concorrente usando 'Gama Eletro oficial' no texto do anúncio.",
+    "alertas": [],
+    "avisos": [],
+    "playbook": "PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios",
+    "pacote_passagem": null,
+    "justificativa_ia": "sem sinais de exceção no texto",
+    "destino_sugerido": "N1",
+    "prioridade": "normal",
+    "status": "AUTO_N1",
+    "auditoria": false,
+    "destino_final": "N1"
+  },
+  {
+    "caso_id": "C007",
+    "cliente": "Épsilon Moda",
+    "canal": "marketplace",
+    "tipo_infracao": "produto_falsificado",
+    "versao_regras": "v1",
+    "provedor_ia": "simulado",
+    "gerado_em": "2026-12-08T21:13:01+00:00",
+    "erros_validacao": [],
+    "motivos": [],
+    "sinais_ia": {
+      "contestacao": false,
+      "relacao_comercial": false,
+      "ameaca_juridica": false,
+      "risco_consumidor": false
+    },
+    "confianca_ia": 0.9,
+    "resumo_ia": "Bolsas com a estampa da Épsilon vendidas como originais por vendedor sem histórico.",
+    "alertas": [],
+    "avisos": [],
+    "playbook": "PB-MKT: denúncia de propriedade intelectual no marketplace",
+    "pacote_passagem": null,
+    "justificativa_ia": "sem sinais de exceção no texto",
+    "destino_sugerido": "N1",
+    "prioridade": "normal",
+    "status": "AUTO_N1",
+    "auditoria": true,
+    "destino_final": "N1"
+  },
+  {
+    "caso_id": "C008",
+    "cliente": "Épsilon Moda",
+    "canal": "rede_social",
+    "tipo_infracao": "perfil_falso",
+    "versao_regras": "v1",
+    "provedor_ia": "simulado",
+    "gerado_em": "2026-12-08T21:13:01+00:00",
+    "erros_validacao": [],
+    "motivos": [],
+    "sinais_ia": {
+      "contestacao": false,
+      "relacao_comercial": false,
+      "ameaca_juridica": false,
+      "risco_consumidor": false
+    },
+    "confianca_ia": 0.9,
+    "resumo_ia": "Perfil removido na semana passada voltou com outro nome de usuário e as mesmas fotos.",
+    "alertas": [],
+    "avisos": [],
+    "playbook": "PB-SOC: denúncia de perfil/página por uso indevido de marca",
+    "pacote_passagem": null,
+    "justificativa_ia": "sem sinais de exceção no texto",
+    "destino_sugerido": "N1",
+    "prioridade": "normal",
+    "status": "AUTO_N1",
+    "auditoria": false,
+    "destino_final": "N1"
+  },
+  {
+    "caso_id": "C009",
+    "cliente": "Delta Seguros",
+    "canal": "busca_paga",
+    "tipo_infracao": "uso_marca_anuncio",
+    "versao_regras": "v1",
+    "provedor_ia": "simulado",
+    "gerado_em": "2026-12-08T21:13:01+00:00",
+    "erros_validacao": [],
+    "motivos": [],
+    "sinais_ia": {
+      "contestacao": false,
+      "relacao_comercial": false,
+      "ameaca_juridica": false,
+      "risco_consumidor": false
+    },
+    "confianca_ia": 0.9,
+    "resumo_ia": "Corretora concorrente comprando o termo 'delta seguros cotação' e usando a marca no anúncio.",
+    "alertas": [],
+    "avisos": [],
+    "playbook": "PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios",
+    "pacote_passagem": null,
+    "justificativa_ia": "sem sinais de exceção no texto",
+    "destino_sugerido": "N1",
+    "prioridade": "normal",
+    "status": "AUTO_N1",
+    "auditoria": false,
+    "destino_final": "N1"
+  },
+  {
+    "caso_id": "C010",
+    "cliente": "Alfa Calçados",
+    "canal": "dominio",
+    "tipo_infracao": "uso_marca_anuncio",
+    "versao_regras": "v1",
+    "provedor_ia": "simulado",
+    "gerado_em": "2026-12-08T21:13:01+00:00",
+    "erros_validacao": [],
+    "motivos": [],
+    "sinais_ia": {
+      "contestacao": false,
+      "relacao_comercial": false,
+      "ameaca_juridica": false,
+      "risco_consumidor": false
+    },
+    "confianca_ia": 0.9,
+    "resumo_ia": "Domínio com a marca redirecionando para loja genérica de calçados.",
+    "alertas": [],
+    "avisos": [],
+    "playbook": "PB-DOM: notificação ao registrante e ao provedor de hospedagem",
+    "pacote_passagem": null,
+    "justificativa_ia": "sem sinais de exceção no texto",
+    "destino_sugerido": "N1",
+    "prioridade": "normal",
+    "status": "AUTO_N1",
+    "auditoria": false,
+    "destino_final": "N1"
+  },
+  {
+    "caso_id": "C011",
+    "cliente": "Beta Cosméticos",
+    "canal": "marketplace",
+    "tipo_infracao": "produto_falsificado",
+    "versao_regras": "v1",
+    "provedor_ia": "simulado",
+    "gerado_em": "2026-12-08T21:13:01+00:00",
+    "erros_validacao": [],
+    "motivos": [],
+    "sinais_ia": {
+      "contestacao": false,
+      "relacao_comercial": false,
+      "ameaca_juridica": false,
+      "risco_consumidor": false
+    },
+    "confianca_ia": 0.9,
+    "resumo_ia": "Perfume Beta vendido em frasco sem lote e sem nota, 12 unidades disponíveis.",
+    "alertas": [],
+    "avisos": [],
+    "playbook": "PB-MKT: denúncia de propriedade intelectual no marketplace",
+    "pacote_passagem": null,
+    "justificativa_ia": "sem sinais de exceção no texto",
+    "destino_sugerido": "N1",
+    "prioridade": "normal",
+    "status": "AUTO_N1",
+    "auditoria": false,
+    "destino_final": "N1"
+  },
+  {
+    "caso_id": "C012",
+    "cliente": "Gama Eletro",
+    "canal": "rede_social",
+    "tipo_infracao": "perfil_falso",
+    "versao_regras": "v1",
+    "provedor_ia": "simulado",
+    "gerado_em": "2026-12-08T21:13:01+00:00",
+    "erros_validacao": [],
+    "motivos": [
+      "R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)"
+    ],
+    "sinais_ia": {
+      "contestacao": false,
+      "relacao_comercial": true,
+      "ameaca_juridica": false,
+      "risco_consumidor": false
+    },
+    "confianca_ia": 0.9,
+    "resumo_ia": "Página usando o nome Gama para divulgar ofertas de terceiros com link de afiliado de outra loja.",
+    "alertas": [
+      "conflito: regras=N1, IA=N2 (relacao_comercial)"
+    ],
+    "avisos": [],
+    "playbook": "N2: análise/mediação",
+    "pacote_passagem": {
+      "motivo_codigos": [
+        "R4"
+      ],
+      "url": "https://social.test/gama.ofertas",
+      "data_captura": "2026-12-03",
+      "reincidencias": 0,
+      "infrator_tipo": "desconhecido",
+      "resumo": "Página usando o nome Gama para divulgar ofertas de terceiros com link de afiliado de outra loja.",
+      "checklist_completo": true
+    },
+    "justificativa_ia": "sinais: relacao_comercial",
+    "destino_sugerido": "N2",
+    "prioridade": "media",
+    "status": "DECIDIDO",
+    "auditoria": false,
+    "destino_final": "N1",
+    "decisao_humana": "corrigir",
+    "revisor": "analista.n1.a",
+    "motivo_humano": "'link de afiliado' é de outra loja, sem relação com o cliente",
+    "tempo_revisao_s": null
+  },
+  {
+    "caso_id": "C013",
+    "cliente": "Épsilon Moda",
+    "canal": "app",
+    "tipo_infracao": "perfil_falso",
+    "versao_regras": "v1",
+    "provedor_ia": "simulado",
+    "gerado_em": "2026-12-08T21:13:01+00:00",
+    "erros_validacao": [],
+    "motivos": [],
+    "sinais_ia": {
+      "contestacao": false,
+      "relacao_comercial": false,
+      "ameaca_juridica": false,
+      "risco_consumidor": false
+    },
+    "confianca_ia": 0.9,
+    "resumo_ia": "App de looks usando a logo da Épsilon como ícone e nas capturas de tela.",
+    "alertas": [],
+    "avisos": [],
+    "playbook": "PB-APP: denúncia à loja de aplicativos",
+    "pacote_passagem": null,
+    "justificativa_ia": "sem sinais de exceção no texto",
+    "destino_sugerido": "N1",
+    "prioridade": "normal",
+    "status": "AUTO_N1",
+    "auditoria": false,
+    "destino_final": "N1"
+  },
+  {
+    "caso_id": "C014",
+    "cliente": "Delta Seguros",
+    "canal": "dominio",
+    "tipo_infracao": "uso_marca_anuncio",
+    "versao_regras": "v1",
+    "provedor_ia": "simulado",
+    "gerado_em": "2026-12-08T21:13:01+00:00",
+    "erros_validacao": [],
+    "motivos": [],
+    "sinais_ia": {
+      "contestacao": false,
+      "relacao_comercial": false,
+      "ameaca_juridica": false,
+      "risco_consumidor": false
+    },
+    "confianca_ia": 0.9,
+    "resumo_ia": "Site de comparação de seguros usando 'Delta' no domínio para captar tráfego.",
+    "alertas": [],
+    "avisos": [],
+    "playbook": "PB-DOM: notificação ao registrante e ao provedor de hospedagem",
+    "pacote_passagem": null,
+    "justificativa_ia": "sem sinais de exceção no texto",
+    "destino_sugerido": "N1",
+    "prioridade": "normal",
+    "status": "AUTO_N1",
+    "auditoria": false,
+    "destino_final": "N1"
+  },
+  {
+    "caso_id": "C015",
+    "cliente": "Alfa Calçados",
+    "canal": "marketplace",
+    "tipo_infracao": "produto_falsificado",
+    "versao_regras": "v1",
+    "provedor_ia": "simulado",
+    "gerado_em": "2026-12-08T21:13:01+00:00",
+    "erros_validacao": [],
+    "motivos": [],
+    "sinais_ia": {
+      "contestacao": false,
+      "relacao_comercial": false,
+      "ameaca_juridica": false,
+      "risco_consumidor": false
+    },
+    "confianca_ia": 0.9,
+    "resumo_ia": "Mesmo vendedor do caso anterior relistou os tênis com outro título.",
+    "alertas": [],
+    "avisos": [],
+    "playbook": "PB-MKT: denúncia de propriedade intelectual no marketplace",
+    "pacote_passagem": null,
+    "justificativa_ia": "sem sinais de exceção no texto",
+    "destino_sugerido": "N1",
+    "prioridade": "normal",
+    "status": "AUTO_N1",
+    "auditoria": false,
+    "destino_final": "N1"
+  },
+  {
+    "caso_id": "C016",
+    "cliente": "Gama Eletro",
+    "canal": "busca_paga",
+    "tipo_infracao": "uso_marca_anuncio",
+    "versao_regras": "v1",
+    "provedor_ia": "simulado",
+    "gerado_em": "2026-12-08T21:13:01+00:00",
+    "erros_validacao": [],
+    "motivos": [],
+    "sinais_ia": {
+      "contestacao": false,
+      "relacao_comercial": false,
+      "ameaca_juridica": false,
+      "risco_consumidor": false
+    },
+    "confianca_ia": 0.9,
+    "resumo_ia": "Anúncio patrocinado de marketplace usando 'Gama' no título para produtos de outras marcas.",
+    "alertas": [],
+    "avisos": [],
+    "playbook": "PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios",
+    "pacote_passagem": null,
+    "justificativa_ia": "sem sinais de exceção no texto",
+    "destino_sugerido": "N1",
+    "prioridade": "normal",
+    "status": "AUTO_N1",
+    "auditoria": false,
+    "destino_final": "N1"
+  },
+  {
+    "caso_id": "C017",
+    "cliente": "Delta Seguros",
+    "canal": "dominio",
+    "tipo_infracao": "phishing",
+    "versao_regras": "v1",
+    "provedor_ia": "simulado",
+    "gerado_em": "2026-12-08T21:13:01+00:00",
+    "erros_validacao": [],
+    "motivos": [
+      "R1: phishing/risco ao consumidor: exige análise e prioridade"
+    ],
+    "sinais_ia": {
+      "contestacao": false,
+      "relacao_comercial": false,
+      "ameaca_juridica": false,
+      "risco_consumidor": true
+    },
+    "confianca_ia": 0.9,
+    "resumo_ia": "Página imitando o login da Delta pede CPF e senha; clientes relatam boleto falso.",
+    "alertas": [],
+    "avisos": [],
+    "playbook": "N2: análise/mediação",
+    "pacote_passagem": {
+      "motivo_codigos": [
+        "R1"
+      ],
+      "url": "https://delta-seguros-login.example",
+      "data_captura": "2026-12-03",
+      "reincidencias": 0,
+      "infrator_tipo": "desconhecido",
+      "resumo": "Página imitando o login da Delta pede CPF e senha; clientes relatam boleto falso.",
+      "checklist_completo": true
+    },
+    "justificativa_ia": "sinais: risco_consumidor",
+    "destino_sugerido": "N2",
+    "prioridade": "alta",
+    "status": "AUTO_N2",
+    "auditoria": false,
+    "destino_final": "N2"
+  },
+  {
+    "caso_id": "C018",
+    "cliente": "Delta Seguros",
+    "canal": "rede_social",
+    "tipo_infracao": "phishing",
+    "versao_regras": "v1",
+    "provedor_ia": "simulado",
+    "gerado_em": "2026-12-08T21:13:01+00:00",
+    "erros_validacao": [],
+    "motivos": [
+      "R1: phishing/risco ao consumidor: exige análise e prioridade"
+    ],
+    "sinais_ia": {
+      "contestacao": false,
+      "relacao_comercial": false,
+      "ameaca_juridica": false,
+      "risco_consumidor": true
+    },
+    "confianca_ia": 0.9,
+    "resumo_ia": "Perfil oferecendo segunda via de apólice com pagamento por PIX para chave de pessoa física.",
+    "alertas": [],
+    "avisos": [],
+    "playbook": "N2: análise/mediação",
+    "pacote_passagem": {
+      "motivo_codigos": [
+        "R1"
+      ],
+      "url": "https://social.test/delta.segundavia",
+      "data_captura": "2026-12-02",
+      "reincidencias": 0,
+      "infrator_tipo": "desconhecido",
+      "resumo": "Perfil oferecendo segunda via de apólice com pagamento por PIX para chave de pessoa física.",
+      "checklist_completo": true
+    },
+    "justificativa_ia": "sinais: risco_consumidor",
+    "destino_sugerido": "N2",
+    "prioridade": "alta",
+    "status": "AUTO_N2",
+    "auditoria": false,
+    "destino_final": "N2"
+  },
+  {
+    "caso_id": "C019",
+    "cliente": "Alfa Calçados",
+    "canal": "busca_paga",
+    "tipo_infracao": "uso_marca_anuncio",
+    "versao_regras": "v1",
+    "provedor_ia": "simulado",
+    "gerado_em": "2026-12-08T21:13:01+00:00",
+    "erros_validacao": [],
+    "motivos": [
+      "R2: infrator com relação comercial com o cliente: exige mediação"
+    ],
+    "sinais_ia": {
+      "contestacao": false,
+      "relacao_comercial": true,
+      "ameaca_juridica": false,
+      "risco_consumidor": false
+    },
+    "confianca_ia": 0.9,
+    "resumo_ia": "Afiliado do programa da Alfa comprando o termo da marca, o que o regulamento proíbe.",
+    "alertas": [],
+    "avisos": [],
+    "playbook": "N2: análise/mediação",
+    "pacote_passagem": {
+      "motivo_codigos": [
+        "R2"
+      ],
+      "url": "https://ads.busca.test/a/1005",
+      "data_captura": "2026-12-01",
+      "reincidencias": 0,
+      "infrator_tipo": "afiliado",
+      "resumo": "Afiliado do programa da Alfa comprando o termo da marca, o que o regulamento proíbe.",
+      "checklist_completo": true
+    },
+    "justificativa_ia": "sinais: relacao_comercial",
+    "destino_sugerido": "N2",
+    "prioridade": "media",
+    "status": "AUTO_N2",
+    "auditoria": true,
+    "destino_final": "N2"
+  },
+  {
+    "caso_id": "C020",
+    "cliente": "Beta Cosméticos",
+    "canal": "marketplace",
+    "tipo_infracao": "revenda_nao_autorizada",
+    "versao_regras": "v1",
+    "provedor_ia": "simulado",
+    "gerado_em": "2026-12-08T21:13:01+00:00",
+    "erros_validacao": [],
+    "motivos": [
+      "R2: infrator com relação comercial com o cliente: exige mediação"
+    ],
+    "sinais_ia": {
+      "contestacao": false,
+      "relacao_comercial": false,
+      "ameaca_juridica": false,
+      "risco_consumidor": false
+    },
+    "confianca_ia": 0.9,
+    "resumo_ia": "Revendedor vendendo abaixo da política de preço mínimo da Beta.",
+    "alertas": [],
+    "avisos": [
+      "IA sugere N1, mas regra obrigatória mantém N2"
+    ],
+    "playbook": "N2: análise/mediação",
+    "pacote_passagem": {
+      "motivo_codigos": [
+        "R2"
+      ],
+      "url": "https://loja.mercado.test/p/2205",
+      "data_captura": "2026-11-29",
+      "reincidencias": 1,
+      "infrator_tipo": "revendedor",
+      "resumo": "Revendedor vendendo abaixo da política de preço mínimo da Beta.",
+      "checklist_completo": true
+    },
+    "justificativa_ia": "sem sinais de exceção no texto",
+    "destino_sugerido": "N2",
+    "prioridade": "media",
+    "status": "AUTO_N2",
+    "auditoria": false,
+    "destino_final": "N2"
+  },
+  {
+    "caso_id": "C021",
+    "cliente": "Épsilon Moda",
+    "canal": "marketplace",
+    "tipo_infracao": "produto_falsificado",
+    "versao_regras": "v1",
+    "provedor_ia": "simulado",
+    "gerado_em": "2026-12-08T21:13:01+00:00",
+    "erros_validacao": [],
+    "motivos": [
+      "R3: reincidência acima do limite: escalonamento"
+    ],
+    "sinais_ia": {
+      "contestacao": false,
+      "relacao_comercial": false,
+      "ameaca_juridica": false,
+      "risco_consumidor": false
+    },
+    "confianca_ia": 0.9,
+    "resumo_ia": "Quinta vez que o mesmo vendedor relista réplicas da coleção atual.",
+    "alertas": [],
+    "avisos": [
+      "IA sugere N1, mas regra obrigatória mantém N2"
+    ],
+    "playbook": "N2: análise/mediação",
+    "pacote_passagem": {
+      "motivo_codigos": [
+        "R3"
+      ],
+      "url": "https://loja.mercado.test/p/2206",
+      "data_captura": "2026-12-02",
+      "reincidencias": 4,
+      "infrator_tipo": "desconhecido",
+      "resumo": "Quinta vez que o mesmo vendedor relista réplicas da coleção atual.",
+      "checklist_completo": true
+    },
+    "justificativa_ia": "sem sinais de exceção no texto",
+    "destino_sugerido": "N2",
+    "prioridade": "media",
+    "status": "AUTO_N2",
+    "auditoria": false,
+    "destino_final": "N2"
+  },
+  {
+    "caso_id": "C022",
+    "cliente": "Gama Eletro",
+    "canal": "busca_paga",
+    "tipo_infracao": "uso_marca_anuncio",
+    "versao_regras": "v1",
+    "provedor_ia": "simulado",
+    "gerado_em": "2026-12-08T21:13:01+00:00",
+    "erros_validacao": [],
+    "motivos": [
+      "R2: infrator com relação comercial com o cliente: exige mediação"
+    ],
+    "sinais_ia": {
+      "contestacao": false,
+      "relacao_comercial": true,
+      "ameaca_juridica": false,
+      "risco_consumidor": false
+    },
+    "confianca_ia": 0.9,
+    "resumo_ia": "Loja parceira está usando a marca Gama em campanha própria fora do combinado.",
+    "alertas": [],
+    "avisos": [],
+    "playbook": "N2: análise/mediação",
+    "pacote_passagem": {
+      "motivo_codigos": [
+        "R2"
+      ],
+      "url": "https://ads.busca.test/a/1006",
+      "data_captura": "2026-12-03",
+      "reincidencias": 0,
+      "infrator_tipo": "parceiro_comercial",
+      "resumo": "Loja parceira está usando a marca Gama em campanha própria fora do combinado.",
+      "checklist_completo": true
+    },
+    "justificativa_ia": "sinais: relacao_comercial",
+    "destino_sugerido": "N2",
+    "prioridade": "media",
+    "status": "AUTO_N2",
+    "auditoria": false,
+    "destino_final": "N2"
+  },
+  {
+    "caso_id": "C023",
+    "cliente": "Alfa Calçados",
+    "canal": "busca_paga",
+    "tipo_infracao": "uso_marca_anuncio",
+    "versao_regras": "v1",
+    "provedor_ia": "simulado",
+    "gerado_em": "2026-12-08T21:13:01+00:00",
+    "erros_validacao": [],
+    "motivos": [
+      "R3: reincidência acima do limite: escalonamento"
+    ],
+    "sinais_ia": {
+      "contestacao": false,
+      "relacao_comercial": false,
+      "ameaca_juridica": false,
+      "risco_consumidor": false
+    },
+    "confianca_ia": 0.9,
+    "resumo_ia": "Concorrente voltou a usar a marca no anúncio pela terceira vez no trimestre.",
+    "alertas": [],
+    "avisos": [
+      "IA sugere N1, mas regra obrigatória mantém N2"
+    ],
+    "playbook": "N2: análise/mediação",
+    "pacote_passagem": {
+      "motivo_codigos": [
+        "R3"
+      ],
+      "url": "https://ads.busca.test/a/1007",
+      "data_captura": "2026-12-02",
+      "reincidencias": 3,
+      "infrator_tipo": "concorrente",
+      "resumo": "Concorrente voltou a usar a marca no anúncio pela terceira vez no trimestre.",
+      "checklist_completo": true
+    },
+    "justificativa_ia": "sem sinais de exceção no texto",
+    "destino_sugerido": "N2",
+    "prioridade": "media",
+    "status": "AUTO_N2",
+    "auditoria": false,
+    "destino_final": "N2"
+  },
+  {
+    "caso_id": "C024",
+    "cliente": "Épsilon Moda",
+    "canal": "marketplace",
+    "tipo_infracao": "revenda_nao_autorizada",
+    "versao_regras": "v1",
+    "provedor_ia": "simulado",
+    "gerado_em": "2026-12-08T21:13:01+00:00",
+    "erros_validacao": [],
+    "motivos": [
+      "R2: infrator com relação comercial com o cliente: exige mediação"
+    ],
+    "sinais_ia": {
+      "contestacao": false,
+      "relacao_comercial": false,
+      "ameaca_juridica": false,
+      "risco_consumidor": false
+    },
+    "confianca_ia": 0.9,
+    "resumo_ia": "Revendedor fora da rede vendendo coleção que ainda não foi lançada.",
+    "alertas": [],
+    "avisos": [
+      "IA sugere N1, mas regra obrigatória mantém N2"
+    ],
+    "playbook": "N2: análise/mediação",
+    "pacote_passagem": {
+      "motivo_codigos": [
+        "R2"
+      ],
+      "url": "https://loja.mercado.test/p/2207",
+      "data_captura": "2026-11-30",
+      "reincidencias": 0,
+      "infrator_tipo": "revendedor",
+      "resumo": "Revendedor fora da rede vendendo coleção que ainda não foi lançada.",
+      "checklist_completo": true
+    },
+    "justificativa_ia": "sem sinais de exceção no texto",
+    "destino_sugerido": "N2",
+    "prioridade": "media",
+    "status": "AUTO_N2",
+    "auditoria": false,
+    "destino_final": "N2"
+  },
+  {
+    "caso_id": "C025",
+    "cliente": "Alfa Calçados",
+    "canal": "busca_paga",
+    "tipo_infracao": "uso_marca_anuncio",
+    "versao_regras": "v1",
+    "provedor_ia": "simulado",
+    "gerado_em": "2026-12-08T21:13:01+00:00",
+    "erros_validacao": [],
+    "motivos": [
+      "R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)"
+    ],
+    "sinais_ia": {
+      "contestacao": true,
+      "relacao_comercial": false,
+      "ameaca_juridica": false,
+      "risco_consumidor": false
+    },
+    "confianca_ia": 0.9,
+    "resumo_ia": "O anunciante contestou a remoção e alega que tem direito de uso do termo por ter registro próprio.",
+    "alertas": [
+      "conflito: regras=N1, IA=N2 (contestacao)"
+    ],
+    "avisos": [],
+    "playbook": "N2: análise/mediação",
+    "pacote_passagem": {
+      "motivo_codigos": [
+        "R4"
+      ],
+      "url": "https://ads.busca.test/a/1008",
+      "data_captura": "2026-12-01",
+      "reincidencias": 1,
+      "infrator_tipo": "concorrente",
+      "resumo": "O anunciante contestou a remoção e alega que tem direito de uso do termo por ter registro próprio.",
+      "checklist_completo": true
+    },
+    "justificativa_ia": "sinais: contestacao",
+    "destino_sugerido": "N2",
+    "prioridade": "media",
+    "status": "DECIDIDO",
+    "auditoria": false,
+    "destino_final": "N2",
+    "decisao_humana": "confirmar",
+    "revisor": "analista.n1.a",
+    "motivo_humano": "",
+    "tempo_revisao_s": null
+  },
+  {
+    "caso_id": "C026",
+    "cliente": "Beta Cosméticos",
+    "canal": "rede_social",
+    "tipo_infracao": "perfil_falso",
+    "versao_regras": "v1",
+    "provedor_ia": "simulado",
+    "gerado_em": "2026-12-08T21:13:01+00:00",
+    "erros_validacao": [],
+    "motivos": [
+      "R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)"
+    ],
+    "sinais_ia": {
+      "contestacao": false,
+      "relacao_comercial": false,
+      "ameaca_juridica": true,
+      "risco_consumidor": false
+    },
+    "confianca_ia": 0.9,
+    "resumo_ia": "Dono do perfil respondeu à notificação com carta de advogado ameaçando processo por danos.",
+    "alertas": [
+      "conflito: regras=N1, IA=N2 (ameaca_juridica)"
+    ],
+    "avisos": [],
+    "playbook": "N2: análise/mediação",
+    "pacote_passagem": {
+      "motivo_codigos": [
+        "R4"
+      ],
+      "url": "https://social.test/beta.make",
+      "data_captura": "2026-12-02",
+      "reincidencias": 0,
+      "infrator_tipo": "desconhecido",
+      "resumo": "Dono do perfil respondeu à notificação com carta de advogado ameaçando processo por danos.",
+      "checklist_completo": true
+    },
+    "justificativa_ia": "sinais: ameaca_juridica",
+    "destino_sugerido": "N2",
+    "prioridade": "media",
+    "status": "DECIDIDO",
+    "auditoria": false,
+    "destino_final": "N2",
+    "decisao_humana": "confirmar",
+    "revisor": "analista.n1.a",
+    "motivo_humano": "",
+    "tempo_revisao_s": null
+  },
+  {
+    "caso_id": "C027",
+    "cliente": "Épsilon Moda",
+    "canal": "marketplace",
+    "tipo_infracao": "produto_falsificado",
+    "versao_regras": "v1",
+    "provedor_ia": "simulado",
+    "gerado_em": "2026-12-08T21:13:01+00:00",
+    "erros_validacao": [],
+    "motivos": [
+      "R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)"
+    ],
+    "sinais_ia": {
+      "contestacao": false,
+      "relacao_comercial": true,
+      "ameaca_juridica": false,
+      "risco_consumidor": false
+    },
+    "confianca_ia": 0.9,
+    "resumo_ia": "Loja informa ser distribuidor com contrato vigente com a Épsilon desde 2024 e pede verificação.",
+    "alertas": [
+      "conflito: regras=N1, IA=N2 (relacao_comercial)"
+    ],
+    "avisos": [],
+    "playbook": "N2: análise/mediação",
+    "pacote_passagem": {
+      "motivo_codigos": [
+        "R4"
+      ],
+      "url": "https://loja.mercado.test/p/2208",
+      "data_captura": "2026-12-03",
+      "reincidencias": 0,
+      "infrator_tipo": "desconhecido",
+      "resumo": "Loja informa ser distribuidor com contrato vigente com a Épsilon desde 2024 e pede verificação.",
+      "checklist_completo": true
+    },
+    "justificativa_ia": "sinais: relacao_comercial",
+    "destino_sugerido": "N2",
+    "prioridade": "media",
+    "status": "DECIDIDO",
+    "auditoria": false,
+    "destino_final": "N2",
+    "decisao_humana": "confirmar",
+    "revisor": "analista.n1.a",
+    "motivo_humano": "",
+    "tempo_revisao_s": null
+  },
+  {
+    "caso_id": "C028",
+    "cliente": "Gama Eletro",
+    "canal": "marketplace",
+    "tipo_infracao": "produto_falsificado",
+    "versao_regras": "v1",
+    "provedor_ia": "simulado",
+    "gerado_em": "2026-12-08T21:13:01+00:00",
+    "erros_validacao": [
+      "campo obrigatório ausente: url_infracao"
+    ],
+    "motivos": [],
+    "sinais_ia": {},
+    "confianca_ia": null,
+    "resumo_ia": "",
+    "alertas": [
+      "dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"
+    ],
+    "avisos": [],
+    "playbook": "",
+    "pacote_passagem": null,
+    "status": "DEVOLVER",
+    "destino_sugerido": "DEVOLVER",
+    "destino_final": "DEVOLVER"
+  },
+  {
+    "caso_id": "C029",
+    "cliente": "Delta Seguros",
+    "canal": "rede_social",
+    "tipo_infracao": "perfil_falso",
+    "versao_regras": "v1",
+    "provedor_ia": "simulado",
+    "gerado_em": "2026-12-08T21:13:01+00:00",
+    "erros_validacao": [
+      "sem print da infração (evidência obrigatória)"
+    ],
+    "motivos": [],
+    "sinais_ia": {},
+    "confianca_ia": null,
+    "resumo_ia": "",
+    "alertas": [
+      "dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"
+    ],
+    "avisos": [],
+    "playbook": "",
+    "pacote_passagem": null,
+    "status": "DEVOLVER",
+    "destino_sugerido": "DEVOLVER",
+    "destino_final": "DEVOLVER"
+  },
+  {
+    "caso_id": "C030",
+    "cliente": "Alfa Calçados",
+    "canal": "dominio",
+    "tipo_infracao": "produto_falsificado",
+    "versao_regras": "v1",
+    "provedor_ia": "simulado",
+    "gerado_em": "2026-12-08T21:13:01+00:00",
+    "erros_validacao": [
+      "evidência vencida (45 dias): recapturar"
+    ],
+    "motivos": [],
+    "sinais_ia": {},
+    "confianca_ia": null,
+    "resumo_ia": "",
+    "alertas": [
+      "dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"
+    ],
+    "avisos": [],
+    "playbook": "",
+    "pacote_passagem": null,
+    "status": "DEVOLVER",
+    "destino_sugerido": "DEVOLVER",
+    "destino_final": "DEVOLVER"
+  },
+  {
+    "caso_id": "C031",
+    "cliente": "Beta Cosméticos",
+    "canal": "dominio",
+    "tipo_infracao": "uso_marca_anuncio",
+    "versao_regras": "v1",
+    "provedor_ia": "simulado",
+    "gerado_em": "2026-12-08T21:13:01+00:00",
+    "erros_validacao": [
+      "url_infracao inválida"
+    ],
+    "motivos": [],
+    "sinais_ia": {},
+    "confianca_ia": null,
+    "resumo_ia": "",
+    "alertas": [
+      "dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"
+    ],
+    "avisos": [],
+    "playbook": "",
+    "pacote_passagem": null,
+    "status": "DEVOLVER",
+    "destino_sugerido": "DEVOLVER",
+    "destino_final": "DEVOLVER"
+  },
+  {
+    "caso_id": "C032",
+    "cliente": "Gama Eletro",
+    "canal": "busca_paga",
+    "tipo_infracao": "uso_marca_anuncio",
+    "versao_regras": "v1",
+    "provedor_ia": "simulado",
+    "gerado_em": "2026-12-08T21:13:01+00:00",
+    "erros_validacao": [],
+    "motivos": [
+      "R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)"
+    ],
+    "sinais_ia": {
+      "contestacao": false,
+      "relacao_comercial": true,
+      "ameaca_juridica": false,
+      "risco_consumidor": false
+    },
+    "confianca_ia": 0.9,
+    "resumo_ia": "Anúncio de concorrente com a marca no texto. Não há acordo nem parceria entre as empresas, confirmado pelo cliente.",
+    "alertas": [
+      "conflito: regras=N1, IA=N2 (relacao_comercial)"
+    ],
+    "avisos": [],
+    "playbook": "N2: análise/mediação",
+    "pacote_passagem": {
+      "motivo_codigos": [
+        "R4"
+      ],
+      "url": "https://ads.busca.test/a/1009",
+      "data_captura": "2026-12-03",
+      "reincidencias": 0,
+      "infrator_tipo": "concorrente",
+      "resumo": "Anúncio de concorrente com a marca no texto. Não há acordo nem parceria entre as empresas, confirmado pelo cliente.",
+      "checklist_completo": true
+    },
+    "justificativa_ia": "sinais: relacao_comercial",
+    "destino_sugerido": "N2",
+    "prioridade": "media",
+    "status": "DECIDIDO",
+    "auditoria": false,
+    "destino_final": "N1",
+    "decisao_humana": "corrigir",
+    "revisor": "analista.n1.a",
+    "motivo_humano": "o texto diz que NÃO há acordo; a IA não entendeu a negação",
+    "tempo_revisao_s": null
+  },
+  {
+    "caso_id": "C033",
+    "cliente": "Épsilon Moda",
+    "canal": "marketplace",
+    "tipo_infracao": "produto_falsificado",
+    "versao_regras": "v1",
+    "provedor_ia": "simulado",
+    "gerado_em": "2026-12-08T21:13:01+00:00",
+    "erros_validacao": [],
+    "motivos": [],
+    "sinais_ia": {
+      "contestacao": false,
+      "relacao_comercial": false,
+      "ameaca_juridica": false,
+      "risco_consumidor": false
+    },
+    "confianca_ia": 0.6,
+    "resumo_ia": "ver print",
+    "alertas": [
+      "confiança da IA baixa (0.60)"
+    ],
+    "avisos": [],
+    "playbook": "PB-MKT: denúncia de propriedade intelectual no marketplace",
+    "pacote_passagem": null,
+    "justificativa_ia": "sem sinais de exceção no texto",
+    "destino_sugerido": "N1",
+    "prioridade": "normal",
+    "status": "DECIDIDO",
+    "auditoria": false,
+    "destino_final": "N1",
+    "decisao_humana": "confirmar",
+    "revisor": "analista.n1.a",
+    "motivo_humano": "",
+    "tempo_revisao_s": null
+  },
+  {
+    "caso_id": "C034",
+    "cliente": "Delta Seguros",
+    "canal": "rede_social",
+    "tipo_infracao": "perfil_falso",
+    "versao_regras": "v1",
+    "provedor_ia": "simulado",
+    "gerado_em": "2026-12-08T21:13:01+00:00",
+    "erros_validacao": [],
+    "motivos": [
+      "R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)"
+    ],
+    "sinais_ia": {
+      "contestacao": false,
+      "relacao_comercial": false,
+      "ameaca_juridica": false,
+      "risco_consumidor": true
+    },
+    "confianca_ia": 0.9,
+    "resumo_ia": "Perfil falso da Delta pedindo PIX para liberar indenização de sinistro.",
+    "alertas": [
+      "conflito: regras=N1, IA=N2 (risco_consumidor)"
+    ],
+    "avisos": [],
+    "playbook": "N2: análise/mediação",
+    "pacote_passagem": {
+      "motivo_codigos": [
+        "R4"
+      ],
+      "url": "https://social.test/delta.sinistros",
+      "data_captura": "2026-12-03",
+      "reincidencias": 0,
+      "infrator_tipo": "desconhecido",
+      "resumo": "Perfil falso da Delta pedindo PIX para liberar indenização de sinistro.",
+      "checklist_completo": true
+    },
+    "justificativa_ia": "sinais: risco_consumidor",
+    "destino_sugerido": "N2",
+    "prioridade": "media",
+    "status": "DECIDIDO",
+    "auditoria": false,
+    "destino_final": "N2",
+    "decisao_humana": "confirmar",
+    "revisor": "analista.n1.a",
+    "motivo_humano": "",
+    "tempo_revisao_s": null
+  }
+]

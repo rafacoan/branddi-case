@@ -1,0 +1,17 @@
+{
+  "_comentario": "Regras e travas da triagem. 'automacao_ativa': false desliga a automação (kill switch): tudo vai para revisão humana, sem perder histórico.",
+  "versao_regras": "v1",
+  "automacao_ativa": true,
+  "limiar_confianca_auto": 0.85,
+  "validade_evidencia_dias": 30,
+  "reincidencias_para_n2": 3,
+  "amostra_auditoria_pct": 10,
+  "infratores_relacao_comercial": ["afiliado", "parceiro_comercial", "revendedor"],
+  "playbooks_n1": {
+    "busca_paga": "PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios",
+    "marketplace": "PB-MKT: denúncia de propriedade intelectual no marketplace",
+    "rede_social": "PB-SOC: denúncia de perfil/página por uso indevido de marca",
+    "dominio": "PB-DOM: notificação ao registrante e ao provedor de hospedagem",
+    "app": "PB-APP: denúncia à loja de aplicativos"
+  }
+}

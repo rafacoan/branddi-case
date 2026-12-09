@@ -1,0 +1,35 @@
+caso_id,status,destino_sugerido,prioridade,confianca_ia,motivos,alertas,erros_validacao,playbook,auditoria
+C001,REVISAO,N1,normal,,,IA indisponível (timeout simulado do serviço de IA): sugestão só por regras,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+C002,REVISAO,N1,normal,,,IA indisponível (timeout simulado do serviço de IA): sugestão só por regras,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+C003,REVISAO,N1,normal,,,IA indisponível (timeout simulado do serviço de IA): sugestão só por regras,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+C004,REVISAO,N1,normal,,,IA indisponível (timeout simulado do serviço de IA): sugestão só por regras,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+C005,REVISAO,N1,normal,,,IA indisponível (timeout simulado do serviço de IA): sugestão só por regras,,PB-APP: denúncia à loja de aplicativos,False
+C006,REVISAO,N1,normal,,,IA indisponível (timeout simulado do serviço de IA): sugestão só por regras,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+C007,REVISAO,N1,normal,,,IA indisponível (timeout simulado do serviço de IA): sugestão só por regras,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+C008,REVISAO,N1,normal,,,IA indisponível (timeout simulado do serviço de IA): sugestão só por regras,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+C009,REVISAO,N1,normal,,,IA indisponível (timeout simulado do serviço de IA): sugestão só por regras,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+C010,REVISAO,N1,normal,,,IA indisponível (timeout simulado do serviço de IA): sugestão só por regras,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+C011,REVISAO,N1,normal,,,IA indisponível (timeout simulado do serviço de IA): sugestão só por regras,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+C012,REVISAO,N1,normal,,,IA indisponível (timeout simulado do serviço de IA): sugestão só por regras,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+C013,REVISAO,N1,normal,,,IA indisponível (timeout simulado do serviço de IA): sugestão só por regras,,PB-APP: denúncia à loja de aplicativos,False
+C014,REVISAO,N1,normal,,,IA indisponível (timeout simulado do serviço de IA): sugestão só por regras,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+C015,REVISAO,N1,normal,,,IA indisponível (timeout simulado do serviço de IA): sugestão só por regras,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+C016,REVISAO,N1,normal,,,IA indisponível (timeout simulado do serviço de IA): sugestão só por regras,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+C017,REVISAO,N2,alta,,R1: phishing/risco ao consumidor: exige análise e prioridade,IA indisponível (timeout simulado do serviço de IA): sugestão só por regras,,N2: análise/mediação,False
+C018,REVISAO,N2,alta,,R1: phishing/risco ao consumidor: exige análise e prioridade,IA indisponível (timeout simulado do serviço de IA): sugestão só por regras,,N2: análise/mediação,False
+C019,REVISAO,N2,media,,R2: infrator com relação comercial com o cliente: exige mediação,IA indisponível (timeout simulado do serviço de IA): sugestão só por regras,,N2: análise/mediação,False
+C020,REVISAO,N2,media,,R2: infrator com relação comercial com o cliente: exige mediação,IA indisponível (timeout simulado do serviço de IA): sugestão só por regras,,N2: análise/mediação,False
+C021,REVISAO,N2,media,,R3: reincidência acima do limite: escalonamento,IA indisponível (timeout simulado do serviço de IA): sugestão só por regras,,N2: análise/mediação,False
+C022,REVISAO,N2,media,,R2: infrator com relação comercial com o cliente: exige mediação,IA indisponível (timeout simulado do serviço de IA): sugestão só por regras,,N2: análise/mediação,False
+C023,REVISAO,N2,media,,R3: reincidência acima do limite: escalonamento,IA indisponível (timeout simulado do serviço de IA): sugestão só por regras,,N2: análise/mediação,False
+C024,REVISAO,N2,media,,R2: infrator com relação comercial com o cliente: exige mediação,IA indisponível (timeout simulado do serviço de IA): sugestão só por regras,,N2: análise/mediação,False
+C025,REVISAO,N1,normal,,,IA indisponível (timeout simulado do serviço de IA): sugestão só por regras,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+C026,REVISAO,N1,normal,,,IA indisponível (timeout simulado do serviço de IA): sugestão só por regras,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+C027,REVISAO,N1,normal,,,IA indisponível (timeout simulado do serviço de IA): sugestão só por regras,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+C028,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+C029,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",sem print da infração (evidência obrigatória),,
+C030,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+C031,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",url_infracao inválida,,
+C032,REVISAO,N1,normal,,,IA indisponível (timeout simulado do serviço de IA): sugestão só por regras,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+C033,REVISAO,N1,normal,,,IA indisponível (timeout simulado do serviço de IA): sugestão só por regras,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+C034,REVISAO,N1,normal,,,IA indisponível (timeout simulado do serviço de IA): sugestão só por regras,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False

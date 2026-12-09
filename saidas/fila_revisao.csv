@@ -1,0 +1,8 @@
+caso_id,destino_sugerido,alertas,decisao,destino_final,motivo,revisor
+C012,N2,"conflito: regras=N1, IA=N2 (relacao_comercial)",,,,
+C025,N2,"conflito: regras=N1, IA=N2 (contestacao)",,,,
+C026,N2,"conflito: regras=N1, IA=N2 (ameaca_juridica)",,,,
+C027,N2,"conflito: regras=N1, IA=N2 (relacao_comercial)",,,,
+C032,N2,"conflito: regras=N1, IA=N2 (relacao_comercial)",,,,
+C033,N1,confiança da IA baixa (0.60),,,,
+C034,N2,"conflito: regras=N1, IA=N2 (risco_consumidor)",,,,

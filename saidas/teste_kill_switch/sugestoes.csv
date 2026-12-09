@@ -1,0 +1,35 @@
+caso_id,status,destino_sugerido,prioridade,confianca_ia,motivos,alertas,erros_validacao,playbook,auditoria
+C001,REVISAO,N1,normal,0.9,,automação desligada (kill switch): revisão humana,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+C002,REVISAO,N1,normal,0.9,,automação desligada (kill switch): revisão humana,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+C003,REVISAO,N1,normal,0.9,,automação desligada (kill switch): revisão humana,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+C004,REVISAO,N1,normal,0.9,,automação desligada (kill switch): revisão humana,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+C005,REVISAO,N1,normal,0.9,,automação desligada (kill switch): revisão humana,,PB-APP: denúncia à loja de aplicativos,False
+C006,REVISAO,N1,normal,0.9,,automação desligada (kill switch): revisão humana,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+C007,REVISAO,N1,normal,0.9,,automação desligada (kill switch): revisão humana,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+C008,REVISAO,N1,normal,0.9,,automação desligada (kill switch): revisão humana,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+C009,REVISAO,N1,normal,0.9,,automação desligada (kill switch): revisão humana,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+C010,REVISAO,N1,normal,0.9,,automação desligada (kill switch): revisão humana,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+C011,REVISAO,N1,normal,0.9,,automação desligada (kill switch): revisão humana,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+C012,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial); automação desligada (kill switch): revisão humana",,N2: análise/mediação,False
+C013,REVISAO,N1,normal,0.9,,automação desligada (kill switch): revisão humana,,PB-APP: denúncia à loja de aplicativos,False
+C014,REVISAO,N1,normal,0.9,,automação desligada (kill switch): revisão humana,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+C015,REVISAO,N1,normal,0.9,,automação desligada (kill switch): revisão humana,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+C016,REVISAO,N1,normal,0.9,,automação desligada (kill switch): revisão humana,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+C017,REVISAO,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,automação desligada (kill switch): revisão humana,,N2: análise/mediação,False
+C018,REVISAO,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,automação desligada (kill switch): revisão humana,,N2: análise/mediação,False
+C019,REVISAO,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,automação desligada (kill switch): revisão humana,,N2: análise/mediação,False
+C020,REVISAO,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,automação desligada (kill switch): revisão humana,,N2: análise/mediação,False
+C021,REVISAO,N2,media,0.9,R3: reincidência acima do limite: escalonamento,automação desligada (kill switch): revisão humana,,N2: análise/mediação,False
+C022,REVISAO,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,automação desligada (kill switch): revisão humana,,N2: análise/mediação,False
+C023,REVISAO,N2,media,0.9,R3: reincidência acima do limite: escalonamento,automação desligada (kill switch): revisão humana,,N2: análise/mediação,False
+C024,REVISAO,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,automação desligada (kill switch): revisão humana,,N2: análise/mediação,False
+C025,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (contestacao); automação desligada (kill switch): revisão humana",,N2: análise/mediação,False
+C026,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (ameaca_juridica); automação desligada (kill switch): revisão humana",,N2: análise/mediação,False
+C027,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial); automação desligada (kill switch): revisão humana",,N2: análise/mediação,False
+C028,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+C029,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",sem print da infração (evidência obrigatória),,
+C030,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+C031,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",url_infracao inválida,,
+C032,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial); automação desligada (kill switch): revisão humana",,N2: análise/mediação,False
+C033,REVISAO,N1,normal,0.6,,confiança da IA baixa (0.60); automação desligada (kill switch): revisão humana,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+C034,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (risco_consumidor); automação desligada (kill switch): revisão humana",,N2: análise/mediação,False

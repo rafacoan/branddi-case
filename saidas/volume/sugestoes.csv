@@ -1,0 +1,961 @@
+caso_id,status,destino_sugerido,prioridade,confianca_ia,motivos,alertas,erros_validacao,playbook,auditoria
+V0001,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0002,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0003,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0004,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0005,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0006,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0007,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,True
+V0008,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0009,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+V0010,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0011,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,True
+V0012,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0013,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0014,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0015,REVISAO,N1,normal,0.6,,confiança da IA baixa (0.60),,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0016,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0017,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0018,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0019,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,True
+V0020,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",sem print da infração (evidência obrigatória),,
+V0021,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0022,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0023,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0024,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+V0025,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0026,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0027,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0028,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0029,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0030,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0031,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0032,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (contestacao)",,N2: análise/mediação,False
+V0033,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,True
+V0034,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0035,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0036,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0037,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0038,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0039,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0040,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (contestacao)",,N2: análise/mediação,False
+V0041,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0042,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0043,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0044,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0045,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0046,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0047,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,True
+V0048,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0049,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0050,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,True
+V0051,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0052,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (contestacao)",,N2: análise/mediação,False
+V0053,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0054,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0055,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0056,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0057,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0058,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0059,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0060,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0061,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0062,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0063,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0064,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0065,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0066,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (contestacao)",,N2: análise/mediação,False
+V0067,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0068,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0069,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0070,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0071,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0072,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0073,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0074,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (ameaca_juridica)",,N2: análise/mediação,False
+V0075,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0076,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0077,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0078,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,True
+V0079,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0080,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0081,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (ameaca_juridica)",,N2: análise/mediação,False
+V0082,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0083,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0084,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0085,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0086,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0087,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0088,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+V0089,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (ameaca_juridica)",,N2: análise/mediação,False
+V0090,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0091,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0092,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0093,REVISAO,N1,normal,0.6,,confiança da IA baixa (0.60),,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0094,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0095,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0096,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0097,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0098,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0099,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0100,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+V0101,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0102,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (contestacao)",,N2: análise/mediação,False
+V0103,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (contestacao)",,N2: análise/mediação,False
+V0104,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0105,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (risco_consumidor)",,N2: análise/mediação,False
+V0106,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0107,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0108,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0109,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0110,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0111,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0112,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0113,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+V0114,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0115,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0116,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0117,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0118,REVISAO,N1,normal,0.6,,confiança da IA baixa (0.60),,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0119,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0120,REVISAO,N1,normal,0.6,,confiança da IA baixa (0.60),,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0121,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0122,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0123,REVISAO,N1,normal,0.6,,confiança da IA baixa (0.60),,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0124,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0125,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0126,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0127,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0128,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (risco_consumidor)",,N2: análise/mediação,False
+V0129,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0130,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0131,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0132,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0133,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0134,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0135,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0136,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0137,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,True
+V0138,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0139,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0140,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0141,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0142,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0143,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0144,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0145,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",url_infracao inválida,,
+V0146,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0147,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0148,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (risco_consumidor)",,N2: análise/mediação,False
+V0149,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+V0150,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0151,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0152,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0153,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (ameaca_juridica)",,N2: análise/mediação,False
+V0154,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0155,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",sem print da infração (evidência obrigatória),,
+V0156,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (risco_consumidor)",,N2: análise/mediação,False
+V0157,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",sem print da infração (evidência obrigatória),,
+V0158,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0159,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0160,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0161,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0162,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0163,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0164,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0165,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0166,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0167,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0168,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0169,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0170,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0171,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0172,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0173,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0174,REVISAO,N1,normal,0.6,,confiança da IA baixa (0.60),,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0175,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0176,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0177,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0178,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0179,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0180,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",url_infracao inválida,,
+V0181,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0182,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",url_infracao inválida,,
+V0183,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0184,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,True
+V0185,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0186,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0187,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+V0188,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0189,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+V0190,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0191,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0192,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0193,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0194,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0195,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (ameaca_juridica)",,N2: análise/mediação,False
+V0196,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0197,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0198,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0199,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0200,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0201,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",sem print da infração (evidência obrigatória),,
+V0202,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,True
+V0203,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+V0204,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0205,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0206,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0207,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0208,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0209,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",sem print da infração (evidência obrigatória),,
+V0210,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0211,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0212,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0213,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0214,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0215,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0216,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0217,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0218,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",url_infracao inválida,,
+V0219,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0220,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (ameaca_juridica)",,N2: análise/mediação,False
+V0221,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0222,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0223,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (contestacao)",,N2: análise/mediação,False
+V0224,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0225,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (contestacao)",,N2: análise/mediação,False
+V0226,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0227,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0228,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0229,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+V0230,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0231,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0232,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0233,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0234,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,True
+V0235,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0236,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0237,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0238,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0239,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0240,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",url_infracao inválida,,
+V0241,REVISAO,N1,normal,0.6,,confiança da IA baixa (0.60),,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0242,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (risco_consumidor)",,N2: análise/mediação,False
+V0243,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0244,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0245,REVISAO,N1,normal,0.6,,confiança da IA baixa (0.60),,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0246,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0247,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0248,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0249,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,True
+V0250,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0251,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (ameaca_juridica)",,N2: análise/mediação,False
+V0252,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0253,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0254,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0255,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0256,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0257,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (risco_consumidor)",,N2: análise/mediação,False
+V0258,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0259,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0260,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0261,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0262,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0263,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0264,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (ameaca_juridica)",,N2: análise/mediação,False
+V0265,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0266,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0267,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0268,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0269,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0270,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0271,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0272,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0273,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0274,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0275,REVISAO,N1,normal,0.6,,confiança da IA baixa (0.60),,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0276,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,True
+V0277,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0278,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0279,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0280,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0281,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0282,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,True
+V0283,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,True
+V0284,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",sem print da infração (evidência obrigatória),,
+V0285,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0286,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (risco_consumidor)",,N2: análise/mediação,False
+V0287,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0288,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0289,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0290,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0291,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0292,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0293,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0294,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0295,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0296,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0297,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0298,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0299,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0300,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0301,REVISAO,N1,normal,0.6,,confiança da IA baixa (0.60),,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0302,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0303,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0304,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0305,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0306,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+V0307,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0308,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0309,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0310,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0311,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,True
+V0312,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0313,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0314,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",sem print da infração (evidência obrigatória),,
+V0315,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+V0316,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0317,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0318,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0319,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0320,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,True
+V0321,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0322,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,True
+V0323,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+V0324,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,True
+V0325,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0326,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0327,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0328,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0329,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0330,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0331,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,True
+V0332,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0333,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0334,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0335,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0336,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0337,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,True
+V0338,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0339,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0340,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,True
+V0341,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0342,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0343,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0344,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0345,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0346,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0347,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0348,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (contestacao)",,N2: análise/mediação,False
+V0349,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0350,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",url_infracao inválida,,
+V0351,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0352,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0353,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0354,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0355,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0356,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0357,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0358,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,True
+V0359,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0360,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (ameaca_juridica)",,N2: análise/mediação,False
+V0361,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0362,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0363,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0364,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0365,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0366,REVISAO,N1,normal,0.6,,confiança da IA baixa (0.60),,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0367,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (ameaca_juridica)",,N2: análise/mediação,False
+V0368,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0369,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0370,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0371,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0372,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0373,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0374,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0375,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0376,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+V0377,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0378,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0379,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+V0380,REVISAO,N1,normal,0.6,,confiança da IA baixa (0.60),,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0381,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0382,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (contestacao)",,N2: análise/mediação,False
+V0383,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0384,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0385,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0386,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+V0387,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0388,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (risco_consumidor)",,N2: análise/mediação,False
+V0389,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0390,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0391,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+V0392,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0393,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0394,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0395,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0396,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,True
+V0397,REVISAO,N1,normal,0.6,,confiança da IA baixa (0.60),,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0398,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,True
+V0399,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0400,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0401,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (ameaca_juridica)",,N2: análise/mediação,False
+V0402,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0403,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0404,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0405,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0406,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (contestacao)",,N2: análise/mediação,False
+V0407,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0408,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,True
+V0409,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (ameaca_juridica)",,N2: análise/mediação,False
+V0410,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0411,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0412,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0413,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0414,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+V0415,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0416,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0417,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",sem print da infração (evidência obrigatória),,
+V0418,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",sem print da infração (evidência obrigatória),,
+V0419,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,True
+V0420,REVISAO,N1,normal,0.6,,confiança da IA baixa (0.60),,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0421,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",url_infracao inválida,,
+V0422,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0423,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0424,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0425,REVISAO,N1,normal,0.6,,confiança da IA baixa (0.60),,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0426,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0427,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0428,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0429,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0430,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0431,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0432,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,True
+V0433,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0434,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0435,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0436,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",url_infracao inválida,,
+V0437,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0438,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0439,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0440,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0441,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (contestacao)",,N2: análise/mediação,False
+V0442,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0443,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (ameaca_juridica)",,N2: análise/mediação,False
+V0444,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0445,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0446,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0447,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,True
+V0448,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+V0449,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0450,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0451,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (risco_consumidor)",,N2: análise/mediação,False
+V0452,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0453,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0454,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0455,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0456,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0457,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0458,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0459,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (risco_consumidor)",,N2: análise/mediação,False
+V0460,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0461,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",sem print da infração (evidência obrigatória),,
+V0462,REVISAO,N1,normal,0.6,,confiança da IA baixa (0.60),,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0463,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+V0464,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",sem print da infração (evidência obrigatória),,
+V0465,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0466,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",url_infracao inválida,,
+V0467,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",sem print da infração (evidência obrigatória),,
+V0468,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0469,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,True
+V0470,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0471,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (risco_consumidor)",,N2: análise/mediação,False
+V0472,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0473,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0474,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0475,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",sem print da infração (evidência obrigatória),,
+V0476,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0477,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0478,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0479,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0480,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0481,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0482,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0483,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0484,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,True
+V0485,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0486,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (contestacao)",,N2: análise/mediação,False
+V0487,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,True
+V0488,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0489,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0490,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0491,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0492,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0493,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0494,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0495,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0496,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0497,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0498,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (contestacao)",,N2: análise/mediação,False
+V0499,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0500,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (contestacao)",,N2: análise/mediação,False
+V0501,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",url_infracao inválida,,
+V0502,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0503,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0504,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0505,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (contestacao)",,N2: análise/mediação,False
+V0506,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0507,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0508,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0509,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0510,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0511,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+V0512,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0513,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0514,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (contestacao)",,N2: análise/mediação,False
+V0515,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0516,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (ameaca_juridica)",,N2: análise/mediação,False
+V0517,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0518,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0519,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0520,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0521,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (ameaca_juridica)",,N2: análise/mediação,False
+V0522,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0523,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0524,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+V0525,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0526,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0527,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0528,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0529,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0530,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (contestacao)",,N2: análise/mediação,False
+V0531,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0532,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0533,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0534,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0535,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0536,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (contestacao)",,N2: análise/mediação,False
+V0537,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,True
+V0538,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0539,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0540,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0541,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",url_infracao inválida,,
+V0542,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0543,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0544,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0545,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0546,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0547,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0548,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0549,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,True
+V0550,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0551,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0552,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0553,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0554,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0555,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",url_infracao inválida,,
+V0556,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,True
+V0557,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0558,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0559,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0560,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0561,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0562,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0563,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,True
+V0564,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0565,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,True
+V0566,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0567,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0568,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (contestacao)",,N2: análise/mediação,False
+V0569,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (ameaca_juridica)",,N2: análise/mediação,False
+V0570,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0571,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0572,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0573,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0574,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0575,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0576,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0577,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0578,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+V0579,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0580,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0581,REVISAO,N1,normal,0.6,,confiança da IA baixa (0.60),,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0582,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0583,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,True
+V0584,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0585,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0586,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0587,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+V0588,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0589,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0590,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0591,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+V0592,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0593,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (risco_consumidor)",,N2: análise/mediação,False
+V0594,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0595,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",url_infracao inválida,,
+V0596,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0597,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+V0598,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0599,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0600,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0601,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0602,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0603,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",sem print da infração (evidência obrigatória),,
+V0604,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0605,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0606,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (contestacao)",,N2: análise/mediação,False
+V0607,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0608,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0609,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0610,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0611,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0612,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0613,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0614,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0615,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0616,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0617,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0618,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0619,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0620,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (risco_consumidor)",,N2: análise/mediação,False
+V0621,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0622,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0623,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,True
+V0624,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0625,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0626,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0627,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",url_infracao inválida,,
+V0628,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0629,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",sem print da infração (evidência obrigatória),,
+V0630,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0631,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0632,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0633,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0634,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (ameaca_juridica)",,N2: análise/mediação,False
+V0635,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0636,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0637,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0638,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",url_infracao inválida,,
+V0639,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (risco_consumidor)",,N2: análise/mediação,False
+V0640,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0641,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+V0642,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0643,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0644,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0645,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0646,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0647,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0648,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0649,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0650,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0651,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,True
+V0652,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0653,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0654,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0655,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0656,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",url_infracao inválida,,
+V0657,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0658,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (risco_consumidor)",,N2: análise/mediação,False
+V0659,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0660,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0661,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0662,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,True
+V0663,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0664,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0665,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0666,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0667,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0668,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0669,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,True
+V0670,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0671,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0672,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0673,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0674,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0675,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0676,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0677,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0678,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",url_infracao inválida,,
+V0679,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",url_infracao inválida,,
+V0680,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",sem print da infração (evidência obrigatória),,
+V0681,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,True
+V0682,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0683,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0684,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0685,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",url_infracao inválida,,
+V0686,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,True
+V0687,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0688,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (ameaca_juridica)",,N2: análise/mediação,False
+V0689,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0690,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0691,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0692,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0693,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0694,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0695,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0696,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0697,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0698,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0699,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0700,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (risco_consumidor)",,N2: análise/mediação,False
+V0701,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (contestacao)",,N2: análise/mediação,False
+V0702,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",sem print da infração (evidência obrigatória),,
+V0703,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",sem print da infração (evidência obrigatória),,
+V0704,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0705,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+V0706,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0707,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0708,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0709,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0710,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0711,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0712,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0713,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0714,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0715,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0716,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0717,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0718,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0719,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0720,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",sem print da infração (evidência obrigatória),,
+V0721,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",url_infracao inválida,,
+V0722,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0723,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,True
+V0724,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0725,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0726,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0727,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0728,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0729,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0730,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,True
+V0731,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0732,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+V0733,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,True
+V0734,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0735,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0736,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,True
+V0737,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0738,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,True
+V0739,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0740,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0741,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0742,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0743,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",sem print da infração (evidência obrigatória),,
+V0744,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,True
+V0745,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0746,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0747,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (ameaca_juridica)",,N2: análise/mediação,False
+V0748,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0749,REVISAO,N1,normal,0.6,,confiança da IA baixa (0.60),,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0750,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0751,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",sem print da infração (evidência obrigatória),,
+V0752,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,True
+V0753,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0754,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+V0755,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0756,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0757,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0758,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0759,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0760,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0761,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0762,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0763,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0764,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",url_infracao inválida,,
+V0765,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (risco_consumidor)",,N2: análise/mediação,False
+V0766,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",sem print da infração (evidência obrigatória),,
+V0767,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0768,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0769,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+V0770,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0771,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0772,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",url_infracao inválida,,
+V0773,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0774,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0775,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,True
+V0776,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0777,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0778,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0779,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0780,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0781,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0782,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0783,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (ameaca_juridica)",,N2: análise/mediação,False
+V0784,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0785,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0786,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0787,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0788,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0789,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0790,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0791,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (ameaca_juridica)",,N2: análise/mediação,False
+V0792,REVISAO,N1,normal,0.6,,confiança da IA baixa (0.60),,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0793,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0794,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0795,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0796,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0797,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0798,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (risco_consumidor)",,N2: análise/mediação,False
+V0799,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0800,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0801,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",sem print da infração (evidência obrigatória),,
+V0802,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0803,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,True
+V0804,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0805,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0806,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0807,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",sem print da infração (evidência obrigatória),,
+V0808,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0809,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0810,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0811,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0812,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0813,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0814,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0815,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0816,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0817,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,True
+V0818,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0819,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0820,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,True
+V0821,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,True
+V0822,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0823,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,True
+V0824,REVISAO,N1,normal,0.6,,confiança da IA baixa (0.60),,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0825,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,True
+V0826,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0827,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",url_infracao inválida,,
+V0828,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",url_infracao inválida,,
+V0829,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0830,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0831,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0832,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (contestacao)",,N2: análise/mediação,False
+V0833,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,True
+V0834,REVISAO,N1,normal,0.6,,confiança da IA baixa (0.60),,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0835,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0836,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0837,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0838,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0839,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0840,REVISAO,N1,normal,0.6,,confiança da IA baixa (0.60),,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0841,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,True
+V0842,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0843,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0844,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,True
+V0845,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0846,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0847,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",sem print da infração (evidência obrigatória),,
+V0848,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",url_infracao inválida,,
+V0849,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0850,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0851,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (contestacao)",,N2: análise/mediação,False
+V0852,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0853,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0854,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0855,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0856,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (contestacao)",,N2: análise/mediação,False
+V0857,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0858,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0859,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0860,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0861,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",url_infracao inválida,,
+V0862,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (contestacao)",,N2: análise/mediação,False
+V0863,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (contestacao)",,N2: análise/mediação,False
+V0864,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0865,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0866,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,True
+V0867,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0868,REVISAO,N1,normal,0.6,,confiança da IA baixa (0.60),,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0869,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0870,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0871,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",sem print da infração (evidência obrigatória),,
+V0872,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0873,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (risco_consumidor)",,N2: análise/mediação,False
+V0874,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0875,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0876,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0877,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0878,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0879,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0880,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",url_infracao inválida,,
+V0881,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0882,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0883,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (ameaca_juridica)",,N2: análise/mediação,False
+V0884,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0885,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0886,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (contestacao)",,N2: análise/mediação,False
+V0887,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0888,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0889,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0890,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0891,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0892,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0893,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0894,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0895,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+V0896,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0897,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0898,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",sem print da infração (evidência obrigatória),,
+V0899,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0900,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0901,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0902,AUTO_N1,N1,normal,0.9,,,,PB-SOC: denúncia de perfil/página por uso indevido de marca,False
+V0903,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0904,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0905,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0906,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0907,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0908,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+V0909,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0910,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0911,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (risco_consumidor)",,N2: análise/mediação,False
+V0912,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0913,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0914,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0915,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0916,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,True
+V0917,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (contestacao)",,N2: análise/mediação,False
+V0918,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0919,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0920,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0921,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0922,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0923,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0924,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0925,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0926,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0927,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0928,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,True
+V0929,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0930,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0931,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",sem print da infração (evidência obrigatória),,
+V0932,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0933,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0934,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",campo obrigatório ausente: url_infracao,,
+V0935,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0936,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",evidência vencida (45 dias): recapturar,,
+V0937,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0938,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,True
+V0939,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (contestacao)",,N2: análise/mediação,False
+V0940,DEVOLVER,DEVOLVER,,,,"dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2",url_infracao inválida,,
+V0941,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0942,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0943,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (contestacao)",,N2: análise/mediação,False
+V0944,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0945,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0946,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0947,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0948,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (ameaca_juridica)",,N2: análise/mediação,False
+V0949,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,False
+V0950,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0951,AUTO_N1,N1,normal,0.9,,,,PB-DOM: notificação ao registrante e ao provedor de hospedagem,False
+V0952,REVISAO,N2,media,0.9,"R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)","conflito: regras=N1, IA=N2 (relacao_comercial)",,N2: análise/mediação,False
+V0953,AUTO_N2,N2,media,0.9,R2: infrator com relação comercial com o cliente: exige mediação,,,N2: análise/mediação,False
+V0954,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0955,AUTO_N2,N2,media,0.9,R3: reincidência acima do limite: escalonamento,,,N2: análise/mediação,False
+V0956,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False
+V0957,AUTO_N1,N1,normal,0.9,,,,PB-APP: denúncia à loja de aplicativos,False
+V0958,AUTO_N2,N2,alta,0.9,R1: phishing/risco ao consumidor: exige análise e prioridade,,,N2: análise/mediação,True
+V0959,AUTO_N1,N1,normal,0.9,,,,PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios,False
+V0960,AUTO_N1,N1,normal,0.9,,,,PB-MKT: denúncia de propriedade intelectual no marketplace,False

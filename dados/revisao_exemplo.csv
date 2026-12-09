@@ -1,0 +1,8 @@
+caso_id,decisao,destino_final,motivo,revisor
+C012,corrigir,N1,"'link de afiliado' é de outra loja, sem relação com o cliente",analista.n1.a
+C025,confirmar,,,analista.n1.a
+C026,confirmar,,,analista.n1.a
+C027,confirmar,,,analista.n1.a
+C032,corrigir,N1,"o texto diz que NÃO há acordo; a IA não entendeu a negação",analista.n1.a
+C033,confirmar,,,analista.n1.a
+C034,confirmar,,,analista.n1.a
