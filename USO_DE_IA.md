@@ -73,7 +73,8 @@ Usei o Claude como parceiro de construção e o Muse Spark como LLM da triagem. 
   contra 420 entradas (saldo −30).
 - 32 testes automatizados aprovados (`python -m pytest -q`).
 - Linha de base e revisão feitas por mim na aplicação, seguindo `GUIA_TRIAGEM.md`, como um analista recém-treinado:
-  *(medição em andamento; números serão incluídos aqui)*
+  15 casos triados sem sugestão (média de 12,3 s por decisão) e 9 revisões de sugestão do prompt v3 (média de 7,3 s),
+  nenhuma sugestão corrigida. Resultado pelos critérios fixados antes: sucesso na amostra.
   Uma pessoa e amostra pequena: serve para comparar, não para projetar.
 
 **O que ainda não está validado**

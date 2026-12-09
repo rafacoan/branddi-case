@@ -309,6 +309,6 @@ da seção 4.4.
 | Tipo | O que é |
 |---|---|
 | **Cálculo teórico** | Capacidades, saldos, filas e pessoas necessárias (seção 1), verificados por `tests/test_capacidade.py`. |
-| **Resultado do protótipo** | Em 34 casos fictícios: 0 erros nos 23 automáticos, 94% de acerto da sugestão antes da revisão, toques humanos de 34 para 10, 4 de 4 inválidos devolvidos (`TESTES.md`). Pela regra de três, isso ainda admite até 13% de erro: prova o funcionamento, não a meta de 97%. |
+| **Resultado do protótipo** | Tempo medido (1 pessoa): 12,3 s por decisão sem sugestão contra 7,3 s revisando; com o prompt v3 a amostra atende aos 5 critérios. Em 34 casos fictícios (IA simulada): 0 erros nos 23 automáticos, 94% de acerto da sugestão antes da revisão, toques humanos de 34 para 10, 4 de 4 inválidos devolvidos (`TESTES.md`). Pela regra de três, isso ainda admite até 13% de erro: prova o funcionamento, não a meta de 97%. |
 | **Resultado com LLM real** | Muse Spark via MCP. Prompt v2: 0 erro automático, mas 50% em revisão (reprovou no esforço). Prompt v3: 26% em revisão na amostra e 100% de acerto em 20 casos novos, sem erro automático; na validação, 50% de toques, quase todos conflitos legítimos. A IA simulada errou um golpe nos casos novos. (TESTES.md 4b e 4c) |
 | **Hipótese para produção** | Tempos por atividade da seção 2, ganho de 3,5 min por caso com M1, 12 → 9 min no N2 com M2, proporção de inválidos e de casos em revisão na operação real. |

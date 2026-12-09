@@ -75,9 +75,30 @@ Veredito pelos critérios: **sucesso na amostra → seguir para piloto controlad
 (regra de três). Com 23 automáticos, o erro real ainda pode chegar a ~13%. Para afirmar ≤ 3% são precisos ~100
 automáticos sem erro, o que o squad piloto atinge em cerca de uma semana de shadow (PROJETO.md, 4.1).
 
-### Tempo
+### Tempo (medido em 09/12/2026, prompt v3)
 
-Ainda **não medido**. O protótipo tem dois modos cronometrados para medir com os mesmos casos:
+| | Antes: triagem sem sugestão | Depois: revisão da sugestão |
+|---|---|---|
+| Decisões cronometradas | 15 | 9 |
+| Segundos por decisão (média) | 12,3 | 7,3 |
+| Segundos humanos estimados na amostra | 419 (12,3 × 34 casos) | 81 (7,3 × 11 toques: 9 revisões + 2 auditorias) |
+
+Com o prompt v3 e as decisões humanas da revisão, a amostra atende aos 5 critérios: **sucesso na amostra** (0 erro nos
+21 automáticos, 100% de acerto final, 11 toques humanos = 32% da base, 4 de 4 inválidos devolvidos, nenhuma sugestão
+corrigida). Pela regra de três, 0 erro em 21 ainda admite até ~14% de erro real.
+
+**Como ler esses segundos (limites da medição):**
+1. Uma pessoa, seguindo `GUIA_TRIAGEM.md`, sem experiência prévia em triagem.
+2. A tela mostra dados já estruturados. Na operação, conferir a evidência inclui abrir a URL e o print, o que leva minutos;
+   por isso estes segundos **não validam** a hipótese de −3,5 min por caso (PROJETO.md, seção 2), que segue para o piloto.
+3. A linha de base veio antes da revisão e 3 dos 9 casos revisados (C003, C005, C015) estavam entre os 15 da linha de
+   base: a pessoa já os tinha lido, o que favorece o "depois".
+4. Os segundos humanos da amostra supõem que cada toque leva o tempo médio de uma revisão.
+
+O que a medição mostra com segurança: revisar uma sugestão foi mais rápido que triar do zero, e o número de decisões
+humanas caiu de 34 para 11. O ganho que importa para o dimensionamento é o de minutos por ação, e esse só o shadow mede.
+
+Histórico desta seção: antes da medição, o tempo estava declarado como "não medido". O protótipo tem dois modos cronometrados para medir com os mesmos casos:
 `python -m src.triagem manual --limite 15` (a pessoa tria sem sugestão) e `python -m src.triagem revisar --interativo`
 (a pessoa revisa as sugestões). Rodando os dois, `python -m src.medicao` passa a mostrar a média de segundos por caso.
 Mesmo medido, será 1 pessoa e uma amostra pequena: serve para comparar, não para projetar a operação.
