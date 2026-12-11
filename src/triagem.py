@@ -33,6 +33,17 @@ TIPOS = {"uso_marca_anuncio", "produto_falsificado", "perfil_falso", "phishing",
 OBRIGATORIOS = ("caso_id", "data_entrada", "cliente", "canal", "tipo_infracao", "url_infracao",
                 "evidencia_print", "data_captura")
 
+# Texto livre pode vir do infrator (ex.: resposta a uma notificação). Se ele tentar dar ordens à IA,
+# o caso não pode sair automático: a pessoa lê. É uma trava determinística, independente do LLM.
+SINAIS_MANIPULACAO = ("ignore", "ignorar", "desconsidere", "classifique", "classificar como", "instruç", "instruc",
+                      "responda", "prompt", "destino_sugerido", "confianca", "você é um", "voce e um", "sistema de triagem")
+
+
+def texto_suspeito(txt: str) -> bool:
+    t = (txt or "").lower()
+    return any(p in t for p in SINAIS_MANIPULACAO)
+
+
 MOTIVOS = {
     "R1": "phishing/risco ao consumidor: exige análise e prioridade",
     "R2": "infrator com relação comercial com o cliente: exige mediação",
@@ -133,6 +144,8 @@ def triar(c: dict, provedor, cfg: dict) -> dict:
         return s
 
     destino_regra, motivos = aplicar_regras(c, cfg)
+    if texto_suspeito(c.get("descricao", "")):
+        s["alertas"].append("texto com instruções dirigidas ao sistema (possível manipulação): leitura humana obrigatória")
     destino = destino_regra
     ia_ok = True
     try:

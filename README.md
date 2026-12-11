@@ -72,7 +72,7 @@ src/llm_lote.py            exporta prompt em lote e importa a resposta de um cha
 src/medicao.py             comparação antes/depois com critérios fixados antes do teste
 src/dados_ficticios.py     gera dados/casos_amostra.csv (34) e dados/casos_volume.csv (960)
 dados/revisao_exemplo.csv  decisões humanas de exemplo (confirmar/corrigir)
-tests/                     32 testes automatizados
+tests/                     33 testes automatizados
 saidas/                    evidências de execução (relatórios, sugestões, log, exportação, medição)
 ```
 
