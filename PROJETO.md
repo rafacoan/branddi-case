@@ -151,8 +151,8 @@ flowchart LR
     B4 -->|conflito, confiança baixa ou IA fora do ar| B7[Revisão humana no N1: confirma, corrige com motivo ou rejeita]
     B7 --> B5
     B7 --> B6
-    B5 -.auditoria 10%.-> B8[Qualidade]
-    B6 -.devolução com motivo.-> B7
+    B5 -. auditoria 10% .-> B8[Qualidade]
+    B6 -. devolução com motivo .-> B7
   end
 ```
 
