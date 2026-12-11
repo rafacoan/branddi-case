@@ -1,6 +1,6 @@
 {
   "amostra": 34,
-  "provedor_ia": "gravado (Muse Spark, prompt v3, 2026-12-09)",
+  "provedor_ia": "simulado",
   "criterios": {
     "n2_perdidos_auto_max": 0,
     "erro_auto_max_pct": 3.0,
@@ -16,30 +16,27 @@
     "toques_humanos_triagem": 34
   },
   "depois_v1": {
-    "auto_pct": 61.8,
-    "revisao_pct": 26.5,
+    "auto_pct": 67.6,
+    "revisao_pct": 20.6,
     "devolvidos": 4,
     "erros_em_automatico": [],
     "erro_auto_pct": 0.0,
     "n2_perdidos_em_automatico": 0,
-    "sugestoes_corrigidas_pelo_humano": [],
-    "acuracia_sugestao_pct": 100.0,
+    "sugestoes_corrigidas_pelo_humano": [
+      "C012",
+      "C032"
+    ],
+    "acuracia_sugestao_pct": 94.1,
     "acuracia_final_pct": 100.0,
     "pendentes_sem_decisao": [],
     "transferencias_indevidas_n2": 0,
     "invalidos_devolvidos_pct": 100.0,
-    "auditoria_amostral": 2,
-    "toques_humanos_triagem": 11,
-    "toques_humanos_pct_da_base": 32.4
+    "auditoria_amostral": 3,
+    "toques_humanos_triagem": 10,
+    "toques_humanos_pct_da_base": 29.4
   },
   "tempos": {
-    "status": "medido (1 pessoa, amostra pequena: não extrapolar)",
-    "casos_cronometrados_manual": 15,
-    "media_triagem_manual_s": 12.3,
-    "revisoes_cronometradas": 9,
-    "media_revisao_s": 7.3,
-    "segundos_humanos_amostra_antes": 419.0,
-    "segundos_humanos_amostra_depois": 81.0
+    "status": "não medido: rode 'python -m src.triagem manual' e 'revisar --interativo'"
   },
   "checks": {
     "n2_perdidos_auto": true,

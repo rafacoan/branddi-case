@@ -1,0 +1,43 @@
+{"em": "2026-12-11T13:25:16+00:00", "evento": "SUGESTAO", "caso_id": "C001", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "SUGESTAO", "caso_id": "C002", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "SUGESTAO", "caso_id": "C003", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "SUGESTAO", "caso_id": "C004", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "SUGESTAO", "caso_id": "C005", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "SUGESTAO", "caso_id": "C006", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "SUGESTAO", "caso_id": "C007", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "SUGESTAO", "caso_id": "C008", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "SUGESTAO", "caso_id": "C009", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "SUGESTAO", "caso_id": "C010", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "SUGESTAO", "caso_id": "C011", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "SUGESTAO", "caso_id": "C012", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "SUGESTAO", "caso_id": "C013", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "SUGESTAO", "caso_id": "C014", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "SUGESTAO", "caso_id": "C015", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "SUGESTAO", "caso_id": "C016", "status": "AUTO_N1", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "SUGESTAO", "caso_id": "C017", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "SUGESTAO", "caso_id": "C018", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "SUGESTAO", "caso_id": "C019", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "SUGESTAO", "caso_id": "C020", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "SUGESTAO", "caso_id": "C021", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "SUGESTAO", "caso_id": "C022", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "SUGESTAO", "caso_id": "C023", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "SUGESTAO", "caso_id": "C024", "status": "AUTO_N2", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": []}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "SUGESTAO", "caso_id": "C025", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (contestacao)"]}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "SUGESTAO", "caso_id": "C026", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (ameaca_juridica)"]}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "SUGESTAO", "caso_id": "C027", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "SUGESTAO", "caso_id": "C028", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "SUGESTAO", "caso_id": "C029", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "SUGESTAO", "caso_id": "C030", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "SUGESTAO", "caso_id": "C031", "status": "DEVOLVER", "destino": "DEVOLVER", "versao_regras": "v1", "provedor": "simulado", "alertas": ["dados insuficientes: volta ao monitoramento/cliente, não consome N1 nem N2"]}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "SUGESTAO", "caso_id": "C032", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (relacao_comercial)"]}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "SUGESTAO", "caso_id": "C033", "status": "REVISAO", "destino": "N1", "versao_regras": "v1", "provedor": "simulado", "alertas": ["confiança da IA baixa (0.60)"]}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "SUGESTAO", "caso_id": "C034", "status": "REVISAO", "destino": "N2", "versao_regras": "v1", "provedor": "simulado", "alertas": ["conflito: regras=N1, IA=N2 (risco_consumidor)"]}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "DECISAO_HUMANA", "caso_id": "C012", "sugerido": "N2", "decisao": "corrigir", "final": "N1", "revisor": "analista.n1.a", "motivo": "'link de afiliado' é de outra loja, sem relação com o cliente", "tempo_s": null}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "DECISAO_HUMANA", "caso_id": "C025", "sugerido": "N2", "decisao": "confirmar", "final": "N2", "revisor": "analista.n1.a", "motivo": "", "tempo_s": null}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "DECISAO_HUMANA", "caso_id": "C026", "sugerido": "N2", "decisao": "confirmar", "final": "N2", "revisor": "analista.n1.a", "motivo": "", "tempo_s": null}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "DECISAO_HUMANA", "caso_id": "C027", "sugerido": "N2", "decisao": "confirmar", "final": "N2", "revisor": "analista.n1.a", "motivo": "", "tempo_s": null}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "DECISAO_HUMANA", "caso_id": "C032", "sugerido": "N2", "decisao": "corrigir", "final": "N1", "revisor": "analista.n1.a", "motivo": "o texto diz que NÃO há acordo; a IA não entendeu a negação", "tempo_s": null}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "DECISAO_HUMANA", "caso_id": "C033", "sugerido": "N1", "decisao": "confirmar", "final": "N1", "revisor": "analista.n1.a", "motivo": "", "tempo_s": null}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "DECISAO_HUMANA", "caso_id": "C034", "sugerido": "N2", "decisao": "confirmar", "final": "N2", "revisor": "analista.n1.a", "motivo": "", "tempo_s": null}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "EXPORTACAO", "inseridos": 34, "atualizados": 0, "ja_existentes": 0, "pendentes_revisao": 0, "total": 34}
+{"em": "2026-12-11T13:25:16+00:00", "evento": "EXPORTACAO", "inseridos": 0, "atualizados": 0, "ja_existentes": 34, "pendentes_revisao": 0, "total": 34}
