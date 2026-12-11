@@ -1,6 +1,6 @@
 # TESTES
 
-Tudo aqui é reproduzível com `python -m pytest -q` (34 testes) e com os comandos indicados.
+Tudo aqui é reproduzível com `python -m pytest -q` (35 testes) e com os comandos indicados.
 Evidências de execução em `saidas/` (inclui `saidas/pytest.txt`).
 
 ## 1. Critérios definidos antes dos testes

@@ -21,7 +21,7 @@ não passam por LLM.
 | 3. Simulador | Calcular capacidade, saldo, fila e pessoas necessárias a partir de um JSON de parâmetros | `src/simulador.py` + relatórios |
 | 4. Triagem | Validação, regras, sinais do LLM, trava de conflito, revisão humana, log e exportação idempotente | `src/triagem.py`, `src/llm.py` |
 | 5. Dados | 34 casos fictícios cobrindo padrão, exceções, inválidos e casos difíceis, com gabarito | `src/dados_ficticios.py` |
-| 6. Testes | Os 5 cenários mínimos do case + kill switch + contas de capacidade | `tests/` (34 testes) |
+| 6. Testes | Os 5 cenários mínimos do case + kill switch + contas de capacidade | `tests/` (35 testes) |
 | 7. Documentação | README, PROJETO, TESTES e este arquivo | Arquivos `.md` |
 
 Trechos literais de pedidos de construção (meus) e das respostas do assistente:
@@ -96,7 +96,7 @@ Usei o Claude como parceiro de construção e o Muse Spark como LLM da triagem. 
 **O que foi conferido**
 - Capacidade do N2 hoje, conferível à mão: 40 h × 60 × 65% = 1.560 min; 9 × 1.560 ÷ (3 × 12) = 390 casos/semana,
   contra 420 entradas (saldo −30).
-- 34 testes automatizados aprovados (`python -m pytest -q`).
+- 35 testes automatizados aprovados (`python -m pytest -q`).
 - Linha de base e revisão feitas por mim na aplicação, seguindo `GUIA_TRIAGEM.md`, como um analista recém-treinado:
   a primeira medição (15 casos sem sugestão a 12,3 s e 9 revisões a 7,3 s) foi invalidada por uma revisão externa:
   a linha de base só tinha casos padrão e acertou 1 de 15, e a tela de revisão mostrava o resumo do LLM em vez da

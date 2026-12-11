@@ -154,8 +154,8 @@ pre{white-space:pre-wrap;font-size:12.5px;margin:0}
 <!-- RESULTADO -->
 <section class="tela" id="resultado">
   <h2>Antes e depois</h2>
-  <p class="sub">Mesmos casos da última triagem. Critérios fixados antes do teste. Amostra pequena: autoriza piloto, não redução de equipe.</p>
-  <div class="bloco linha"><button class="btn pri" id="medir">Calcular com as decisões atuais</button><span class="mut" id="msg-medir"></span></div>
+  <p class="sub">Abre no resultado medido em 11/12, que fica guardado: rodar a triagem de novo não apaga. Critérios fixados antes do teste. Amostra pequena: autoriza piloto, não redução de equipe.</p>
+  <div class="bloco linha"><button class="btn pri" id="medir-evid">Ver o resultado medido (11/12)</button><button class="btn" id="medir">Calcular com a rodada atual da tela</button><span class="mut" id="msg-medir"></span></div>
   <div id="medicao"></div>
 </section>
 
@@ -200,7 +200,7 @@ document.querySelectorAll("#nav button").forEach(b => b.onclick = () => abrir(b.
 function abrir(t) {
   document.querySelectorAll("#nav button").forEach(x => x.classList.toggle("on", x.dataset.t === t));
   document.querySelectorAll(".tela").forEach(x => x.classList.toggle("on", x.id === t));
-  ({revisao: proximoCaso, base: proximoBase, registro: carregarLog, capacidade: calcCap})[t]?.();
+  ({revisao: proximoCaso, base: proximoBase, registro: carregarLog, capacidade: calcCap, resultado: () => calcularResultado("evidencia")})[t]?.();
 }
 
 // estado
@@ -318,11 +318,13 @@ async function proximoBase() {
 }
 
 // resultado
-$("#medir").onclick = async () => {
+$("#medir-evid").onclick = () => calcularResultado("evidencia");
+$("#medir").onclick = () => calcularResultado("rodada");
+async function calcularResultado(fonte) {
   $("#msg-medir").textContent = "Calculando…";
   try {
-    const r = await api("/api/medicao"), a = r.antes_v0, d = r.depois_v1;
-    $("#msg-medir").textContent = `Casos: ${r.conjunto} (${r.amostra}) · fonte da IA: ${r.provedor_ia} · decisões: ${r.fonte_decisoes}`;
+    const r = await api("/api/medicao?fonte=" + fonte), a = r.antes_v0, d = r.depois_v1;
+    $("#msg-medir").textContent = (fonte === "evidencia" ? "Resultado medido e guardado (não muda quando você roda a triagem) · " : "Rodada atual da tela · ") + `Casos: ${r.conjunto} (${r.amostra}) · fonte da IA: ${r.provedor_ia} · decisões: ${r.fonte_decisoes}`;
     const linhas = [["Acerto do destino antes da revisão", a.acuracia_pct + "%", d.acuracia_sugestao_pct + "%"],
       ["Acerto do destino final", a.acuracia_pct + "%", d.acuracia_final_pct + "%"],
       ["Casos de N2 que iriam para N1", a.n2_perdidos, d.n2_perdidos_em_automatico],
@@ -340,7 +342,7 @@ $("#medir").onclick = async () => {
       <p class="mut">Com 0 erro em ${Math.round(d.auto_pct * r.amostra / 100)} automáticos, o erro real ainda pode chegar a ~${fmt(300 / Math.max(1, Math.round(d.auto_pct * r.amostra / 100)), 0)}% (regra de três). Para afirmar ≤ 3%, são precisos ~100 automáticos sem erro.</p></div>
       <div class="bloco"><b>Tempo</b>${tempo}</div></div>`;
   } catch (e) { $("#msg-medir").innerHTML = `<span class="erro">${esc(e.message)}</span>`; }
-};
+}
 
 // capacidade
 let P = null;

@@ -180,8 +180,19 @@ def base_limpar():
 
 
 # ------------------------------------------------------------------ resultado
+EVIDENCIA_MEDIDA = RAIZ / "evidencias" / "2026-12-11_medicao_humana_prompt_v3"
+
+
 @app.get("/api/medicao")
-def medicao(provedor: str | None = None):
+def medicao(provedor: str | None = None, fonte: str = "rodada"):
+    if fonte == "evidencia":
+        # Resultado medido e congelado: não depende da última triagem feita na tela.
+        r = medir(casos_csv=CASOS, provedor="gravado:prompt_v3",
+                  decisoes_csv=EVIDENCIA_MEDIDA / "revisao_decisoes.csv", tempos_dir=EVIDENCIA_MEDIDA,
+                  pasta=SAIDAS / "medicao_evidencia", automacao_ativa=True)
+        r["fonte_decisoes"] = "evidencias/" + EVIDENCIA_MEDIDA.name
+        r["conjunto"] = "amostra"
+        return r
     prov = provedor or ESTADO["provedor"]
     exemplo = RAIZ / "dados" / "revisao_exemplo.csv"
     dec = DECISOES_UI if DECISOES_UI.exists() else exemplo

@@ -84,3 +84,9 @@ def test_mcp_lista_registra_e_recusa(tmp_path):
     assert ok["ok"] and not ruim["ok"]
     d = json.loads(arq.read_text(encoding="utf-8"))
     assert list(d["respostas"]) == ["C001"] and d["coleta"] == "agente via MCP"
+
+
+def test_app_resultado_medido_nao_depende_da_triagem(cliente):
+    cliente.post("/api/triagem", json={"provedor": "simulado", "conjunto": "validacao"})
+    r = cliente.get("/api/medicao?fonte=evidencia").json()
+    assert r["veredito"].startswith("SUCESSO") and r["tempos"]["acerto_linha_base"] == "9 de 15"
