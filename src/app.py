@@ -32,8 +32,13 @@ CAMPOS_DEC = ["caso_id", "decisao", "destino_final", "motivo", "revisor", "tempo
 app = FastAPI(title="Triagem Branddi (case)")
 ESTADO_ARQ = SAIDAS / "estado_app.json"
 ESTADO = {"automacao_ativa": carregar_cfg()["automacao_ativa"], "provedor": "simulado", "conjunto": "amostra"}
-if ESTADO_ARQ.exists():   # o kill switch sobrevive a reinício da aplicação
+if ESTADO_ARQ.exists():   # kill switch, fonte de IA e conjunto sobrevivem a reinício da aplicação
     ESTADO.update(json.loads(ESTADO_ARQ.read_text(encoding="utf-8")))
+
+
+def _salvar_estado() -> None:
+    SAIDAS.mkdir(parents=True, exist_ok=True)
+    ESTADO_ARQ.write_text(json.dumps(ESTADO), encoding="utf-8")
 
 
 # ------------------------------------------------------------------ util
@@ -77,7 +82,7 @@ class Automacao(BaseModel):
 def automacao(a: Automacao):
     ESTADO["automacao_ativa"] = a.ativa
     SAIDAS.mkdir(parents=True, exist_ok=True)
-    ESTADO_ARQ.write_text(json.dumps({"automacao_ativa": a.ativa}), encoding="utf-8")
+    _salvar_estado()
     registrar({"evento": "KILL_SWITCH", "automacao_ativa": a.ativa, "origem": "app"}, SAIDAS / "decisoes.jsonl")
     return ESTADO
 
@@ -100,6 +105,7 @@ def triagem(t: Triagem):
     (SAIDAS / "sugestoes.json").unlink(missing_ok=True)
     DECISOES_UI.unlink(missing_ok=True)
     ESTADO["conjunto"] = t.conjunto
+    _salvar_estado()
     return sugerir(carregar_casos(_conj(t.conjunto)), prov, cfg, SAIDAS)
 
 
@@ -183,9 +189,12 @@ def medicao(provedor: str | None = None):
         dec = SAIDAS / "sem_decisoes.csv"
         dec.write_text(",".join(CAMPOS_DEC) + "\n", encoding="utf-8")
     try:
-        r = medir(casos_csv=_conj(ESTADO["conjunto"]), provedor=prov, decisoes_csv=dec, tempos_dir=SAIDAS)
+        r = medir(casos_csv=_conj(ESTADO["conjunto"]), provedor=prov, decisoes_csv=dec, tempos_dir=SAIDAS,
+                  automacao_ativa=ESTADO["automacao_ativa"])
     except (FalhaLLM, KeyError) as e:
         raise HTTPException(400, f"provedor indisponível: {e}")
+    except ValueError as e:
+        raise HTTPException(400, f"não foi possível medir: {e}. Rode a triagem de novo.")
     r["fonte_decisoes"] = dec.name
     r["conjunto"] = ESTADO["conjunto"]
     return r

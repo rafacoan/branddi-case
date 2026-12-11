@@ -98,7 +98,7 @@ da cauda (P90), por isso o indicador de fila mede idade média **e P90**, e a fo
 | **Agora (semana 1)** | **10** | **11** | 21 | 2 analistas de N1 treinados para N2. N1 a 83% de utilização; N2 a 88% (acima da folga-alvo, aceitável na transição). Excesso de fila zerado em ~2 semanas com produtividade plena, ~5 semanas com a rampa (1.6a). |
 | Após piloto, só com a triagem (M1) | 9 a 10 | 11 | 20 a 21 | M1 sozinha leva o N1 a ~7,1 min por ação (seção 2): 9,3 pessoas com +20% e 85% de utilização. |
 | Após piloto, com M1 + M2 confirmadas (≥ 4 semanas cada degrau) | 7 a 8 | 11 | 18 a 19 | Tempo medido de N1 ≤ 5,3 min (85% de utilização com 7), N2 ≤ 9 min, SLA ≥ 90%, qualidade ≥ 97%, sem hora extra. |
-| **Se +20% chegar antes dos ganhos** | 12 | 15 | **27** | Sem ganho de tempo, a 85% de utilização (24 pessoas a 100%). Com 10/11: N1 a 100% e N2 a −27 casos/semana, fila de ~680 em 12 semanas. **Gatilho:** entradas do N2 acima de 476/semana por 2 semanas, ou P90 da fila do N2 acima de 2 dias úteis. **Pedido ao CEO:** reforço temporário no N2 (remanejar de volta ou terceiro) e contratação, com o número do simulador. |
+| **Se +20% chegar antes dos ganhos** | 12 | 15 | **27** | Sem ganho de tempo, a 85% de utilização (24 pessoas a 100%). Com 10/11: N1 a 100% e N2 a −27 casos/semana, fila de ~680 em 12 semanas. **Gatilho (antes de faltar capacidade):** utilização do N2 acima de 93% (entradas acima de ~445/semana com 11 pessoas e 12 min) por 2 semanas, ou P90 da fila do N2 acima de 2 dias úteis. **Pedido ao CEO:** reforço temporário no N2 (remanejar de volta ou terceiro) e contratação, com o número do simulador. |
 | Proposta preliminar | 7 | 7 | 14 | **Não recomendada**: N2 inviável em qualquer cenário. |
 
 ### 1.6a Curva de aprendizado de quem vai do N1 para o N2
@@ -248,6 +248,19 @@ Condições:
 **O que essa fase não faz: reduzir o N2.** O que chega ao N2 (contestação, relação comercial, reincidência, golpe) nasce
 do infrator, não da velocidade do N1. Um N1 mais rápido derruba mais anúncios e pode aumentar as contestações. O que
 reduz o N2 é a qualidade da primeira ação (evidência completa, playbook certo, menos reabertura), a triagem e o dossiê.
+
+### 3.1b O que está implementado e o que é próxima etapa
+
+| Parte | No protótipo | Próxima etapa no sistema próprio |
+|---|---|---|
+| Validação de dados e regras R1–R3 | Implementado e testado | Mesmas regras como serviço, lidas da configuração |
+| Sinais do texto por LLM | Implementado; LLM real via respostas gravadas (Muse) ou API (não executada) | Chamada em linha com timeout, versão do modelo gravada, dados mascarados |
+| Revisão humana (confirmar, corrigir, rejeitar) | Implementado na aplicação web e na linha de comando | Tela no sistema próprio, com perfil de acesso por revisor |
+| Registro de decisões | Arquivo `decisoes.jsonl` | Tabela de auditoria no banco do sistema |
+| Exportação sem duplicar | Simulada em `integracao_sistema.json` (upsert por caso) | API do sistema próprio com a mesma chave de idempotência |
+| Auditoria amostral | Só a marcação do caso | Fila de auditoria com registro do resultado e taxa de erro por semana |
+| Kill switch | Configuração + interruptor na aplicação | Feature flag por fila |
+| Dossiê do N2 (M2) | Não construído | Semanas 3–4 do plano de 30 dias |
 
 ### 3.2 Como levaria os requisitos a Tecnologia e Produto
 

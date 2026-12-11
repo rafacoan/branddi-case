@@ -34,11 +34,14 @@ def _pct(a: float, b: float) -> float:
 
 def medir(casos_csv: Path = RAIZ / "dados" / "casos_amostra.csv",
           decisoes_csv: Path = RAIZ / "dados" / "revisao_exemplo.csv",
-          provedor: str = "simulado", pasta: Path = SAIDAS / "medicao", tempos_dir: Path = SAIDAS) -> dict:
+          provedor: str = "simulado", pasta: Path = SAIDAS / "medicao", tempos_dir: Path = SAIDAS,
+          automacao_ativa: bool | None = None) -> dict:
     casos = carregar_casos(casos_csv)
     gab = {c["caso_id"]: c["gabarito_destino"] for c in casos}
     n = len(casos)
     cfg = carregar_cfg()
+    if automacao_ativa is not None:          # a aplicação passa o estado do kill switch da tela
+        cfg["automacao_ativa"] = automacao_ativa
 
     # ---- antes
     v0 = {c["caso_id"]: regras_v0(c) for c in casos}
@@ -140,13 +143,22 @@ def main() -> None:
     import argparse
     ap = argparse.ArgumentParser()
     ap.add_argument("--provedor", default="simulado")
-    ap.add_argument("--decisoes", default=str(RAIZ / "dados" / "revisao_exemplo.csv"))
+    ap.add_argument("--decisoes", default=None,
+                    help="CSV de decisões humanas; padrão: o exemplo para a amostra, nenhuma para outros conjuntos")
     ap.add_argument("--casos", default=str(RAIZ / "dados" / "casos_amostra.csv"))
     ap.add_argument("--tempos", default=str(SAIDAS), help="pasta com linha_base_manual.json")
     args = ap.parse_args()
     from .llm import FalhaLLM
     try:
-        r = medir(casos_csv=Path(args.casos), provedor=args.provedor, decisoes_csv=Path(args.decisoes),
+        dec = args.decisoes
+        if dec is None:
+            dec = (RAIZ / "dados" / "revisao_exemplo.csv") if Path(args.casos).name == "casos_amostra.csv" else None
+        if dec is None:
+            vazio = SAIDAS / "sem_decisoes.csv"
+            vazio.parent.mkdir(parents=True, exist_ok=True)
+            vazio.write_text("caso_id,decisao,destino_final,motivo,revisor,tempo_s\n", encoding="utf-8")
+            dec = vazio
+        r = medir(casos_csv=Path(args.casos), provedor=args.provedor, decisoes_csv=Path(dec),
                   tempos_dir=Path(args.tempos))
     except FalhaLLM as e:
         raise SystemExit(f"provedor de IA indisponível: {e}")

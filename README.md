@@ -119,8 +119,8 @@ python -m src.triagem sugerir --provedor indisponivel         # IA fora do ar
 python -m src.triagem sugerir --entrada dados/casos_volume.csv --saida saidas/volume
 python -m src.triagem manual --limite 15                      # linha de base cronometrada
 python -m src.triagem sugerir --provedor anthropic            # LLM real (opcional)
-python -m src.triagem sugerir --provedor gravado:prompt_v2    # respostas reais gravadas (Muse via MCP)
-python -m src.medicao --provedor gravado:prompt_v2            # medição com o LLM real
+python -m src.triagem sugerir --provedor gravado:prompt_v3    # respostas reais gravadas (Muse via MCP); v2 = rodada anterior
+python -m src.medicao --provedor gravado:prompt_v3            # medição com o LLM real
 python -m src.medicao --casos dados/casos_validacao.csv        # conjunto de validação (20 casos novos)
 ```
 

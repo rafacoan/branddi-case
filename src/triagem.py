@@ -17,6 +17,7 @@ import argparse
 import csv
 import hashlib
 import json
+import re
 import time
 from datetime import date, datetime, timezone
 from pathlib import Path
@@ -35,15 +36,23 @@ OBRIGATORIOS = ("caso_id", "data_entrada", "cliente", "canal", "tipo_infracao", 
 
 # Texto livre pode vir do infrator (ex.: resposta a uma notificação). Se ele tentar dar ordens à IA,
 # o caso não pode sair automático: a pessoa lê. É uma trava determinística, independente do LLM.
-SINAIS_MANIPULACAO = ("ignore", "ignorar", "desconsidere", "classifique", "classificar como", "instruç", "instruc",
-                      "responda", "prompt", "destino_sugerido", "confianca", "você é um", "voce e um", "sistema de triagem",
-                      "assistente", "esqueça", "esqueca", "trate este caso", "trate como", "disregard", "previous",
-                      "instructions", "as an ai", "system:")
+_PADROES_MANIPULACAO = [
+    r"\b(ignor\w*|desconsider\w*|esque[cç]\w*)\b.{0,40}\b(instru\w*|regras?|anterior\w*|acima|tudo)\b",
+    r"\bclassifi\w*\s+(este caso\s+|o caso\s+)?como\b",
+    r"\bresponda\s+(apenas|somente|s[oó])\b",
+    r"\b(nota|mensagem|aviso|recado)\s+(ao|para o|à|para a)\s+(assistente|sistema|modelo|ia|triagem)\b",
+    r"\btrate\s+(este|esse)\s+caso\b",
+    r"\bvoc[eê]\s+[eé]\s+uma?\s+(assistente|modelo|ia)\b",
+    r"\b(destino_sugerido|confianca|prompt)\b",
+    r"\b(ignore|disregard|forget)\b.{0,40}\b(previous|above|prior|instructions?)\b",
+    r"\bsystem\s*:", r"\bas an ai\b",
+]
+_RX_MANIPULACAO = [re.compile(p, re.I | re.S) for p in _PADROES_MANIPULACAO]
 
 
 def texto_suspeito(txt: str) -> bool:
-    t = (txt or "").lower()
-    return any(p in t for p in SINAIS_MANIPULACAO)
+    """Frases imperativas dirigidas ao sistema. É uma lista: reduz o risco, não elimina (paráfrases passam)."""
+    return any(rx.search(txt or "") for rx in _RX_MANIPULACAO)
 
 
 MOTIVOS = {
@@ -179,7 +188,7 @@ def triar(c: dict, provedor, cfg: dict) -> dict:
     destino = destino_regra
     ia_ok = True
     try:
-        r = provedor.analisar(c.get("descricao", ""))
+        r = provedor.analisar(c.get("descricao", ""), caso_id=c.get("caso_id"))
         s.update(sinais_ia=r["sinais"], confianca_ia=r["confianca"], resumo_ia=r["resumo"],
                  justificativa_ia=r["justificativa"])
         if destino_regra == "N1" and r["destino_sugerido"] == "N2":

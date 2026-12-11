@@ -35,10 +35,27 @@ def exportar(entrada: Path, saida: Path) -> Path:
 
 
 def importar(bruto: str, modelo: str, data: str) -> dict:
-    m = re.search(r"\[.*\]", bruto, re.S)
-    if not m:
-        raise FalhaLLM("não encontrei uma lista JSON na resposta")
-    itens = json.loads(m.group(0))
+    try:
+        inteiro = json.loads(bruto)
+    except json.JSONDecodeError:
+        inteiro = None
+    if isinstance(inteiro, dict) and "respostas" in inteiro:
+        raise FalhaLLM("este arquivo já é um arquivo de respostas importado, não a resposta do chat")
+    itens = inteiro if isinstance(inteiro, list) else None
+    if itens is None:   # resposta com texto em volta: pega a primeira lista JSON que decodifica de verdade
+        dec = json.JSONDecoder()
+        for i, ch in enumerate(bruto):
+            if ch != "[":
+                continue
+            try:
+                cand, _ = dec.raw_decode(bruto[i:])
+            except json.JSONDecodeError:
+                continue
+            if isinstance(cand, list) and cand and isinstance(cand[0], dict):
+                itens = cand
+                break
+    if not itens:
+        raise FalhaLLM("não encontrei uma lista JSON de análises na resposta")
     out, erros = {}, []
     for it in itens:
         cid = it.pop("caso_id", None)

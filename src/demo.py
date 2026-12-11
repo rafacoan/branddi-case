@@ -38,7 +38,14 @@ def main():
     passo("4. Antes x depois")
     import sys
     sys.argv = ["medicao"]
-    medicao.main()
+    import contextlib
+    import io
+    buf = io.StringIO()
+    with contextlib.redirect_stdout(buf):
+        medicao.main()
+    print(buf.getvalue())
+    (SAIDAS / "medicao").mkdir(parents=True, exist_ok=True)
+    (SAIDAS / "medicao" / "resumo.txt").write_text(buf.getvalue(), encoding="utf-8")
 
 
 if __name__ == "__main__":

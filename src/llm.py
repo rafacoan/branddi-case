@@ -52,7 +52,7 @@ class ProvedorSimulado:
         "risco_consumidor": ["golpe", "pix", "boleto falso", "dados de cartão", "senha", "phishing", "fraude"],
     }
 
-    def analisar(self, descricao: str) -> dict:
+    def analisar(self, descricao: str, caso_id: str | None = None) -> dict:
         t = (descricao or "").lower()
         sinais = {k: any(p in t for p in ps) for k, ps in self.PALAVRAS.items()}
         destino = "N2" if any(sinais.values()) else "N1"
@@ -79,7 +79,7 @@ class ProvedorAnthropic:
             raise FalhaLLM("pacote 'anthropic' não instalado (pip install anthropic)") from e
         self.cliente = anthropic.Anthropic()
 
-    def analisar(self, descricao: str) -> dict:
+    def analisar(self, descricao: str, caso_id: str | None = None) -> dict:
         try:
             msg = self.cliente.messages.create(
                 model=self.modelo, max_tokens=400, temperature=0,
@@ -96,7 +96,7 @@ class ProvedorAnthropic:
 class ProvedorIndisponivel:
     nome = "indisponivel"
 
-    def analisar(self, descricao: str) -> dict:
+    def analisar(self, descricao: str, caso_id: str | None = None) -> dict:
         raise FalhaLLM("timeout simulado do serviço de IA")
 
 
@@ -104,7 +104,7 @@ class ProvedorQuebrado:
     """Devolve JSON fora do contrato, como um modelo que ignorou o formato."""
     nome = "quebrado"
 
-    def analisar(self, descricao: str) -> dict:
+    def analisar(self, descricao: str, caso_id: str | None = None) -> dict:
         return validar_resposta({"destino": "N2", "confianca": "alta"})
 
 
@@ -141,9 +141,13 @@ class ProvedorGravado:
                 with open(p, encoding="utf-8", newline="") as f:
                     desc_para_id.update({l["descricao"].strip(): l["caso_id"] for l in csv.DictReader(f)})
         self.por_desc = {desc: d["respostas"][cid] for desc, cid in desc_para_id.items() if cid in d["respostas"]}
+        self.por_id = dict(d["respostas"])
 
-    def analisar(self, descricao: str) -> dict:
-        r = self.por_desc.get((descricao or "").strip())
+    def analisar(self, descricao: str, caso_id: str | None = None) -> dict:
+        # Pelo caso_id quando a triagem informa (sem colisão entre descrições iguais); pelo texto só como reserva.
+        r = self.por_id.get(caso_id) if caso_id else None
+        if r is None:   # ex.: teste de volume, com ids novos e descrições da amostra
+            r = self.por_desc.get((descricao or "").strip())
         if r is None:
             raise FalhaLLM("sem resposta gravada para este caso")
         return validar_resposta(dict(r))

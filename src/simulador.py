@@ -85,6 +85,8 @@ class Resultado:
     fila_semana_final: float
     semanas_para_zerar_fila: float | None
     espera_final_dias_uteis: float
+    espera_max_dias_uteis: float
+    utilizacao_semana_pico: float
     cabe_no_sla: bool
     folga_variabilidade: bool
 
@@ -104,11 +106,13 @@ def avaliar(p: dict, nivel: str, pessoas: float, min_por_acao: float, cresciment
     saldo = cap - entradas
     zerar = (n["fila_inicial"] / saldo) if saldo > 0 else None
     espera = fila[-1]["espera_estimada_dias_uteis"]
+    espera_max = max(s["espera_estimada_dias_uteis"] for s in fila)   # pior semana, não só a última
+    util_pico = max(serie) / cap
     r = Resultado(nivel, cenario, pessoas, min_por_acao, acoes, round(entradas, 1), round(cap, 1),
                   round(saldo, 1), round(entradas / cap, 3), fila[-1]["fila_fim"],
-                  round(zerar, 1) if zerar is not None else None, espera,
-                  espera <= n["sla_dias_uteis"] and saldo >= 0,
-                  entradas / cap <= p["utilizacao_alvo"])
+                  round(zerar, 1) if zerar is not None else None, espera, round(espera_max, 2), round(util_pico, 3),
+                  espera_max <= n["sla_dias_uteis"] and saldo >= 0,
+                  util_pico <= p["utilizacao_alvo"])
     return r, fila
 
 
@@ -199,7 +203,8 @@ def relatorio(p: dict, equipe: dict[str, float] | None, desvio_n2: float, pico: 
                                         f"{pessoas:g} pessoas · {rot_t} · demanda {'+20%' if cresc else 'atual'}", pico=pico)
                     r.append(f"\n### {nivel}: {res.cenario}\n\ncapacidade {res.capacidade} | saldo {res.saldo} | "
                              f"utilização {res.utilizacao:.0%} (alvo ≤ {p['utilizacao_alvo']:.0%}: {'ok' if res.folga_variabilidade else 'SEM FOLGA'}) | cabe no SLA ({n['sla_dias_uteis']} d.u.): "
-                             f"{'sim' if res.cabe_no_sla else 'NÃO'}\n\n" + _tabela(fila[:6]))
+                             f"{'sim' if res.cabe_no_sla else 'NÃO'} (pior semana: {res.espera_max_dias_uteis} d.u.; "
+                             f"utilização na semana de maior entrada: {res.utilizacao_semana_pico:.0%})\n\n" + _tabela(fila))
     return "".join(r)
 
 

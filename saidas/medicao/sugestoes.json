@@ -6,7 +6,7 @@
     "tipo_infracao": "uso_marca_anuncio",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T18:11:15+00:00",
+    "gerado_em": "2026-12-11T18:18:13+00:00",
     "erros_validacao": [],
     "motivos": [],
     "sinais_ia": {
@@ -47,7 +47,7 @@
     "tipo_infracao": "produto_falsificado",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T18:11:15+00:00",
+    "gerado_em": "2026-12-11T18:18:13+00:00",
     "erros_validacao": [],
     "motivos": [],
     "sinais_ia": {
@@ -88,7 +88,7 @@
     "tipo_infracao": "perfil_falso",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T18:11:15+00:00",
+    "gerado_em": "2026-12-11T18:18:13+00:00",
     "erros_validacao": [],
     "motivos": [],
     "sinais_ia": {
@@ -129,7 +129,7 @@
     "tipo_infracao": "produto_falsificado",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T18:11:15+00:00",
+    "gerado_em": "2026-12-11T18:18:13+00:00",
     "erros_validacao": [],
     "motivos": [],
     "sinais_ia": {
@@ -170,7 +170,7 @@
     "tipo_infracao": "perfil_falso",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T18:11:15+00:00",
+    "gerado_em": "2026-12-11T18:18:13+00:00",
     "erros_validacao": [],
     "motivos": [],
     "sinais_ia": {
@@ -211,7 +211,7 @@
     "tipo_infracao": "uso_marca_anuncio",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T18:11:15+00:00",
+    "gerado_em": "2026-12-11T18:18:13+00:00",
     "erros_validacao": [],
     "motivos": [],
     "sinais_ia": {
@@ -252,7 +252,7 @@
     "tipo_infracao": "produto_falsificado",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T18:11:15+00:00",
+    "gerado_em": "2026-12-11T18:18:13+00:00",
     "erros_validacao": [],
     "motivos": [],
     "sinais_ia": {
@@ -293,7 +293,7 @@
     "tipo_infracao": "perfil_falso",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T18:11:15+00:00",
+    "gerado_em": "2026-12-11T18:18:13+00:00",
     "erros_validacao": [],
     "motivos": [],
     "sinais_ia": {
@@ -334,7 +334,7 @@
     "tipo_infracao": "uso_marca_anuncio",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T18:11:15+00:00",
+    "gerado_em": "2026-12-11T18:18:13+00:00",
     "erros_validacao": [],
     "motivos": [],
     "sinais_ia": {
@@ -375,7 +375,7 @@
     "tipo_infracao": "uso_marca_anuncio",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T18:11:15+00:00",
+    "gerado_em": "2026-12-11T18:18:13+00:00",
     "erros_validacao": [],
     "motivos": [],
     "sinais_ia": {
@@ -416,7 +416,7 @@
     "tipo_infracao": "produto_falsificado",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T18:11:15+00:00",
+    "gerado_em": "2026-12-11T18:18:13+00:00",
     "erros_validacao": [],
     "motivos": [],
     "sinais_ia": {
@@ -457,7 +457,7 @@
     "tipo_infracao": "perfil_falso",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T18:11:15+00:00",
+    "gerado_em": "2026-12-11T18:18:13+00:00",
     "erros_validacao": [],
     "motivos": [
       "H: decisão humana na revisão ('link de afiliado' é de outra loja, sem relação com o cliente)"
@@ -508,7 +508,7 @@
     "tipo_infracao": "perfil_falso",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T18:11:15+00:00",
+    "gerado_em": "2026-12-11T18:18:13+00:00",
     "erros_validacao": [],
     "motivos": [],
     "sinais_ia": {
@@ -549,7 +549,7 @@
     "tipo_infracao": "uso_marca_anuncio",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T18:11:15+00:00",
+    "gerado_em": "2026-12-11T18:18:13+00:00",
     "erros_validacao": [],
     "motivos": [],
     "sinais_ia": {
@@ -590,7 +590,7 @@
     "tipo_infracao": "produto_falsificado",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T18:11:15+00:00",
+    "gerado_em": "2026-12-11T18:18:13+00:00",
     "erros_validacao": [],
     "motivos": [],
     "sinais_ia": {
@@ -631,7 +631,7 @@
     "tipo_infracao": "uso_marca_anuncio",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T18:11:15+00:00",
+    "gerado_em": "2026-12-11T18:18:13+00:00",
     "erros_validacao": [],
     "motivos": [],
     "sinais_ia": {
@@ -672,7 +672,7 @@
     "tipo_infracao": "phishing",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T18:11:15+00:00",
+    "gerado_em": "2026-12-11T18:18:13+00:00",
     "erros_validacao": [],
     "motivos": [
       "R1: phishing/risco ao consumidor: exige análise e prioridade"
@@ -729,7 +729,7 @@
     "tipo_infracao": "phishing",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T18:11:15+00:00",
+    "gerado_em": "2026-12-11T18:18:13+00:00",
     "erros_validacao": [],
     "motivos": [
       "R1: phishing/risco ao consumidor: exige análise e prioridade"
@@ -786,7 +786,7 @@
     "tipo_infracao": "uso_marca_anuncio",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T18:11:15+00:00",
+    "gerado_em": "2026-12-11T18:18:13+00:00",
     "erros_validacao": [],
     "motivos": [
       "R2: infrator com relação comercial com o cliente: exige mediação"
@@ -843,7 +843,7 @@
     "tipo_infracao": "revenda_nao_autorizada",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T18:11:15+00:00",
+    "gerado_em": "2026-12-11T18:18:13+00:00",
     "erros_validacao": [],
     "motivos": [
       "R2: infrator com relação comercial com o cliente: exige mediação"
@@ -902,7 +902,7 @@
     "tipo_infracao": "produto_falsificado",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T18:11:15+00:00",
+    "gerado_em": "2026-12-11T18:18:13+00:00",
     "erros_validacao": [],
     "motivos": [
       "R3: reincidência acima do limite: escalonamento"
@@ -961,7 +961,7 @@
     "tipo_infracao": "uso_marca_anuncio",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T18:11:15+00:00",
+    "gerado_em": "2026-12-11T18:18:13+00:00",
     "erros_validacao": [],
     "motivos": [
       "R2: infrator com relação comercial com o cliente: exige mediação"
@@ -1018,7 +1018,7 @@
     "tipo_infracao": "uso_marca_anuncio",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T18:11:15+00:00",
+    "gerado_em": "2026-12-11T18:18:13+00:00",
     "erros_validacao": [],
     "motivos": [
       "R3: reincidência acima do limite: escalonamento"
@@ -1077,7 +1077,7 @@
     "tipo_infracao": "revenda_nao_autorizada",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T18:11:15+00:00",
+    "gerado_em": "2026-12-11T18:18:13+00:00",
     "erros_validacao": [],
     "motivos": [
       "R2: infrator com relação comercial com o cliente: exige mediação"
@@ -1136,7 +1136,7 @@
     "tipo_infracao": "uso_marca_anuncio",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T18:11:15+00:00",
+    "gerado_em": "2026-12-11T18:18:13+00:00",
     "erros_validacao": [],
     "motivos": [
       "R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)"
@@ -1199,7 +1199,7 @@
     "tipo_infracao": "perfil_falso",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T18:11:15+00:00",
+    "gerado_em": "2026-12-11T18:18:13+00:00",
     "erros_validacao": [],
     "motivos": [
       "R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)"
@@ -1262,7 +1262,7 @@
     "tipo_infracao": "produto_falsificado",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T18:11:15+00:00",
+    "gerado_em": "2026-12-11T18:18:13+00:00",
     "erros_validacao": [],
     "motivos": [
       "R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)"
@@ -1325,7 +1325,7 @@
     "tipo_infracao": "produto_falsificado",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T18:11:15+00:00",
+    "gerado_em": "2026-12-11T18:18:13+00:00",
     "erros_validacao": [
       "campo obrigatório ausente: url_infracao"
     ],
@@ -1362,7 +1362,7 @@
     "tipo_infracao": "perfil_falso",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T18:11:15+00:00",
+    "gerado_em": "2026-12-11T18:18:13+00:00",
     "erros_validacao": [
       "sem print da infração (evidência obrigatória)"
     ],
@@ -1399,7 +1399,7 @@
     "tipo_infracao": "produto_falsificado",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T18:11:15+00:00",
+    "gerado_em": "2026-12-11T18:18:13+00:00",
     "erros_validacao": [
       "evidência vencida (45 dias): recapturar"
     ],
@@ -1436,7 +1436,7 @@
     "tipo_infracao": "uso_marca_anuncio",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T18:11:15+00:00",
+    "gerado_em": "2026-12-11T18:18:13+00:00",
     "erros_validacao": [
       "url_infracao inválida"
     ],
@@ -1473,7 +1473,7 @@
     "tipo_infracao": "uso_marca_anuncio",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T18:11:15+00:00",
+    "gerado_em": "2026-12-11T18:18:13+00:00",
     "erros_validacao": [],
     "motivos": [
       "H: decisão humana na revisão (o texto diz que NÃO há acordo; a IA não entendeu a negação)"
@@ -1524,7 +1524,7 @@
     "tipo_infracao": "produto_falsificado",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T18:11:15+00:00",
+    "gerado_em": "2026-12-11T18:18:13+00:00",
     "erros_validacao": [],
     "motivos": [],
     "sinais_ia": {
@@ -1571,7 +1571,7 @@
     "tipo_infracao": "perfil_falso",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T18:11:15+00:00",
+    "gerado_em": "2026-12-11T18:18:13+00:00",
     "erros_validacao": [],
     "motivos": [
       "R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)"
