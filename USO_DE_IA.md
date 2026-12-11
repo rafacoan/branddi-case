@@ -100,7 +100,9 @@ Usei o Claude como parceiro de construção e o Muse Spark como LLM da triagem. 
 - Linha de base e revisão feitas por mim na aplicação, seguindo `GUIA_TRIAGEM.md`, como um analista recém-treinado:
   a primeira medição (15 casos sem sugestão a 12,3 s e 9 revisões a 7,3 s) foi invalidada por uma revisão externa:
   a linha de base só tinha casos padrão e acertou 1 de 15, e a tela de revisão mostrava o resumo do LLM em vez da
-  descrição original. Corrigimos o código e refizemos a medição (TESTES.md, seção Tempo). Uma pessoa e amostra
+  descrição original. Corrigimos o código e refizemos a medição em 11/12: sem sugestão acertei 9 de 15 nos casos em que a sugestão
+  acertou 15 de 15; com 60% de acerto na linha de base, a comparação de tempo continua inválida pela regra que eu
+  mesmo fixei (TESTES.md, seção Tempo). Uma pessoa e amostra
   pequena: serve para comparar, não para projetar.
 - Pedi uma revisão independente do repositório a um amigo arquiteto (Fred), que encontrou esses e outros defeitos;
   as correções estão no histórico de 11/12.

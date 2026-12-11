@@ -1,0 +1,77 @@
+[
+  {
+    "caso_id": "C005",
+    "destino": "N1",
+    "tempo_s": 42.3
+  },
+  {
+    "caso_id": "C015",
+    "destino": "N1",
+    "tempo_s": 28.5
+  },
+  {
+    "caso_id": "C031",
+    "destino": "N1",
+    "tempo_s": 21.3
+  },
+  {
+    "caso_id": "C014",
+    "destino": "N2",
+    "tempo_s": 14.8
+  },
+  {
+    "caso_id": "C027",
+    "destino": "N1",
+    "tempo_s": 21.7
+  },
+  {
+    "caso_id": "C007",
+    "destino": "N1",
+    "tempo_s": 6.9
+  },
+  {
+    "caso_id": "C019",
+    "destino": "N2",
+    "tempo_s": 5.9
+  },
+  {
+    "caso_id": "C029",
+    "destino": "N2",
+    "tempo_s": 11.4
+  },
+  {
+    "caso_id": "C025",
+    "destino": "N2",
+    "tempo_s": 10.9
+  },
+  {
+    "caso_id": "C022",
+    "destino": "N2",
+    "tempo_s": 6.6
+  },
+  {
+    "caso_id": "C012",
+    "destino": "N2",
+    "tempo_s": 3.8
+  },
+  {
+    "caso_id": "C032",
+    "destino": "N1",
+    "tempo_s": 12.0
+  },
+  {
+    "caso_id": "C008",
+    "destino": "N1",
+    "tempo_s": 6.3
+  },
+  {
+    "caso_id": "C024",
+    "destino": "N2",
+    "tempo_s": 2.4
+  },
+  {
+    "caso_id": "C011",
+    "destino": "N2",
+    "tempo_s": 10.8
+  }
+]

@@ -113,7 +113,31 @@ original e os campos do caso.
 
 #### Segunda medição
 
-REMEDICAO_PENDENTE
+Feita em 11/12/2026, com o código corrigido, prompt v3, mesma pessoa. Evidência em
+`evidencias/2026-12-11_medicao_humana_prompt_v3/` (reproduzível pelo comando em `evidencias/README.md`).
+
+| | Antes: triagem sem sugestão | Depois: revisão da sugestão |
+|---|---|---|
+| Casos | 15, estratificados (8 N1, 5 N2, 2 inválidos) | os 9 em revisão |
+| Segundos por decisão (média) | 13,7 | 9,0 |
+| Acerto contra o gabarito | **9 de 15 (60%)** | 9 de 9 |
+| Decisões em menos de 2 s | 0 | 0 |
+
+**Pela regra de validade fixada antes desta rodada (linha de base com pelo menos 70% de acerto), a comparação de
+tempo continua inválida.** Não mudei a regra depois de ver o resultado, e não repeti a medição até passar.
+
+O que a rodada mostra, e o que não mostra:
+- **Qualidade nos mesmos casos:** nos 15 casos da linha de base, a pessoa sem sugestão acertou 9; a sugestão do
+  prompt v3 acertou 15 de 15. Os 6 erros: os 2 inválidos (URL sem protocolo e caso sem print), que a validação
+  determinística barra sempre; 3 casos padrão mandados para N2; e 1 relação comercial informada só no texto mandada
+  para N1. É a comparação mais limpa da rodada, porque usa exatamente os mesmos casos.
+- **Tempo:** revisar foi mais rápido (9,0 s contra 13,7 s), e as decisões rápidas desapareceram (0 abaixo de 2 s nas
+  duas pontas). Mas, com 60% de acerto na linha de base, não comparo tempo: seria comparar decidir errado com decidir certo.
+- 4 casos aparecem nas duas pontas (C005, C015, C025, C027). Em C027 a pessoa errou sem sugestão (N1) e acertou ao
+  revisar (N2); como já tinha lido o caso, há efeito de aprendizado.
+- Uma pessoa sem experiência em triagem não representa um analista treinado. A conclusão útil é sobre o desenho:
+  as verificações que a pessoa errou (dados inválidos, sinais no texto) são exatamente as que a triagem automatiza ou
+  manda para revisão com alerta.
 
 **Limites que valem para qualquer medição deste protótipo:**
 1. Uma pessoa, seguindo `GUIA_TRIAGEM.md`, sem experiência prévia em triagem.

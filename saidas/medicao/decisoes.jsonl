@@ -1,7 +1,9 @@
-{"em": "2026-12-11T18:18:13+00:00", "evento": "DECISAO_HUMANA", "caso_id": "C012", "sugerido": "N2", "decisao": "corrigir", "final": "N1", "revisor": "analista.n1.a", "motivo": "'link de afiliado' é de outra loja, sem relação com o cliente", "tempo_s": null}
-{"em": "2026-12-11T18:18:13+00:00", "evento": "DECISAO_HUMANA", "caso_id": "C025", "sugerido": "N2", "decisao": "confirmar", "final": "N2", "revisor": "analista.n1.a", "motivo": "", "tempo_s": null}
-{"em": "2026-12-11T18:18:13+00:00", "evento": "DECISAO_HUMANA", "caso_id": "C026", "sugerido": "N2", "decisao": "confirmar", "final": "N2", "revisor": "analista.n1.a", "motivo": "", "tempo_s": null}
-{"em": "2026-12-11T18:18:13+00:00", "evento": "DECISAO_HUMANA", "caso_id": "C027", "sugerido": "N2", "decisao": "confirmar", "final": "N2", "revisor": "analista.n1.a", "motivo": "", "tempo_s": null}
-{"em": "2026-12-11T18:18:13+00:00", "evento": "DECISAO_HUMANA", "caso_id": "C032", "sugerido": "N2", "decisao": "corrigir", "final": "N1", "revisor": "analista.n1.a", "motivo": "o texto diz que NÃO há acordo; a IA não entendeu a negação", "tempo_s": null}
-{"em": "2026-12-11T18:18:13+00:00", "evento": "DECISAO_HUMANA", "caso_id": "C033", "sugerido": "N1", "decisao": "confirmar", "final": "N1", "revisor": "analista.n1.a", "motivo": "", "tempo_s": null}
-{"em": "2026-12-11T18:18:13+00:00", "evento": "DECISAO_HUMANA", "caso_id": "C034", "sugerido": "N2", "decisao": "confirmar", "final": "N2", "revisor": "analista.n1.a", "motivo": "", "tempo_s": null}
+{"em": "2026-12-11T18:34:40+00:00", "evento": "DECISAO_HUMANA", "caso_id": "C003", "sugerido": "N1", "decisao": "confirmar", "final": "N1", "revisor": "analista.app", "motivo": "", "tempo_s": "11.3"}
+{"em": "2026-12-11T18:34:40+00:00", "evento": "DECISAO_HUMANA", "caso_id": "C005", "sugerido": "N1", "decisao": "confirmar", "final": "N1", "revisor": "analista.app", "motivo": "", "tempo_s": "16.0"}
+{"em": "2026-12-11T18:34:40+00:00", "evento": "DECISAO_HUMANA", "caso_id": "C015", "sugerido": "N1", "decisao": "confirmar", "final": "N1", "revisor": "analista.app", "motivo": "", "tempo_s": "8.9"}
+{"em": "2026-12-11T18:34:40+00:00", "evento": "DECISAO_HUMANA", "caso_id": "C020", "sugerido": "N2", "decisao": "confirmar", "final": "N2", "revisor": "analista.app", "motivo": "", "tempo_s": "6.9"}
+{"em": "2026-12-11T18:34:40+00:00", "evento": "DECISAO_HUMANA", "caso_id": "C025", "sugerido": "N2", "decisao": "confirmar", "final": "N2", "revisor": "analista.app", "motivo": "", "tempo_s": "10.8"}
+{"em": "2026-12-11T18:34:40+00:00", "evento": "DECISAO_HUMANA", "caso_id": "C026", "sugerido": "N2", "decisao": "confirmar", "final": "N2", "revisor": "analista.app", "motivo": "", "tempo_s": "6.4"}
+{"em": "2026-12-11T18:34:40+00:00", "evento": "DECISAO_HUMANA", "caso_id": "C027", "sugerido": "N2", "decisao": "confirmar", "final": "N2", "revisor": "analista.app", "motivo": "", "tempo_s": "5.1"}
+{"em": "2026-12-11T18:34:40+00:00", "evento": "DECISAO_HUMANA", "caso_id": "C033", "sugerido": "N1", "decisao": "confirmar", "final": "N1", "revisor": "analista.app", "motivo": "", "tempo_s": "10.6"}
+{"em": "2026-12-11T18:34:40+00:00", "evento": "DECISAO_HUMANA", "caso_id": "C034", "sugerido": "N2", "decisao": "confirmar", "final": "N2", "revisor": "analista.app", "motivo": "", "tempo_s": "4.6"}
