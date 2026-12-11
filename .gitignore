@@ -2,3 +2,6 @@ __pycache__/
 .pytest_cache/
 .env
 *.pyc
+saidas/estado_app.json
+saidas/sem_decisoes.csv
+dados/resposta_chat.txt
