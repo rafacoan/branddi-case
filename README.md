@@ -95,7 +95,7 @@ pip install -r requirements.txt
 ## Passos exatos para executar
 
 ```bash
-# Tudo de uma vez (gera de novo as evidências em saidas/):
+# Tudo de uma vez (gera de novo as saídas em saidas/; não toca em evidencias/):
 python -m src.demo
 
 # 1. Contas de capacidade (cenários do case) e um dimensionamento a testar
@@ -172,6 +172,9 @@ $ python -m src.triagem sugerir
 Arquivos gerados: `sugestoes.json/.csv`, `fila_revisao.csv` (o que a pessoa precisa decidir),
 `decisoes.jsonl` (log de tudo), `integracao_sistema.json` (registros com chave de idempotência),
 `capacidade*.md`, `medicao/resultado.json`.
+
+**Evidências congeladas** (`evidencias/`): a rodada com o LLM real e a medição de tempo feita por uma pessoa. Nenhum
+comando as sobrescreve; `evidencias/README.md` diz como reproduzir cada resultado.
 
 ## Onde a pessoa decide
 

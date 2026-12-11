@@ -1,0 +1,52 @@
+{
+  "amostra": 34,
+  "provedor_ia": "gravado (Muse Spark, prompt v3, 2026-12-09)",
+  "criterios": {
+    "n2_perdidos_auto_max": 0,
+    "erro_auto_max_pct": 3.0,
+    "acuracia_final_min_pct": 97.0,
+    "toques_humanos_max_pct": 40.0,
+    "invalidos_devolvidos_min_pct": 100.0
+  },
+  "antes_v0": {
+    "acuracia_pct": 64.7,
+    "transferencias_indevidas_n2": 0,
+    "n2_perdidos": 8,
+    "invalidos_que_chegam_ao_analista": 4,
+    "toques_humanos_triagem": 34
+  },
+  "depois_v1": {
+    "auto_pct": 61.8,
+    "revisao_pct": 26.5,
+    "devolvidos": 4,
+    "erros_em_automatico": [],
+    "erro_auto_pct": 0.0,
+    "n2_perdidos_em_automatico": 0,
+    "sugestoes_corrigidas_pelo_humano": [],
+    "acuracia_sugestao_pct": 100.0,
+    "acuracia_final_pct": 100.0,
+    "pendentes_sem_decisao": [],
+    "transferencias_indevidas_n2": 0,
+    "invalidos_devolvidos_pct": 100.0,
+    "auditoria_amostral": 2,
+    "toques_humanos_triagem": 11,
+    "toques_humanos_pct_da_base": 32.4
+  },
+  "tempos": {
+    "status": "medido (1 pessoa, amostra pequena: não extrapolar)",
+    "casos_cronometrados_manual": 15,
+    "media_triagem_manual_s": 12.3,
+    "revisoes_cronometradas": 9,
+    "media_revisao_s": 7.3,
+    "segundos_humanos_amostra_antes": 419.0,
+    "segundos_humanos_amostra_depois": 81.0
+  },
+  "checks": {
+    "n2_perdidos_auto": true,
+    "erro_auto": true,
+    "acuracia_final": true,
+    "toques_humanos": true,
+    "invalidos": true
+  },
+  "veredito": "SUCESSO NA AMOSTRA: seguir para piloto controlado (não autoriza reduzir equipe)"
+}

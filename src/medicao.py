@@ -34,7 +34,7 @@ def _pct(a: float, b: float) -> float:
 
 def medir(casos_csv: Path = RAIZ / "dados" / "casos_amostra.csv",
           decisoes_csv: Path = RAIZ / "dados" / "revisao_exemplo.csv",
-          provedor: str = "simulado", pasta: Path = SAIDAS / "medicao") -> dict:
+          provedor: str = "simulado", pasta: Path = SAIDAS / "medicao", tempos_dir: Path = SAIDAS) -> dict:
     casos = carregar_casos(casos_csv)
     gab = {c["caso_id"]: c["gabarito_destino"] for c in casos}
     n = len(casos)
@@ -81,9 +81,8 @@ def medir(casos_csv: Path = RAIZ / "dados" / "casos_amostra.csv",
 
     # ---- tempos medidos (se a pessoa rodou os modos interativos)
     tempos = {"status": "não medido: rode 'python -m src.triagem manual' e 'revisar --interativo'"}
-    base = SAIDAS / "linha_base_manual.json"
-    rev = [s.get("tempo_revisao_s") for s in json.loads((SAIDAS / "sugestoes.json").read_text(encoding="utf-8"))
-           if s.get("tempo_revisao_s") is not None] if (SAIDAS / "sugestoes.json").exists() else []
+    base = tempos_dir / "linha_base_manual.json"
+    rev = [float(d["tempo_s"]) for d in carregar_casos(decisoes_csv) if d.get("tempo_s")]
     if base.exists() and rev:
         b = json.loads(base.read_text(encoding="utf-8"))
         med_b = sum(x["tempo_s"] for x in b) / len(b)
@@ -120,10 +119,12 @@ def main() -> None:
     ap.add_argument("--provedor", default="simulado")
     ap.add_argument("--decisoes", default=str(RAIZ / "dados" / "revisao_exemplo.csv"))
     ap.add_argument("--casos", default=str(RAIZ / "dados" / "casos_amostra.csv"))
+    ap.add_argument("--tempos", default=str(SAIDAS), help="pasta com linha_base_manual.json")
     args = ap.parse_args()
     from .llm import FalhaLLM
     try:
-        r = medir(casos_csv=Path(args.casos), provedor=args.provedor, decisoes_csv=Path(args.decisoes))
+        r = medir(casos_csv=Path(args.casos), provedor=args.provedor, decisoes_csv=Path(args.decisoes),
+                  tempos_dir=Path(args.tempos))
     except FalhaLLM as e:
         raise SystemExit(f"provedor de IA indisponível: {e}")
     a, d = r["antes_v0"], r["depois_v1"]

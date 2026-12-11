@@ -127,6 +127,37 @@ tempo no N1 precisa chegar antes do crescimento**, ou será preciso devolver gen
 
 ## 2. Redesenho do trabalho
 
+### 2.0 Fluxo atual e fluxo proposto
+
+```mermaid
+flowchart LR
+  subgraph Atual
+    A1[Caso entra] --> A2[Fila N1]
+    A2 --> A3[Analista N1 lê, confere evidência e classifica]
+    A3 -->|dado faltando| A4[Analista pede recaptura]
+    A3 -->|padrão| A5[Tratativa N1]
+    A3 -->|exceção ou dúvida| A6[Fila N2, sem critério de passagem]
+  end
+```
+
+```mermaid
+flowchart LR
+  subgraph Proposto
+    B1[Caso entra] --> B2{Dados válidos?}
+    B2 -->|não| B3[DEVOLVER ao monitoramento: não consome N1 nem N2]
+    B2 -->|sim| B4[Regras obrigatórias + sinais do LLM]
+    B4 -->|concordam e confiança alta| B5[AUTO_N1 com playbook]
+    B4 -->|regra obrigatória| B6[AUTO_N2 com pacote de passagem]
+    B4 -->|conflito, confiança baixa ou IA fora do ar| B7[Revisão humana no N1: confirma, corrige com motivo ou rejeita]
+    B7 --> B5
+    B7 --> B6
+    B5 -.auditoria 10%.-> B8[Qualidade]
+    B6 -.devolução com motivo.-> B7
+  end
+```
+
+Tudo o que é sugerido e decidido fica no registro de decisões. O kill switch manda todos os casos válidos para B7.
+
 ### 2.1 Fluxo escolhido: entrada e tratativa padrão de um caso no N1, até a passagem ao N2
 
 Fluxo atual (decomposição em atividades, tempos são [HIPÓTESE] coerentes com os 9 min por ação do case):

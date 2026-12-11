@@ -29,6 +29,19 @@ Trecho do prompt usado na etapa de IA do protótipo (completo em `prompts/triage
 > Você NÃO decide o destino final: as regras determinísticas e a revisão humana decidem.
 > [...] Atenção a negações: "não há acordo" é false.
 
+## Trechos das respostas do LLM real (Muse Spark via MCP)
+
+Mesma descrição, prompt v2 × prompt v3 (completas em `dados/respostas_llm_prompt_v2.json` e `_v3.json`):
+
+| Caso | Prompt | Sinais | Destino | Justificativa do LLM (trecho) |
+|---|---|---|---|---|
+| C002 (tênis falsificado a 30% do preço) | v2 | risco ao consumidor | N2 (0,8) | "Risco ao consumidor: 'por 30% do preço oficial, com fotos copiadas do site da marca' indica possível falsificação." |
+| C002 | v3 | nenhum | N1 (0,9) | "Preço baixo e fotos copiadas são tratativa padrão de propriedade intelectual e não indicam indução a pagamento ou entrega de dados." |
+| C032 ("Não há acordo nem parceria") | v2 e v3 | nenhum | N1 (0,9 e 0,95) | "Relação comercial ausente: 'Não há acordo nem parceria entre as empresas' confirma que não há acordo ativo." |
+
+O primeiro par mostra o efeito da definição corrigida. O segundo mostra a negação que a IA simulada (palavras-chave) errava
+e o LLM real acertou nas duas versões.
+
 ## Versão inicial × revisada: o que foi aceito, corrigido ou rejeitado
 
 | # | Versão inicial | Decisão | Versão revisada | Como verifiquei |

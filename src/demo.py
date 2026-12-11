@@ -1,4 +1,6 @@
-"""Roteiro da demonstração em um comando (gera de novo todas as evidências em saidas/).
+"""Demonstração em um comando: gera de novo as saídas em saidas/.
+
+Não toca em evidencias/ (execuções com LLM real e medição humana, que não se regeneram).
 
     python -m src.demo
 """

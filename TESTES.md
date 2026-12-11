@@ -77,6 +77,8 @@ automáticos sem erro, o que o squad piloto atinge em cerca de uma semana de sha
 
 ### Tempo (medido em 09/12/2026, prompt v3)
 
+Evidência congelada em `evidencias/2026-12-09_medicao_humana_prompt_v3/` (ver `evidencias/README.md` para reproduzir o resultado).
+
 | | Antes: triagem sem sugestão | Depois: revisão da sugestão |
 |---|---|---|
 | Decisões cronometradas | 15 | 9 |
@@ -109,7 +111,7 @@ Mesmo medido, será 1 pessoa e uma amostra pequena: serve para comparar, não pa
 ## 4b. Rodada com LLM real: Muse Spark via MCP, prompt v2 (09/12/2026)
 
 O agente analisou só as descrições, recebidas pelo servidor MCP (34 registradas, 0 recusadas). Mesmos casos, mesmas regras,
-mesmo limiar de confiança (0,85). Evidência: `dados/respostas_llm_prompt_v2.json`, `saidas/llm_real/`.
+mesmo limiar de confiança (0,85). Evidência: `dados/respostas_llm_prompt_v2.json`, `evidencias/2026-12-09_llm_real_muse/`.
 
 | Antes da revisão humana | IA simulada | LLM real (prompt v2) |
 |---|---|---|
@@ -124,7 +126,7 @@ mesmo limiar de confiança (0,85). Evidência: `dados/respostas_llm_prompt_v2.js
 para N1, e as regras R2/R3 seguraram C020, C023 e C024 quando o LLM disse N1). O critério de esforço falhou: 50% de
 toques humanos contra o limite de 40%.
 
-Diagnóstico pelo motivo de cada revisão (`saidas/llm_real/prompt_v2_triagem/sugestoes.json`):
+Diagnóstico pelo motivo de cada revisão (`evidencias/2026-12-09_llm_real_muse/prompt_v2_triagem/sugestoes.json`):
 
 | Causa | Casos | Leitura |
 |---|---|---|
@@ -143,7 +145,7 @@ Decisões:
 ## 4c. Reteste: prompt v3 na amostra e no conjunto de validação (09/12/2026)
 
 Mesmo agente (Muse Spark via MCP), 54 análises (34 da amostra + 20 novos), 0 recusadas. Regras e limiar (0,85) inalterados.
-Evidência: `dados/respostas_llm_prompt_v3.json`, `saidas/llm_real/`.
+Evidência: `dados/respostas_llm_prompt_v3.json`, `evidencias/2026-12-09_llm_real_muse/`.
 
 | Antes da revisão humana | Amostra: simulada | Amostra: v2 | **Amostra: v3** | Validação: simulada | **Validação: v3** |
 |---|---|---|---|---|---|

@@ -179,7 +179,7 @@ def medicao(provedor: str | None = None):
         dec = SAIDAS / "sem_decisoes.csv"
         dec.write_text(",".join(CAMPOS_DEC) + "\n", encoding="utf-8")
     try:
-        r = medir(casos_csv=_conj(ESTADO["conjunto"]), provedor=prov, decisoes_csv=dec)
+        r = medir(casos_csv=_conj(ESTADO["conjunto"]), provedor=prov, decisoes_csv=dec, tempos_dir=SAIDAS)
     except (FalhaLLM, KeyError) as e:
         raise HTTPException(400, f"provedor indisponível: {e}")
     r["fonte_decisoes"] = dec.name

@@ -237,6 +237,8 @@ function desenharTriagem() {
   $("#tabela").querySelectorAll("tr.clic").forEach(tr => tr.onclick = () => { focoCaso = tr.dataset.id; abrir("revisao"); });
 }
 $("#rodar").onclick = async () => {
+  const decididos = SUG.filter(s => s.status === "DECIDIDO").length;
+  if (decididos && !confirm(`Triar de novo descarta ${decididos} decisões humanas desta rodada (o registro de decisões é mantido). Continuar?`)) return;
   $("#msg-triagem").textContent = "Triando…";
   try { await api("/api/triagem", {method: "POST", body: {provedor: $("#provedor").value, conjunto: $("#conjunto").value}}); await carregarSug(); $("#msg-triagem").textContent = "Triagem concluída. Decisões anteriores foram descartadas."; }
   catch (e) { $("#msg-triagem").innerHTML = `<span class="erro">${esc(e.message)}</span>`; }
