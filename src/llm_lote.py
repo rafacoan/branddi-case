@@ -1,7 +1,7 @@
 """LLM real SEM API: monta um prompt único para colar num chat de LLM e importa a resposta.
 
     python -m src.llm_lote exportar                 # gera saidas/llm_lote_prompt.md
-    (cole o conteúdo num chat NOVO de LLM, sem contexto deste projeto; salve a resposta JSON em dados/respostas_llm.json)
+    (cole o conteúdo num chat NOVO de LLM, sem contexto deste projeto; salve a resposta inteira em dados/resposta_chat.txt)
     python -m src.llm_lote importar --modelo "nome do modelo" --data 2026-12-10
     python -m src.triagem sugerir --provedor gravado
     python -m src.medicao --provedor gravado
@@ -56,15 +56,22 @@ def main(argv: list[str] | None = None) -> None:
     e = sub.add_parser("exportar")
     e.add_argument("--entrada", default=str(RAIZ / "dados" / "casos_amostra.csv"))
     i = sub.add_parser("importar")
-    i.add_argument("--arquivo", default=str(RESPOSTAS), help="resposta colada do chat (texto com a lista JSON)")
+    i.add_argument("--arquivo", default=str(RAIZ / "dados" / "resposta_chat.txt"),
+                   help="resposta colada do chat (texto com a lista JSON)")
+    i.add_argument("--forcar", action="store_true", help="sobrescrever respostas já gravadas para esta versão do prompt")
     i.add_argument("--modelo", required=True)
     i.add_argument("--data", required=True)
     a = ap.parse_args(argv)
     if a.cmd == "exportar":
         p = exportar(Path(a.entrada), SAIDAS / "llm_lote_prompt.md")
-        print(f"prompt gerado em {p}: cole num chat novo e salve a resposta em {RESPOSTAS}")
+        print(f"prompt gerado em {p}: cole num chat novo e salve a resposta em dados/resposta_chat.txt")
     else:
         r = importar(Path(a.arquivo).read_text(encoding="utf-8"), a.modelo, a.data)
+        if RESPOSTAS.exists() and not a.forcar:
+            raise SystemExit(f"{RESPOSTAS.name} já existe (respostas desta versão do prompt). Nada foi gravado. "
+                             "Use --forcar para substituir.")
+        if not r["respostas"]:
+            raise SystemExit("nenhuma resposta válida na entrada. Nada foi gravado.")
         RESPOSTAS.write_text(json.dumps(r, ensure_ascii=False, indent=2), encoding="utf-8")
         print(f"{len(r['respostas'])} respostas válidas | inválidas: {r['invalidas'] or 'nenhuma'}")
 

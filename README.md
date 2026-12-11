@@ -15,8 +15,9 @@ não foi comprovado. Detalhes em [PROJETO.md](PROJETO.md).
    com um LLM, trava conflitos para revisão humana e entrega `AUTO_N1`, `AUTO_N2`, `REVISAO` ou `DEVOLVER`,
    com playbook, pacote de passagem para o N2, log de decisões e exportação idempotente.
 
-Por que este recorte: protege o gargalo (N2) de transferências indevidas e de casos com dados ruins, e gera os dados
-de tempo e de esforço humano que o piloto precisa antes de qualquer redução de equipe.
+Por que este recorte: o gargalo é o N2, e a triagem decide o que chega lá. Na amostra, ela não deixou nenhum caso de N2
+sair sozinho para o N1, barrou dado inválido antes da fila e deixou visível o esforço humano que sobra, que é o dado que
+falta para decidir equipe. Redução de transferências indevidas ao N2 não foi demonstrada: na amostra não havia nenhuma.
 
 ## Aplicação web (recomendado para a demonstração)
 
@@ -38,7 +39,7 @@ O interruptor "Automação ligada" é o kill switch.
 ## Integração com um agente de IA via MCP
 
 `src/mcp_server.py` expõe a triagem como servidor MCP. Quem chama é o agente (ex.: Muse): ele lê os casos, analisa com o próprio
-modelo e registra a análise. O servidor valida cada resposta com o mesmo contrato JSON e grava em `dados/respostas_llm.json`;
+modelo e registra a análise. O servidor valida cada resposta com o mesmo contrato JSON e grava em `dados/respostas_llm_prompt_vN.json` (N = versão do prompt);
 a aplicação usa essas respostas como fonte "LLM real" (provedor `gravado`). O agente nunca decide o destino final.
 
 | Ferramenta | O que faz |
@@ -54,7 +55,7 @@ python -m src.mcp_server --http --porta 8765  # Streamable HTTP, para expor por 
 ```
 
 Fluxo usado com um agente em nuvem: o agente clona o repositório, sobe o servidor por stdio na própria máquina, analisa os
-casos, faz commit de `dados/respostas_llm.json` e envia por push. Localmente: `git pull` e, na aplicação, escolher a fonte
+casos, faz commit de `dados/respostas_llm_prompt_vN.json` e envia por push. Localmente: `git pull` e, na aplicação, escolher a fonte
 "LLM real". Integração com o sistema próprio continua simulada.
 
 ## Estrutura
@@ -72,7 +73,7 @@ src/llm_lote.py            exporta prompt em lote e importa a resposta de um cha
 src/medicao.py             comparação antes/depois com critérios fixados antes do teste
 src/dados_ficticios.py     gera dados/casos_amostra.csv (34) e dados/casos_volume.csv (960)
 dados/revisao_exemplo.csv  decisões humanas de exemplo (confirmar/corrigir)
-tests/                     33 testes automatizados
+tests/                     34 testes automatizados
 saidas/                    evidências de execução (relatórios, sugestões, log, exportação, medição)
 ```
 
@@ -128,7 +129,8 @@ python -m src.medicao --casos dados/casos_validacao.csv        # conjunto de val
 ```bash
 python -m src.llm_lote exportar          # gera saidas/llm_lote_prompt.md (sem o gabarito)
 # cole o conteúdo num chat NOVO de LLM, sem contexto deste projeto,
-# e salve a resposta inteira em dados/respostas_llm.json
+# e salve a resposta inteira em dados/resposta_chat.txt
+# (o importar grava em dados/respostas_llm_prompt_vN.json e não sobrescreve um arquivo existente sem --forcar)
 python -m src.llm_lote importar --modelo "nome do modelo" --data AAAA-MM-DD
 python -m src.triagem sugerir --provedor gravado
 python -m src.triagem revisar --interativo        # salva saidas/revisao_decisoes.csv
@@ -188,7 +190,8 @@ comando as sobrescreve; `evidencias/README.md` diz como reproduzir cada resultad
   Há uma rodada com LLM real (Muse Spark via MCP, prompt v2), documentada em TESTES.md 4b; ela reprovou no critério de esforço
   e originou o prompt v3; o reteste do v3, inclusive em 20 casos novos, está em TESTES.md 4c.
 - Dados, gabarito e decisões humanas de exemplo são fictícios e escritos pelo autor: há viés; a validação real é o piloto.
-- Tempo humano ainda não medido (modos cronometrados disponíveis). Nenhum número da amostra é extrapolado para a operação.
+- Tempo humano medido por uma pessoa, numa tela simplificada (TESTES.md, seção Tempo); a primeira medição foi invalidada.
+  Nenhum número da amostra é extrapolado para a operação.
 - Integração com o sistema próprio simulada por arquivo; sem autenticação, filas reais ou concorrência.
 - A espera em fila é estimada por FIFO (fila ÷ capacidade); no piloto, medir a idade real dos casos.
 

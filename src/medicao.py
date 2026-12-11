@@ -57,7 +57,8 @@ def medir(casos_csv: Path = RAIZ / "dados" / "casos_amostra.csv",
     sug = [triar(c, prov, cfg) for c in casos]
     auto = [s for s in sug if s["status"].startswith("AUTO_")]
     revis = [s for s in sug if s["status"] == "REVISAO"]
-    aplicar_decisoes(sug, carregar_casos(decisoes_csv), pasta)
+    ignoradas: list[str] = []
+    aplicar_decisoes(sug, carregar_casos(decisoes_csv), pasta, cfg, ignoradas=ignoradas)
     final = {s["caso_id"]: s.get("destino_final") for s in sug}
     erros_auto = [s["caso_id"] for s in auto if s["destino_final"] != gab[s["caso_id"]]]
     invalidos = [k for k in gab if gab[k] == "DEVOLVER"]
@@ -72,6 +73,7 @@ def medir(casos_csv: Path = RAIZ / "dados" / "casos_amostra.csv",
         "acuracia_sugestao_pct": _pct(sum(s["destino_sugerido"] == gab[s["caso_id"]] for s in sug), n),
         "acuracia_final_pct": _pct(sum(final[k] == gab[k] for k in gab), n),
         "pendentes_sem_decisao": [k for k in gab if not final[k]],
+        "decisoes_ignoradas": ignoradas,
         "transferencias_indevidas_n2": sum(final[k] == "N2" and gab[k] == "N1" for k in gab),
         "invalidos_devolvidos_pct": _pct(sum(final[k] == "DEVOLVER" for k in invalidos), len(invalidos)),
         "auditoria_amostral": sum(1 for s in sug if s.get("auditoria")),
@@ -87,11 +89,32 @@ def medir(casos_csv: Path = RAIZ / "dados" / "casos_amostra.csv",
         b = json.loads(base.read_text(encoding="utf-8"))
         med_b = sum(x["tempo_s"] for x in b) / len(b)
         med_r = sum(rev) / len(rev)
+        acerto_b = sum(x["destino"] == gab.get(x["caso_id"]) for x in b)
+        revisados = [s for s in sug if s.get("decisao_humana")]
+        acerto_r = sum(s["destino_final"] == gab[s["caso_id"]] for s in revisados)
         tempos = {"status": "medido (1 pessoa, amostra pequena: não extrapolar)",
                   "casos_cronometrados_manual": len(b), "media_triagem_manual_s": round(med_b, 1),
+                  "acerto_linha_base": f"{acerto_b} de {len(b)}",
+                  "categorias_linha_base": {g: sum(gab.get(x["caso_id"]) == g for x in b) for g in ("N1", "N2", "DEVOLVER")},
+                  "decisoes_manuais_abaixo_de_2s": sum(x["tempo_s"] < 2 for x in b),
                   "revisoes_cronometradas": len(rev), "media_revisao_s": round(med_r, 1),
+                  "acerto_revisao": f"{acerto_r} de {len(revisados)}",
+                  "revisoes_abaixo_de_2s": sum(t < 2 for t in rev),
                   "segundos_humanos_amostra_antes": round(med_b * n, 0),
                   "segundos_humanos_amostra_depois": round(med_r * depois["toques_humanos_triagem"], 0)}
+        # Checagem de validade da MEDIÇÃO (não é critério de sucesso da solução): uma linha de base que erra
+        # a maioria dos casos, ou que só tem uma categoria, não serve para comparar tempo.
+        cats = [g for g, q in tempos["categorias_linha_base"].items() if q]
+        problemas = []
+        if acerto_b < 0.7 * len(b):
+            problemas.append(f"linha de base acertou só {acerto_b} de {len(b)}")
+        if len(cats) < 2:
+            problemas.append("linha de base com uma só categoria de caso")
+        tempos["comparacao_valida"] = not problemas
+        if problemas:
+            tempos["status"] = "medição INVÁLIDA para comparar tempo: " + "; ".join(problemas)
+            tempos.pop("segundos_humanos_amostra_antes")
+            tempos.pop("segundos_humanos_amostra_depois")
 
     c = CRITERIOS
     checks = {

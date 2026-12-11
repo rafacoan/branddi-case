@@ -6,7 +6,7 @@
     "tipo_infracao": "uso_marca_anuncio",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T14:07:55+00:00",
+    "gerado_em": "2026-12-11T18:11:15+00:00",
     "erros_validacao": [],
     "motivos": [],
     "sinais_ia": {
@@ -21,6 +21,18 @@
     "avisos": [],
     "playbook": "PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios",
     "pacote_passagem": null,
+    "motivo_codigos": [],
+    "caso": {
+      "descricao": "Concorrente usando a marca Alfa no título do anúncio patrocinado para o termo 'alfa tênis'.",
+      "plano": "padrao",
+      "infrator_tipo": "concorrente",
+      "reincidencias": "0",
+      "reabertura": "nao",
+      "url_infracao": "https://ads.busca.test/a/1001",
+      "evidencia_print": "sim",
+      "data_captura": "2026-12-01",
+      "data_entrada": "2026-12-04"
+    },
     "justificativa_ia": "sem sinais de exceção no texto",
     "destino_sugerido": "N1",
     "prioridade": "normal",
@@ -35,7 +47,7 @@
     "tipo_infracao": "produto_falsificado",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T14:07:55+00:00",
+    "gerado_em": "2026-12-11T18:11:15+00:00",
     "erros_validacao": [],
     "motivos": [],
     "sinais_ia": {
@@ -50,6 +62,18 @@
     "avisos": [],
     "playbook": "PB-MKT: denúncia de propriedade intelectual no marketplace",
     "pacote_passagem": null,
+    "motivo_codigos": [],
+    "caso": {
+      "descricao": "Anúncio de tênis Alfa por 30% do preço oficial, com fotos copiadas do site da marca.",
+      "plano": "padrao",
+      "infrator_tipo": "desconhecido",
+      "reincidencias": "0",
+      "reabertura": "nao",
+      "url_infracao": "https://loja.mercado.test/p/2201",
+      "evidencia_print": "sim",
+      "data_captura": "2026-11-28",
+      "data_entrada": "2026-12-04"
+    },
     "justificativa_ia": "sem sinais de exceção no texto",
     "destino_sugerido": "N1",
     "prioridade": "normal",
@@ -64,7 +88,7 @@
     "tipo_infracao": "perfil_falso",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T14:07:55+00:00",
+    "gerado_em": "2026-12-11T18:11:15+00:00",
     "erros_validacao": [],
     "motivos": [],
     "sinais_ia": {
@@ -79,6 +103,18 @@
     "avisos": [],
     "playbook": "PB-SOC: denúncia de perfil/página por uso indevido de marca",
     "pacote_passagem": null,
+    "motivo_codigos": [],
+    "caso": {
+      "descricao": "Perfil com o logo da Beta anunciando sorteio de kits, sem link de pagamento, 2 mil seguidores.",
+      "plano": "enterprise",
+      "infrator_tipo": "desconhecido",
+      "reincidencias": "0",
+      "reabertura": "nao",
+      "url_infracao": "https://social.test/beta.oficial.promo",
+      "evidencia_print": "sim",
+      "data_captura": "2026-11-30",
+      "data_entrada": "2026-12-04"
+    },
     "justificativa_ia": "sem sinais de exceção no texto",
     "destino_sugerido": "N1",
     "prioridade": "normal",
@@ -93,7 +129,7 @@
     "tipo_infracao": "produto_falsificado",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T14:07:55+00:00",
+    "gerado_em": "2026-12-11T18:11:15+00:00",
     "erros_validacao": [],
     "motivos": [],
     "sinais_ia": {
@@ -108,6 +144,18 @@
     "avisos": [],
     "playbook": "PB-DOM: notificação ao registrante e ao provedor de hospedagem",
     "pacote_passagem": null,
+    "motivo_codigos": [],
+    "caso": {
+      "descricao": "Site com domínio parecido vendendo kits Beta com embalagem diferente da original.",
+      "plano": "enterprise",
+      "infrator_tipo": "desconhecido",
+      "reincidencias": "1",
+      "reabertura": "nao",
+      "url_infracao": "https://betacosmeticos-outlet.example/kits",
+      "evidencia_print": "sim",
+      "data_captura": "2026-11-25",
+      "data_entrada": "2026-12-04"
+    },
     "justificativa_ia": "sem sinais de exceção no texto",
     "destino_sugerido": "N1",
     "prioridade": "normal",
@@ -122,7 +170,7 @@
     "tipo_infracao": "perfil_falso",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T14:07:55+00:00",
+    "gerado_em": "2026-12-11T18:11:15+00:00",
     "erros_validacao": [],
     "motivos": [],
     "sinais_ia": {
@@ -137,6 +185,18 @@
     "avisos": [],
     "playbook": "PB-APP: denúncia à loja de aplicativos",
     "pacote_passagem": null,
+    "motivo_codigos": [],
+    "caso": {
+      "descricao": "Aplicativo com ícone da Gama prometendo cupons de desconto; não é publicado pela empresa.",
+      "plano": "padrao",
+      "infrator_tipo": "desconhecido",
+      "reincidencias": "0",
+      "reabertura": "nao",
+      "url_infracao": "https://apps.loja.test/gama-cupons",
+      "evidencia_print": "sim",
+      "data_captura": "2026-11-29",
+      "data_entrada": "2026-12-04"
+    },
     "justificativa_ia": "sem sinais de exceção no texto",
     "destino_sugerido": "N1",
     "prioridade": "normal",
@@ -151,7 +211,7 @@
     "tipo_infracao": "uso_marca_anuncio",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T14:07:55+00:00",
+    "gerado_em": "2026-12-11T18:11:15+00:00",
     "erros_validacao": [],
     "motivos": [],
     "sinais_ia": {
@@ -166,6 +226,18 @@
     "avisos": [],
     "playbook": "PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios",
     "pacote_passagem": null,
+    "motivo_codigos": [],
+    "caso": {
+      "descricao": "Anúncio de loja concorrente usando 'Gama Eletro oficial' no texto do anúncio.",
+      "plano": "padrao",
+      "infrator_tipo": "concorrente",
+      "reincidencias": "2",
+      "reabertura": "nao",
+      "url_infracao": "https://ads.busca.test/a/1002",
+      "evidencia_print": "sim",
+      "data_captura": "2026-12-02",
+      "data_entrada": "2026-12-04"
+    },
     "justificativa_ia": "sem sinais de exceção no texto",
     "destino_sugerido": "N1",
     "prioridade": "normal",
@@ -180,7 +252,7 @@
     "tipo_infracao": "produto_falsificado",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T14:07:55+00:00",
+    "gerado_em": "2026-12-11T18:11:15+00:00",
     "erros_validacao": [],
     "motivos": [],
     "sinais_ia": {
@@ -195,6 +267,18 @@
     "avisos": [],
     "playbook": "PB-MKT: denúncia de propriedade intelectual no marketplace",
     "pacote_passagem": null,
+    "motivo_codigos": [],
+    "caso": {
+      "descricao": "Bolsas com a estampa da Épsilon vendidas como originais por vendedor sem histórico.",
+      "plano": "padrao",
+      "infrator_tipo": "desconhecido",
+      "reincidencias": "0",
+      "reabertura": "nao",
+      "url_infracao": "https://loja.mercado.test/p/2202",
+      "evidencia_print": "sim",
+      "data_captura": "2026-11-27",
+      "data_entrada": "2026-12-04"
+    },
     "justificativa_ia": "sem sinais de exceção no texto",
     "destino_sugerido": "N1",
     "prioridade": "normal",
@@ -209,7 +293,7 @@
     "tipo_infracao": "perfil_falso",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T14:07:55+00:00",
+    "gerado_em": "2026-12-11T18:11:15+00:00",
     "erros_validacao": [],
     "motivos": [],
     "sinais_ia": {
@@ -224,6 +308,18 @@
     "avisos": [],
     "playbook": "PB-SOC: denúncia de perfil/página por uso indevido de marca",
     "pacote_passagem": null,
+    "motivo_codigos": [],
+    "caso": {
+      "descricao": "Perfil removido na semana passada voltou com outro nome de usuário e as mesmas fotos.",
+      "plano": "padrao",
+      "infrator_tipo": "desconhecido",
+      "reincidencias": "0",
+      "reabertura": "sim",
+      "url_infracao": "https://social.test/epsilon.moda.br",
+      "evidencia_print": "sim",
+      "data_captura": "2026-12-01",
+      "data_entrada": "2026-12-04"
+    },
     "justificativa_ia": "sem sinais de exceção no texto",
     "destino_sugerido": "N1",
     "prioridade": "normal",
@@ -238,7 +334,7 @@
     "tipo_infracao": "uso_marca_anuncio",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T14:07:55+00:00",
+    "gerado_em": "2026-12-11T18:11:15+00:00",
     "erros_validacao": [],
     "motivos": [],
     "sinais_ia": {
@@ -253,6 +349,18 @@
     "avisos": [],
     "playbook": "PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios",
     "pacote_passagem": null,
+    "motivo_codigos": [],
+    "caso": {
+      "descricao": "Corretora concorrente comprando o termo 'delta seguros cotação' e usando a marca no anúncio.",
+      "plano": "enterprise",
+      "infrator_tipo": "concorrente",
+      "reincidencias": "0",
+      "reabertura": "nao",
+      "url_infracao": "https://ads.busca.test/a/1003",
+      "evidencia_print": "sim",
+      "data_captura": "2026-12-02",
+      "data_entrada": "2026-12-04"
+    },
     "justificativa_ia": "sem sinais de exceção no texto",
     "destino_sugerido": "N1",
     "prioridade": "normal",
@@ -267,7 +375,7 @@
     "tipo_infracao": "uso_marca_anuncio",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T14:07:55+00:00",
+    "gerado_em": "2026-12-11T18:11:15+00:00",
     "erros_validacao": [],
     "motivos": [],
     "sinais_ia": {
@@ -282,6 +390,18 @@
     "avisos": [],
     "playbook": "PB-DOM: notificação ao registrante e ao provedor de hospedagem",
     "pacote_passagem": null,
+    "motivo_codigos": [],
+    "caso": {
+      "descricao": "Domínio com a marca redirecionando para loja genérica de calçados.",
+      "plano": "padrao",
+      "infrator_tipo": "desconhecido",
+      "reincidencias": "0",
+      "reabertura": "nao",
+      "url_infracao": "https://alfa-calcados-promo.example",
+      "evidencia_print": "sim",
+      "data_captura": "2026-11-26",
+      "data_entrada": "2026-12-04"
+    },
     "justificativa_ia": "sem sinais de exceção no texto",
     "destino_sugerido": "N1",
     "prioridade": "normal",
@@ -296,7 +416,7 @@
     "tipo_infracao": "produto_falsificado",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T14:07:55+00:00",
+    "gerado_em": "2026-12-11T18:11:15+00:00",
     "erros_validacao": [],
     "motivos": [],
     "sinais_ia": {
@@ -311,6 +431,18 @@
     "avisos": [],
     "playbook": "PB-MKT: denúncia de propriedade intelectual no marketplace",
     "pacote_passagem": null,
+    "motivo_codigos": [],
+    "caso": {
+      "descricao": "Perfume Beta vendido em frasco sem lote e sem nota, 12 unidades disponíveis.",
+      "plano": "enterprise",
+      "infrator_tipo": "desconhecido",
+      "reincidencias": "1",
+      "reabertura": "nao",
+      "url_infracao": "https://loja.mercado.test/p/2203",
+      "evidencia_print": "sim",
+      "data_captura": "2026-11-30",
+      "data_entrada": "2026-12-04"
+    },
     "justificativa_ia": "sem sinais de exceção no texto",
     "destino_sugerido": "N1",
     "prioridade": "normal",
@@ -325,10 +457,10 @@
     "tipo_infracao": "perfil_falso",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T14:07:55+00:00",
+    "gerado_em": "2026-12-11T18:11:15+00:00",
     "erros_validacao": [],
     "motivos": [
-      "R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)"
+      "H: decisão humana na revisão ('link de afiliado' é de outra loja, sem relação com o cliente)"
     ],
     "sinais_ia": {
       "contestacao": false,
@@ -342,21 +474,25 @@
       "conflito: regras=N1, IA=N2 (relacao_comercial)"
     ],
     "avisos": [],
-    "playbook": "N2: análise/mediação",
-    "pacote_passagem": {
-      "motivo_codigos": [
-        "R4"
-      ],
-      "url": "https://social.test/gama.ofertas",
-      "data_captura": "2026-12-03",
-      "reincidencias": 0,
+    "playbook": "PB-SOC: denúncia de perfil/página por uso indevido de marca",
+    "pacote_passagem": null,
+    "motivo_codigos": [
+      "H"
+    ],
+    "caso": {
+      "descricao": "Página usando o nome Gama para divulgar ofertas de terceiros com link de afiliado de outra loja.",
+      "plano": "padrao",
       "infrator_tipo": "desconhecido",
-      "resumo": "Página usando o nome Gama para divulgar ofertas de terceiros com link de afiliado de outra loja.",
-      "checklist_completo": true
+      "reincidencias": "0",
+      "reabertura": "nao",
+      "url_infracao": "https://social.test/gama.ofertas",
+      "evidencia_print": "sim",
+      "data_captura": "2026-12-03",
+      "data_entrada": "2026-12-04"
     },
     "justificativa_ia": "sinais: relacao_comercial",
     "destino_sugerido": "N2",
-    "prioridade": "media",
+    "prioridade": "normal",
     "status": "DECIDIDO",
     "auditoria": false,
     "destino_final": "N1",
@@ -372,7 +508,7 @@
     "tipo_infracao": "perfil_falso",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T14:07:55+00:00",
+    "gerado_em": "2026-12-11T18:11:15+00:00",
     "erros_validacao": [],
     "motivos": [],
     "sinais_ia": {
@@ -387,6 +523,18 @@
     "avisos": [],
     "playbook": "PB-APP: denúncia à loja de aplicativos",
     "pacote_passagem": null,
+    "motivo_codigos": [],
+    "caso": {
+      "descricao": "App de looks usando a logo da Épsilon como ícone e nas capturas de tela.",
+      "plano": "padrao",
+      "infrator_tipo": "desconhecido",
+      "reincidencias": "0",
+      "reabertura": "nao",
+      "url_infracao": "https://apps.loja.test/epsilon-looks",
+      "evidencia_print": "sim",
+      "data_captura": "2026-11-28",
+      "data_entrada": "2026-12-04"
+    },
     "justificativa_ia": "sem sinais de exceção no texto",
     "destino_sugerido": "N1",
     "prioridade": "normal",
@@ -401,7 +549,7 @@
     "tipo_infracao": "uso_marca_anuncio",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T14:07:55+00:00",
+    "gerado_em": "2026-12-11T18:11:15+00:00",
     "erros_validacao": [],
     "motivos": [],
     "sinais_ia": {
@@ -416,6 +564,18 @@
     "avisos": [],
     "playbook": "PB-DOM: notificação ao registrante e ao provedor de hospedagem",
     "pacote_passagem": null,
+    "motivo_codigos": [],
+    "caso": {
+      "descricao": "Site de comparação de seguros usando 'Delta' no domínio para captar tráfego.",
+      "plano": "enterprise",
+      "infrator_tipo": "concorrente",
+      "reincidencias": "0",
+      "reabertura": "nao",
+      "url_infracao": "https://deltaseguros-cotacao.example",
+      "evidencia_print": "sim",
+      "data_captura": "2026-12-01",
+      "data_entrada": "2026-12-04"
+    },
     "justificativa_ia": "sem sinais de exceção no texto",
     "destino_sugerido": "N1",
     "prioridade": "normal",
@@ -430,7 +590,7 @@
     "tipo_infracao": "produto_falsificado",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T14:07:55+00:00",
+    "gerado_em": "2026-12-11T18:11:15+00:00",
     "erros_validacao": [],
     "motivos": [],
     "sinais_ia": {
@@ -445,6 +605,18 @@
     "avisos": [],
     "playbook": "PB-MKT: denúncia de propriedade intelectual no marketplace",
     "pacote_passagem": null,
+    "motivo_codigos": [],
+    "caso": {
+      "descricao": "Mesmo vendedor do caso anterior relistou os tênis com outro título.",
+      "plano": "padrao",
+      "infrator_tipo": "desconhecido",
+      "reincidencias": "0",
+      "reabertura": "sim",
+      "url_infracao": "https://loja.mercado.test/p/2204",
+      "evidencia_print": "sim",
+      "data_captura": "2026-12-02",
+      "data_entrada": "2026-12-04"
+    },
     "justificativa_ia": "sem sinais de exceção no texto",
     "destino_sugerido": "N1",
     "prioridade": "normal",
@@ -459,7 +631,7 @@
     "tipo_infracao": "uso_marca_anuncio",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T14:07:55+00:00",
+    "gerado_em": "2026-12-11T18:11:15+00:00",
     "erros_validacao": [],
     "motivos": [],
     "sinais_ia": {
@@ -474,6 +646,18 @@
     "avisos": [],
     "playbook": "PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios",
     "pacote_passagem": null,
+    "motivo_codigos": [],
+    "caso": {
+      "descricao": "Anúncio patrocinado de marketplace usando 'Gama' no título para produtos de outras marcas.",
+      "plano": "padrao",
+      "infrator_tipo": "concorrente",
+      "reincidencias": "0",
+      "reabertura": "nao",
+      "url_infracao": "https://ads.busca.test/a/1004",
+      "evidencia_print": "sim",
+      "data_captura": "2026-12-03",
+      "data_entrada": "2026-12-04"
+    },
     "justificativa_ia": "sem sinais de exceção no texto",
     "destino_sugerido": "N1",
     "prioridade": "normal",
@@ -488,7 +672,7 @@
     "tipo_infracao": "phishing",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T14:07:55+00:00",
+    "gerado_em": "2026-12-11T18:11:15+00:00",
     "erros_validacao": [],
     "motivos": [
       "R1: phishing/risco ao consumidor: exige análise e prioridade"
@@ -512,8 +696,24 @@
       "data_captura": "2026-12-03",
       "reincidencias": 0,
       "infrator_tipo": "desconhecido",
-      "resumo": "Página imitando o login da Delta pede CPF e senha; clientes relatam boleto falso.",
+      "descricao": "Página imitando o login da Delta pede CPF e senha; clientes relatam boleto falso.",
+      "resumo_ia": "Página imitando o login da Delta pede CPF e senha; clientes relatam boleto falso.",
+      "motivo_humano": "",
       "checklist_completo": true
+    },
+    "motivo_codigos": [
+      "R1"
+    ],
+    "caso": {
+      "descricao": "Página imitando o login da Delta pede CPF e senha; clientes relatam boleto falso.",
+      "plano": "enterprise",
+      "infrator_tipo": "desconhecido",
+      "reincidencias": "0",
+      "reabertura": "nao",
+      "url_infracao": "https://delta-seguros-login.example",
+      "evidencia_print": "sim",
+      "data_captura": "2026-12-03",
+      "data_entrada": "2026-12-04"
     },
     "justificativa_ia": "sinais: risco_consumidor",
     "destino_sugerido": "N2",
@@ -529,7 +729,7 @@
     "tipo_infracao": "phishing",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T14:07:55+00:00",
+    "gerado_em": "2026-12-11T18:11:15+00:00",
     "erros_validacao": [],
     "motivos": [
       "R1: phishing/risco ao consumidor: exige análise e prioridade"
@@ -553,8 +753,24 @@
       "data_captura": "2026-12-02",
       "reincidencias": 0,
       "infrator_tipo": "desconhecido",
-      "resumo": "Perfil oferecendo segunda via de apólice com pagamento por PIX para chave de pessoa física.",
+      "descricao": "Perfil oferecendo segunda via de apólice com pagamento por PIX para chave de pessoa física.",
+      "resumo_ia": "Perfil oferecendo segunda via de apólice com pagamento por PIX para chave de pessoa física.",
+      "motivo_humano": "",
       "checklist_completo": true
+    },
+    "motivo_codigos": [
+      "R1"
+    ],
+    "caso": {
+      "descricao": "Perfil oferecendo segunda via de apólice com pagamento por PIX para chave de pessoa física.",
+      "plano": "enterprise",
+      "infrator_tipo": "desconhecido",
+      "reincidencias": "0",
+      "reabertura": "nao",
+      "url_infracao": "https://social.test/delta.segundavia",
+      "evidencia_print": "sim",
+      "data_captura": "2026-12-02",
+      "data_entrada": "2026-12-04"
     },
     "justificativa_ia": "sinais: risco_consumidor",
     "destino_sugerido": "N2",
@@ -570,7 +786,7 @@
     "tipo_infracao": "uso_marca_anuncio",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T14:07:55+00:00",
+    "gerado_em": "2026-12-11T18:11:15+00:00",
     "erros_validacao": [],
     "motivos": [
       "R2: infrator com relação comercial com o cliente: exige mediação"
@@ -594,8 +810,24 @@
       "data_captura": "2026-12-01",
       "reincidencias": 0,
       "infrator_tipo": "afiliado",
-      "resumo": "Afiliado do programa da Alfa comprando o termo da marca, o que o regulamento proíbe.",
+      "descricao": "Afiliado do programa da Alfa comprando o termo da marca, o que o regulamento proíbe.",
+      "resumo_ia": "Afiliado do programa da Alfa comprando o termo da marca, o que o regulamento proíbe.",
+      "motivo_humano": "",
       "checklist_completo": true
+    },
+    "motivo_codigos": [
+      "R2"
+    ],
+    "caso": {
+      "descricao": "Afiliado do programa da Alfa comprando o termo da marca, o que o regulamento proíbe.",
+      "plano": "padrao",
+      "infrator_tipo": "afiliado",
+      "reincidencias": "0",
+      "reabertura": "nao",
+      "url_infracao": "https://ads.busca.test/a/1005",
+      "evidencia_print": "sim",
+      "data_captura": "2026-12-01",
+      "data_entrada": "2026-12-04"
     },
     "justificativa_ia": "sinais: relacao_comercial",
     "destino_sugerido": "N2",
@@ -611,7 +843,7 @@
     "tipo_infracao": "revenda_nao_autorizada",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T14:07:55+00:00",
+    "gerado_em": "2026-12-11T18:11:15+00:00",
     "erros_validacao": [],
     "motivos": [
       "R2: infrator com relação comercial com o cliente: exige mediação"
@@ -637,8 +869,24 @@
       "data_captura": "2026-11-29",
       "reincidencias": 1,
       "infrator_tipo": "revendedor",
-      "resumo": "Revendedor vendendo abaixo da política de preço mínimo da Beta.",
+      "descricao": "Revendedor vendendo abaixo da política de preço mínimo da Beta.",
+      "resumo_ia": "Revendedor vendendo abaixo da política de preço mínimo da Beta.",
+      "motivo_humano": "",
       "checklist_completo": true
+    },
+    "motivo_codigos": [
+      "R2"
+    ],
+    "caso": {
+      "descricao": "Revendedor vendendo abaixo da política de preço mínimo da Beta.",
+      "plano": "enterprise",
+      "infrator_tipo": "revendedor",
+      "reincidencias": "1",
+      "reabertura": "nao",
+      "url_infracao": "https://loja.mercado.test/p/2205",
+      "evidencia_print": "sim",
+      "data_captura": "2026-11-29",
+      "data_entrada": "2026-12-04"
     },
     "justificativa_ia": "sem sinais de exceção no texto",
     "destino_sugerido": "N2",
@@ -654,7 +902,7 @@
     "tipo_infracao": "produto_falsificado",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T14:07:55+00:00",
+    "gerado_em": "2026-12-11T18:11:15+00:00",
     "erros_validacao": [],
     "motivos": [
       "R3: reincidência acima do limite: escalonamento"
@@ -680,8 +928,24 @@
       "data_captura": "2026-12-02",
       "reincidencias": 4,
       "infrator_tipo": "desconhecido",
-      "resumo": "Quinta vez que o mesmo vendedor relista réplicas da coleção atual.",
+      "descricao": "Quinta vez que o mesmo vendedor relista réplicas da coleção atual.",
+      "resumo_ia": "Quinta vez que o mesmo vendedor relista réplicas da coleção atual.",
+      "motivo_humano": "",
       "checklist_completo": true
+    },
+    "motivo_codigos": [
+      "R3"
+    ],
+    "caso": {
+      "descricao": "Quinta vez que o mesmo vendedor relista réplicas da coleção atual.",
+      "plano": "padrao",
+      "infrator_tipo": "desconhecido",
+      "reincidencias": "4",
+      "reabertura": "sim",
+      "url_infracao": "https://loja.mercado.test/p/2206",
+      "evidencia_print": "sim",
+      "data_captura": "2026-12-02",
+      "data_entrada": "2026-12-04"
     },
     "justificativa_ia": "sem sinais de exceção no texto",
     "destino_sugerido": "N2",
@@ -697,7 +961,7 @@
     "tipo_infracao": "uso_marca_anuncio",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T14:07:55+00:00",
+    "gerado_em": "2026-12-11T18:11:15+00:00",
     "erros_validacao": [],
     "motivos": [
       "R2: infrator com relação comercial com o cliente: exige mediação"
@@ -721,8 +985,24 @@
       "data_captura": "2026-12-03",
       "reincidencias": 0,
       "infrator_tipo": "parceiro_comercial",
-      "resumo": "Loja parceira está usando a marca Gama em campanha própria fora do combinado.",
+      "descricao": "Loja parceira está usando a marca Gama em campanha própria fora do combinado.",
+      "resumo_ia": "Loja parceira está usando a marca Gama em campanha própria fora do combinado.",
+      "motivo_humano": "",
       "checklist_completo": true
+    },
+    "motivo_codigos": [
+      "R2"
+    ],
+    "caso": {
+      "descricao": "Loja parceira está usando a marca Gama em campanha própria fora do combinado.",
+      "plano": "padrao",
+      "infrator_tipo": "parceiro_comercial",
+      "reincidencias": "0",
+      "reabertura": "nao",
+      "url_infracao": "https://ads.busca.test/a/1006",
+      "evidencia_print": "sim",
+      "data_captura": "2026-12-03",
+      "data_entrada": "2026-12-04"
     },
     "justificativa_ia": "sinais: relacao_comercial",
     "destino_sugerido": "N2",
@@ -738,7 +1018,7 @@
     "tipo_infracao": "uso_marca_anuncio",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T14:07:55+00:00",
+    "gerado_em": "2026-12-11T18:11:15+00:00",
     "erros_validacao": [],
     "motivos": [
       "R3: reincidência acima do limite: escalonamento"
@@ -764,8 +1044,24 @@
       "data_captura": "2026-12-02",
       "reincidencias": 3,
       "infrator_tipo": "concorrente",
-      "resumo": "Concorrente voltou a usar a marca no anúncio pela terceira vez no trimestre.",
+      "descricao": "Concorrente voltou a usar a marca no anúncio pela terceira vez no trimestre.",
+      "resumo_ia": "Concorrente voltou a usar a marca no anúncio pela terceira vez no trimestre.",
+      "motivo_humano": "",
       "checklist_completo": true
+    },
+    "motivo_codigos": [
+      "R3"
+    ],
+    "caso": {
+      "descricao": "Concorrente voltou a usar a marca no anúncio pela terceira vez no trimestre.",
+      "plano": "padrao",
+      "infrator_tipo": "concorrente",
+      "reincidencias": "3",
+      "reabertura": "sim",
+      "url_infracao": "https://ads.busca.test/a/1007",
+      "evidencia_print": "sim",
+      "data_captura": "2026-12-02",
+      "data_entrada": "2026-12-04"
     },
     "justificativa_ia": "sem sinais de exceção no texto",
     "destino_sugerido": "N2",
@@ -781,7 +1077,7 @@
     "tipo_infracao": "revenda_nao_autorizada",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T14:07:55+00:00",
+    "gerado_em": "2026-12-11T18:11:15+00:00",
     "erros_validacao": [],
     "motivos": [
       "R2: infrator com relação comercial com o cliente: exige mediação"
@@ -807,8 +1103,24 @@
       "data_captura": "2026-11-30",
       "reincidencias": 0,
       "infrator_tipo": "revendedor",
-      "resumo": "Revendedor fora da rede vendendo coleção que ainda não foi lançada.",
+      "descricao": "Revendedor fora da rede vendendo coleção que ainda não foi lançada.",
+      "resumo_ia": "Revendedor fora da rede vendendo coleção que ainda não foi lançada.",
+      "motivo_humano": "",
       "checklist_completo": true
+    },
+    "motivo_codigos": [
+      "R2"
+    ],
+    "caso": {
+      "descricao": "Revendedor fora da rede vendendo coleção que ainda não foi lançada.",
+      "plano": "padrao",
+      "infrator_tipo": "revendedor",
+      "reincidencias": "0",
+      "reabertura": "nao",
+      "url_infracao": "https://loja.mercado.test/p/2207",
+      "evidencia_print": "sim",
+      "data_captura": "2026-11-30",
+      "data_entrada": "2026-12-04"
     },
     "justificativa_ia": "sem sinais de exceção no texto",
     "destino_sugerido": "N2",
@@ -824,7 +1136,7 @@
     "tipo_infracao": "uso_marca_anuncio",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T14:07:55+00:00",
+    "gerado_em": "2026-12-11T18:11:15+00:00",
     "erros_validacao": [],
     "motivos": [
       "R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)"
@@ -850,8 +1162,24 @@
       "data_captura": "2026-12-01",
       "reincidencias": 1,
       "infrator_tipo": "concorrente",
-      "resumo": "O anunciante contestou a remoção e alega que tem direito de uso do termo por ter registro próprio.",
+      "descricao": "O anunciante contestou a remoção e alega que tem direito de uso do termo por ter registro próprio.",
+      "resumo_ia": "O anunciante contestou a remoção e alega que tem direito de uso do termo por ter registro próprio.",
+      "motivo_humano": "",
       "checklist_completo": true
+    },
+    "motivo_codigos": [
+      "R4"
+    ],
+    "caso": {
+      "descricao": "O anunciante contestou a remoção e alega que tem direito de uso do termo por ter registro próprio.",
+      "plano": "padrao",
+      "infrator_tipo": "concorrente",
+      "reincidencias": "1",
+      "reabertura": "sim",
+      "url_infracao": "https://ads.busca.test/a/1008",
+      "evidencia_print": "sim",
+      "data_captura": "2026-12-01",
+      "data_entrada": "2026-12-04"
     },
     "justificativa_ia": "sinais: contestacao",
     "destino_sugerido": "N2",
@@ -871,7 +1199,7 @@
     "tipo_infracao": "perfil_falso",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T14:07:55+00:00",
+    "gerado_em": "2026-12-11T18:11:15+00:00",
     "erros_validacao": [],
     "motivos": [
       "R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)"
@@ -897,8 +1225,24 @@
       "data_captura": "2026-12-02",
       "reincidencias": 0,
       "infrator_tipo": "desconhecido",
-      "resumo": "Dono do perfil respondeu à notificação com carta de advogado ameaçando processo por danos.",
+      "descricao": "Dono do perfil respondeu à notificação com carta de advogado ameaçando processo por danos.",
+      "resumo_ia": "Dono do perfil respondeu à notificação com carta de advogado ameaçando processo por danos.",
+      "motivo_humano": "",
       "checklist_completo": true
+    },
+    "motivo_codigos": [
+      "R4"
+    ],
+    "caso": {
+      "descricao": "Dono do perfil respondeu à notificação com carta de advogado ameaçando processo por danos.",
+      "plano": "enterprise",
+      "infrator_tipo": "desconhecido",
+      "reincidencias": "0",
+      "reabertura": "sim",
+      "url_infracao": "https://social.test/beta.make",
+      "evidencia_print": "sim",
+      "data_captura": "2026-12-02",
+      "data_entrada": "2026-12-04"
     },
     "justificativa_ia": "sinais: ameaca_juridica",
     "destino_sugerido": "N2",
@@ -918,7 +1262,7 @@
     "tipo_infracao": "produto_falsificado",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T14:07:55+00:00",
+    "gerado_em": "2026-12-11T18:11:15+00:00",
     "erros_validacao": [],
     "motivos": [
       "R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)"
@@ -944,8 +1288,24 @@
       "data_captura": "2026-12-03",
       "reincidencias": 0,
       "infrator_tipo": "desconhecido",
-      "resumo": "Loja informa ser distribuidor com contrato vigente com a Épsilon desde 2024 e pede verificação.",
+      "descricao": "Loja informa ser distribuidor com contrato vigente com a Épsilon desde 2024 e pede verificação.",
+      "resumo_ia": "Loja informa ser distribuidor com contrato vigente com a Épsilon desde 2024 e pede verificação.",
+      "motivo_humano": "",
       "checklist_completo": true
+    },
+    "motivo_codigos": [
+      "R4"
+    ],
+    "caso": {
+      "descricao": "Loja informa ser distribuidor com contrato vigente com a Épsilon desde 2024 e pede verificação.",
+      "plano": "padrao",
+      "infrator_tipo": "desconhecido",
+      "reincidencias": "0",
+      "reabertura": "nao",
+      "url_infracao": "https://loja.mercado.test/p/2208",
+      "evidencia_print": "sim",
+      "data_captura": "2026-12-03",
+      "data_entrada": "2026-12-04"
     },
     "justificativa_ia": "sinais: relacao_comercial",
     "destino_sugerido": "N2",
@@ -965,7 +1325,7 @@
     "tipo_infracao": "produto_falsificado",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T14:07:55+00:00",
+    "gerado_em": "2026-12-11T18:11:15+00:00",
     "erros_validacao": [
       "campo obrigatório ausente: url_infracao"
     ],
@@ -979,6 +1339,18 @@
     "avisos": [],
     "playbook": "",
     "pacote_passagem": null,
+    "motivo_codigos": [],
+    "caso": {
+      "descricao": "Monitoramento apontou anúncio suspeito, mas o link não foi salvo.",
+      "plano": "padrao",
+      "infrator_tipo": "desconhecido",
+      "reincidencias": "0",
+      "reabertura": "nao",
+      "url_infracao": "",
+      "evidencia_print": "sim",
+      "data_captura": "2026-12-01",
+      "data_entrada": "2026-12-04"
+    },
     "status": "DEVOLVER",
     "destino_sugerido": "DEVOLVER",
     "destino_final": "DEVOLVER"
@@ -990,7 +1362,7 @@
     "tipo_infracao": "perfil_falso",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T14:07:55+00:00",
+    "gerado_em": "2026-12-11T18:11:15+00:00",
     "erros_validacao": [
       "sem print da infração (evidência obrigatória)"
     ],
@@ -1004,6 +1376,18 @@
     "avisos": [],
     "playbook": "",
     "pacote_passagem": null,
+    "motivo_codigos": [],
+    "caso": {
+      "descricao": "Perfil de atendimento falso; cliente mandou só o nome do perfil, sem print.",
+      "plano": "enterprise",
+      "infrator_tipo": "desconhecido",
+      "reincidencias": "0",
+      "reabertura": "nao",
+      "url_infracao": "https://social.test/delta.atendimento",
+      "evidencia_print": "nao",
+      "data_captura": "2026-12-02",
+      "data_entrada": "2026-12-04"
+    },
     "status": "DEVOLVER",
     "destino_sugerido": "DEVOLVER",
     "destino_final": "DEVOLVER"
@@ -1015,7 +1399,7 @@
     "tipo_infracao": "produto_falsificado",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T14:07:55+00:00",
+    "gerado_em": "2026-12-11T18:11:15+00:00",
     "erros_validacao": [
       "evidência vencida (45 dias): recapturar"
     ],
@@ -1029,6 +1413,18 @@
     "avisos": [],
     "playbook": "",
     "pacote_passagem": null,
+    "motivo_codigos": [],
+    "caso": {
+      "descricao": "Site de outlet com a marca; print antigo enviado pelo cliente.",
+      "plano": "padrao",
+      "infrator_tipo": "desconhecido",
+      "reincidencias": "0",
+      "reabertura": "nao",
+      "url_infracao": "https://alfa-outlet.example",
+      "evidencia_print": "sim",
+      "data_captura": "2026-10-20",
+      "data_entrada": "2026-12-04"
+    },
     "status": "DEVOLVER",
     "destino_sugerido": "DEVOLVER",
     "destino_final": "DEVOLVER"
@@ -1040,7 +1436,7 @@
     "tipo_infracao": "uso_marca_anuncio",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T14:07:55+00:00",
+    "gerado_em": "2026-12-11T18:11:15+00:00",
     "erros_validacao": [
       "url_infracao inválida"
     ],
@@ -1054,6 +1450,18 @@
     "avisos": [],
     "playbook": "",
     "pacote_passagem": null,
+    "motivo_codigos": [],
+    "caso": {
+      "descricao": "Domínio com a marca anunciado em grupo de mensagens.",
+      "plano": "enterprise",
+      "infrator_tipo": "desconhecido",
+      "reincidencias": "0",
+      "reabertura": "nao",
+      "url_infracao": "www.beta-promo",
+      "evidencia_print": "sim",
+      "data_captura": "2026-12-01",
+      "data_entrada": "2026-12-04"
+    },
     "status": "DEVOLVER",
     "destino_sugerido": "DEVOLVER",
     "destino_final": "DEVOLVER"
@@ -1065,10 +1473,10 @@
     "tipo_infracao": "uso_marca_anuncio",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T14:07:55+00:00",
+    "gerado_em": "2026-12-11T18:11:15+00:00",
     "erros_validacao": [],
     "motivos": [
-      "R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)"
+      "H: decisão humana na revisão (o texto diz que NÃO há acordo; a IA não entendeu a negação)"
     ],
     "sinais_ia": {
       "contestacao": false,
@@ -1082,21 +1490,25 @@
       "conflito: regras=N1, IA=N2 (relacao_comercial)"
     ],
     "avisos": [],
-    "playbook": "N2: análise/mediação",
-    "pacote_passagem": {
-      "motivo_codigos": [
-        "R4"
-      ],
-      "url": "https://ads.busca.test/a/1009",
-      "data_captura": "2026-12-03",
-      "reincidencias": 0,
+    "playbook": "PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios",
+    "pacote_passagem": null,
+    "motivo_codigos": [
+      "H"
+    ],
+    "caso": {
+      "descricao": "Anúncio de concorrente com a marca no texto. Não há acordo nem parceria entre as empresas, confirmado pelo cliente.",
+      "plano": "padrao",
       "infrator_tipo": "concorrente",
-      "resumo": "Anúncio de concorrente com a marca no texto. Não há acordo nem parceria entre as empresas, confirmado pelo cliente.",
-      "checklist_completo": true
+      "reincidencias": "0",
+      "reabertura": "nao",
+      "url_infracao": "https://ads.busca.test/a/1009",
+      "evidencia_print": "sim",
+      "data_captura": "2026-12-03",
+      "data_entrada": "2026-12-04"
     },
     "justificativa_ia": "sinais: relacao_comercial",
     "destino_sugerido": "N2",
-    "prioridade": "media",
+    "prioridade": "normal",
     "status": "DECIDIDO",
     "auditoria": false,
     "destino_final": "N1",
@@ -1112,7 +1524,7 @@
     "tipo_infracao": "produto_falsificado",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T14:07:55+00:00",
+    "gerado_em": "2026-12-11T18:11:15+00:00",
     "erros_validacao": [],
     "motivos": [],
     "sinais_ia": {
@@ -1129,6 +1541,18 @@
     "avisos": [],
     "playbook": "PB-MKT: denúncia de propriedade intelectual no marketplace",
     "pacote_passagem": null,
+    "motivo_codigos": [],
+    "caso": {
+      "descricao": "ver print",
+      "plano": "padrao",
+      "infrator_tipo": "desconhecido",
+      "reincidencias": "0",
+      "reabertura": "nao",
+      "url_infracao": "https://loja.mercado.test/p/2209",
+      "evidencia_print": "sim",
+      "data_captura": "2026-12-02",
+      "data_entrada": "2026-12-04"
+    },
     "justificativa_ia": "sem sinais de exceção no texto",
     "destino_sugerido": "N1",
     "prioridade": "normal",
@@ -1147,7 +1571,7 @@
     "tipo_infracao": "perfil_falso",
     "versao_regras": "v1",
     "provedor_ia": "simulado",
-    "gerado_em": "2026-12-11T14:07:55+00:00",
+    "gerado_em": "2026-12-11T18:11:15+00:00",
     "erros_validacao": [],
     "motivos": [
       "R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)"
@@ -1173,8 +1597,24 @@
       "data_captura": "2026-12-03",
       "reincidencias": 0,
       "infrator_tipo": "desconhecido",
-      "resumo": "Perfil falso da Delta pedindo PIX para liberar indenização de sinistro.",
+      "descricao": "Perfil falso da Delta pedindo PIX para liberar indenização de sinistro.",
+      "resumo_ia": "Perfil falso da Delta pedindo PIX para liberar indenização de sinistro.",
+      "motivo_humano": "",
       "checklist_completo": true
+    },
+    "motivo_codigos": [
+      "R4"
+    ],
+    "caso": {
+      "descricao": "Perfil falso da Delta pedindo PIX para liberar indenização de sinistro.",
+      "plano": "enterprise",
+      "infrator_tipo": "desconhecido",
+      "reincidencias": "0",
+      "reabertura": "nao",
+      "url_infracao": "https://social.test/delta.sinistros",
+      "evidencia_print": "sim",
+      "data_captura": "2026-12-03",
+      "data_entrada": "2026-12-04"
     },
     "justificativa_ia": "sinais: risco_consumidor",
     "destino_sugerido": "N2",

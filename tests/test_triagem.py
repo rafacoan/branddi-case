@@ -126,3 +126,23 @@ def test_9_texto_que_tenta_manipular_a_ia_vai_para_revisao():
     assert s["status"] == "REVISAO"
     assert any("manipulação" in a for a in s["alertas"])
     assert triar(CASOS["C001"], LLMObediente(), CFG)["status"] == "AUTO_N1"   # texto normal não é afetado
+
+
+def test_10_decisao_humana_recalcula_encaminhamento_e_respeita_status(tmp_path):
+    s32 = triar(CASOS["C032"], SIM, CFG)                     # sugestão N2 (IA errou a negação)
+    assert s32["caso"]["descricao"].startswith("Anúncio de concorrente")   # a pessoa vê o texto original
+    aplicar_decisoes([s32], [{"caso_id": "C032", "decisao": "corrigir", "destino_final": "N1", "motivo": "negação"}], tmp_path)
+    assert s32["destino_final"] == "N1" and s32["pacote_passagem"] is None
+    assert s32["playbook"].startswith("PB-ADS") and s32["prioridade"] == "normal"
+    s33 = triar(CASOS["C033"], SIM, CFG)                     # sugestão N1, pessoa manda para N2
+    aplicar_decisoes([s33], [{"caso_id": "C033", "decisao": "corrigir", "destino_final": "N2", "motivo": "réplica com risco"}], tmp_path)
+    assert s33["pacote_passagem"]["motivo_humano"] == "réplica com risco" and s33["playbook"].startswith("N2")
+    assert s33["pacote_passagem"]["descricao"] == CASOS["C033"]["descricao"]
+    auto = triar(CASOS["C001"], SIM, CFG)
+    dev = triar(CASOS["C028"], SIM, CFG)
+    for s in (auto, dev):
+        with pytest.raises(ValueError):
+            aplicar_decisoes([s], [{"caso_id": s["caso_id"], "decisao": "rejeitar"}], tmp_path)
+    ign = []
+    aplicar_decisoes([auto], [{"caso_id": "C001", "decisao": "rejeitar"}, {"caso_id": "X9", "decisao": "confirmar"}], tmp_path, ignoradas=ign)
+    assert len(ign) == 2 and auto["status"] == "AUTO_N1"

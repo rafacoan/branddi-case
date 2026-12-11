@@ -10,7 +10,7 @@
     "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-11T14:07:55+00:00",
+    "exportado_em": "2026-12-11T18:11:15+00:00",
     "historico": []
   },
   {
@@ -24,7 +24,7 @@
     "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-11T14:07:55+00:00",
+    "exportado_em": "2026-12-11T18:11:15+00:00",
     "historico": []
   },
   {
@@ -38,7 +38,7 @@
     "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-11T14:07:55+00:00",
+    "exportado_em": "2026-12-11T18:11:15+00:00",
     "historico": []
   },
   {
@@ -52,7 +52,7 @@
     "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-11T14:07:55+00:00",
+    "exportado_em": "2026-12-11T18:11:15+00:00",
     "historico": []
   },
   {
@@ -66,7 +66,7 @@
     "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-11T14:07:55+00:00",
+    "exportado_em": "2026-12-11T18:11:15+00:00",
     "historico": []
   },
   {
@@ -80,7 +80,7 @@
     "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-11T14:07:55+00:00",
+    "exportado_em": "2026-12-11T18:11:15+00:00",
     "historico": []
   },
   {
@@ -94,7 +94,7 @@
     "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-11T14:07:55+00:00",
+    "exportado_em": "2026-12-11T18:11:15+00:00",
     "historico": []
   },
   {
@@ -108,7 +108,7 @@
     "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-11T14:07:55+00:00",
+    "exportado_em": "2026-12-11T18:11:15+00:00",
     "historico": []
   },
   {
@@ -122,7 +122,7 @@
     "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-11T14:07:55+00:00",
+    "exportado_em": "2026-12-11T18:11:15+00:00",
     "historico": []
   },
   {
@@ -136,7 +136,7 @@
     "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-11T14:07:55+00:00",
+    "exportado_em": "2026-12-11T18:11:15+00:00",
     "historico": []
   },
   {
@@ -150,33 +150,23 @@
     "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-11T14:07:55+00:00",
+    "exportado_em": "2026-12-11T18:11:15+00:00",
     "historico": []
   },
   {
     "chave_idempotencia": "9d89773572ba3a77",
     "caso_id": "C012",
     "fila": "N1",
-    "playbook": "N2: análise/mediação",
-    "prioridade": "media",
+    "playbook": "PB-SOC: denúncia de perfil/página por uso indevido de marca",
+    "prioridade": "normal",
     "motivos": [
-      "R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)"
+      "H: decisão humana na revisão ('link de afiliado' é de outra loja, sem relação com o cliente)"
     ],
-    "pacote_passagem": {
-      "motivo_codigos": [
-        "R4"
-      ],
-      "url": "https://social.test/gama.ofertas",
-      "data_captura": "2026-12-03",
-      "reincidencias": 0,
-      "infrator_tipo": "desconhecido",
-      "resumo": "Página usando o nome Gama para divulgar ofertas de terceiros com link de afiliado de outra loja.",
-      "checklist_completo": true
-    },
+    "pacote_passagem": null,
     "versao_regras": "v1",
     "decisao": "corrigir",
     "revisor": "analista.n1.a",
-    "exportado_em": "2026-12-11T14:07:55+00:00",
+    "exportado_em": "2026-12-11T18:11:15+00:00",
     "historico": []
   },
   {
@@ -190,7 +180,7 @@
     "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-11T14:07:55+00:00",
+    "exportado_em": "2026-12-11T18:11:15+00:00",
     "historico": []
   },
   {
@@ -204,7 +194,7 @@
     "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-11T14:07:55+00:00",
+    "exportado_em": "2026-12-11T18:11:15+00:00",
     "historico": []
   },
   {
@@ -218,7 +208,7 @@
     "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-11T14:07:55+00:00",
+    "exportado_em": "2026-12-11T18:11:15+00:00",
     "historico": []
   },
   {
@@ -232,7 +222,7 @@
     "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-11T14:07:55+00:00",
+    "exportado_em": "2026-12-11T18:11:15+00:00",
     "historico": []
   },
   {
@@ -252,13 +242,15 @@
       "data_captura": "2026-12-03",
       "reincidencias": 0,
       "infrator_tipo": "desconhecido",
-      "resumo": "Página imitando o login da Delta pede CPF e senha; clientes relatam boleto falso.",
+      "descricao": "Página imitando o login da Delta pede CPF e senha; clientes relatam boleto falso.",
+      "resumo_ia": "Página imitando o login da Delta pede CPF e senha; clientes relatam boleto falso.",
+      "motivo_humano": "",
       "checklist_completo": true
     },
     "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-11T14:07:55+00:00",
+    "exportado_em": "2026-12-11T18:11:15+00:00",
     "historico": []
   },
   {
@@ -278,13 +270,15 @@
       "data_captura": "2026-12-02",
       "reincidencias": 0,
       "infrator_tipo": "desconhecido",
-      "resumo": "Perfil oferecendo segunda via de apólice com pagamento por PIX para chave de pessoa física.",
+      "descricao": "Perfil oferecendo segunda via de apólice com pagamento por PIX para chave de pessoa física.",
+      "resumo_ia": "Perfil oferecendo segunda via de apólice com pagamento por PIX para chave de pessoa física.",
+      "motivo_humano": "",
       "checklist_completo": true
     },
     "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-11T14:07:55+00:00",
+    "exportado_em": "2026-12-11T18:11:15+00:00",
     "historico": []
   },
   {
@@ -304,13 +298,15 @@
       "data_captura": "2026-12-01",
       "reincidencias": 0,
       "infrator_tipo": "afiliado",
-      "resumo": "Afiliado do programa da Alfa comprando o termo da marca, o que o regulamento proíbe.",
+      "descricao": "Afiliado do programa da Alfa comprando o termo da marca, o que o regulamento proíbe.",
+      "resumo_ia": "Afiliado do programa da Alfa comprando o termo da marca, o que o regulamento proíbe.",
+      "motivo_humano": "",
       "checklist_completo": true
     },
     "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-11T14:07:55+00:00",
+    "exportado_em": "2026-12-11T18:11:15+00:00",
     "historico": []
   },
   {
@@ -330,13 +326,15 @@
       "data_captura": "2026-11-29",
       "reincidencias": 1,
       "infrator_tipo": "revendedor",
-      "resumo": "Revendedor vendendo abaixo da política de preço mínimo da Beta.",
+      "descricao": "Revendedor vendendo abaixo da política de preço mínimo da Beta.",
+      "resumo_ia": "Revendedor vendendo abaixo da política de preço mínimo da Beta.",
+      "motivo_humano": "",
       "checklist_completo": true
     },
     "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-11T14:07:55+00:00",
+    "exportado_em": "2026-12-11T18:11:15+00:00",
     "historico": []
   },
   {
@@ -356,13 +354,15 @@
       "data_captura": "2026-12-02",
       "reincidencias": 4,
       "infrator_tipo": "desconhecido",
-      "resumo": "Quinta vez que o mesmo vendedor relista réplicas da coleção atual.",
+      "descricao": "Quinta vez que o mesmo vendedor relista réplicas da coleção atual.",
+      "resumo_ia": "Quinta vez que o mesmo vendedor relista réplicas da coleção atual.",
+      "motivo_humano": "",
       "checklist_completo": true
     },
     "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-11T14:07:55+00:00",
+    "exportado_em": "2026-12-11T18:11:15+00:00",
     "historico": []
   },
   {
@@ -382,13 +382,15 @@
       "data_captura": "2026-12-03",
       "reincidencias": 0,
       "infrator_tipo": "parceiro_comercial",
-      "resumo": "Loja parceira está usando a marca Gama em campanha própria fora do combinado.",
+      "descricao": "Loja parceira está usando a marca Gama em campanha própria fora do combinado.",
+      "resumo_ia": "Loja parceira está usando a marca Gama em campanha própria fora do combinado.",
+      "motivo_humano": "",
       "checklist_completo": true
     },
     "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-11T14:07:55+00:00",
+    "exportado_em": "2026-12-11T18:11:15+00:00",
     "historico": []
   },
   {
@@ -408,13 +410,15 @@
       "data_captura": "2026-12-02",
       "reincidencias": 3,
       "infrator_tipo": "concorrente",
-      "resumo": "Concorrente voltou a usar a marca no anúncio pela terceira vez no trimestre.",
+      "descricao": "Concorrente voltou a usar a marca no anúncio pela terceira vez no trimestre.",
+      "resumo_ia": "Concorrente voltou a usar a marca no anúncio pela terceira vez no trimestre.",
+      "motivo_humano": "",
       "checklist_completo": true
     },
     "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-11T14:07:55+00:00",
+    "exportado_em": "2026-12-11T18:11:15+00:00",
     "historico": []
   },
   {
@@ -434,13 +438,15 @@
       "data_captura": "2026-11-30",
       "reincidencias": 0,
       "infrator_tipo": "revendedor",
-      "resumo": "Revendedor fora da rede vendendo coleção que ainda não foi lançada.",
+      "descricao": "Revendedor fora da rede vendendo coleção que ainda não foi lançada.",
+      "resumo_ia": "Revendedor fora da rede vendendo coleção que ainda não foi lançada.",
+      "motivo_humano": "",
       "checklist_completo": true
     },
     "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-11T14:07:55+00:00",
+    "exportado_em": "2026-12-11T18:11:15+00:00",
     "historico": []
   },
   {
@@ -460,13 +466,15 @@
       "data_captura": "2026-12-01",
       "reincidencias": 1,
       "infrator_tipo": "concorrente",
-      "resumo": "O anunciante contestou a remoção e alega que tem direito de uso do termo por ter registro próprio.",
+      "descricao": "O anunciante contestou a remoção e alega que tem direito de uso do termo por ter registro próprio.",
+      "resumo_ia": "O anunciante contestou a remoção e alega que tem direito de uso do termo por ter registro próprio.",
+      "motivo_humano": "",
       "checklist_completo": true
     },
     "versao_regras": "v1",
     "decisao": "confirmar",
     "revisor": "analista.n1.a",
-    "exportado_em": "2026-12-11T14:07:55+00:00",
+    "exportado_em": "2026-12-11T18:11:15+00:00",
     "historico": []
   },
   {
@@ -486,13 +494,15 @@
       "data_captura": "2026-12-02",
       "reincidencias": 0,
       "infrator_tipo": "desconhecido",
-      "resumo": "Dono do perfil respondeu à notificação com carta de advogado ameaçando processo por danos.",
+      "descricao": "Dono do perfil respondeu à notificação com carta de advogado ameaçando processo por danos.",
+      "resumo_ia": "Dono do perfil respondeu à notificação com carta de advogado ameaçando processo por danos.",
+      "motivo_humano": "",
       "checklist_completo": true
     },
     "versao_regras": "v1",
     "decisao": "confirmar",
     "revisor": "analista.n1.a",
-    "exportado_em": "2026-12-11T14:07:55+00:00",
+    "exportado_em": "2026-12-11T18:11:15+00:00",
     "historico": []
   },
   {
@@ -512,13 +522,15 @@
       "data_captura": "2026-12-03",
       "reincidencias": 0,
       "infrator_tipo": "desconhecido",
-      "resumo": "Loja informa ser distribuidor com contrato vigente com a Épsilon desde 2024 e pede verificação.",
+      "descricao": "Loja informa ser distribuidor com contrato vigente com a Épsilon desde 2024 e pede verificação.",
+      "resumo_ia": "Loja informa ser distribuidor com contrato vigente com a Épsilon desde 2024 e pede verificação.",
+      "motivo_humano": "",
       "checklist_completo": true
     },
     "versao_regras": "v1",
     "decisao": "confirmar",
     "revisor": "analista.n1.a",
-    "exportado_em": "2026-12-11T14:07:55+00:00",
+    "exportado_em": "2026-12-11T18:11:15+00:00",
     "historico": []
   },
   {
@@ -532,7 +544,7 @@
     "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-11T14:07:55+00:00",
+    "exportado_em": "2026-12-11T18:11:15+00:00",
     "historico": []
   },
   {
@@ -546,7 +558,7 @@
     "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-11T14:07:55+00:00",
+    "exportado_em": "2026-12-11T18:11:15+00:00",
     "historico": []
   },
   {
@@ -560,7 +572,7 @@
     "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-11T14:07:55+00:00",
+    "exportado_em": "2026-12-11T18:11:15+00:00",
     "historico": []
   },
   {
@@ -574,33 +586,23 @@
     "versao_regras": "v1",
     "decisao": "automatica",
     "revisor": "",
-    "exportado_em": "2026-12-11T14:07:55+00:00",
+    "exportado_em": "2026-12-11T18:11:15+00:00",
     "historico": []
   },
   {
     "chave_idempotencia": "f04e3f678e4970f7",
     "caso_id": "C032",
     "fila": "N1",
-    "playbook": "N2: análise/mediação",
-    "prioridade": "media",
+    "playbook": "PB-ADS: notificação ao anunciante + denúncia de marca na plataforma de anúncios",
+    "prioridade": "normal",
     "motivos": [
-      "R4: sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)"
+      "H: decisão humana na revisão (o texto diz que NÃO há acordo; a IA não entendeu a negação)"
     ],
-    "pacote_passagem": {
-      "motivo_codigos": [
-        "R4"
-      ],
-      "url": "https://ads.busca.test/a/1009",
-      "data_captura": "2026-12-03",
-      "reincidencias": 0,
-      "infrator_tipo": "concorrente",
-      "resumo": "Anúncio de concorrente com a marca no texto. Não há acordo nem parceria entre as empresas, confirmado pelo cliente.",
-      "checklist_completo": true
-    },
+    "pacote_passagem": null,
     "versao_regras": "v1",
     "decisao": "corrigir",
     "revisor": "analista.n1.a",
-    "exportado_em": "2026-12-11T14:07:55+00:00",
+    "exportado_em": "2026-12-11T18:11:15+00:00",
     "historico": []
   },
   {
@@ -614,7 +616,7 @@
     "versao_regras": "v1",
     "decisao": "confirmar",
     "revisor": "analista.n1.a",
-    "exportado_em": "2026-12-11T14:07:55+00:00",
+    "exportado_em": "2026-12-11T18:11:15+00:00",
     "historico": []
   },
   {
@@ -634,13 +636,15 @@
       "data_captura": "2026-12-03",
       "reincidencias": 0,
       "infrator_tipo": "desconhecido",
-      "resumo": "Perfil falso da Delta pedindo PIX para liberar indenização de sinistro.",
+      "descricao": "Perfil falso da Delta pedindo PIX para liberar indenização de sinistro.",
+      "resumo_ia": "Perfil falso da Delta pedindo PIX para liberar indenização de sinistro.",
+      "motivo_humano": "",
       "checklist_completo": true
     },
     "versao_regras": "v1",
     "decisao": "confirmar",
     "revisor": "analista.n1.a",
-    "exportado_em": "2026-12-11T14:07:55+00:00",
+    "exportado_em": "2026-12-11T18:11:15+00:00",
     "historico": []
   }
 ]

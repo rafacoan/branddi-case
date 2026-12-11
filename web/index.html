@@ -257,15 +257,16 @@ function proximoCaso() {
   focoCaso = null;
   if (!s) { clearInterval(relogio); $("#caso-atual").innerHTML = `<div class="bloco vazio">${SUG.length ? "Fila vazia. Todos os casos em revisão foram decididos. Veja o resultado em <b>Antes e depois</b>." : "Rode a triagem para gerar a fila."}</div>`; return; }
   const d = s.destino_sugerido, n2 = d === "N2", sinais = Object.entries(s.sinais_ia || {}).filter(([, v]) => v).map(([k]) => k.replace("_", " "));
-  const p = s.pacote_passagem || {};
+  const c = s.caso || {};
   $("#caso-atual").innerHTML = `<div class="bloco">
     <div class="linha" style="justify-content:space-between"><div><b style="font-size:18px">${esc(s.caso_id)}</b> <span class="mut">${esc(s.cliente)} · ${esc(s.canal)} · ${esc(s.tipo_infracao)}</span></div><span class="mut">${fila.length} na fila</span></div>
     <div class="caso">
-      <div><p class="desc">${esc(s.resumo_ia || "(sem texto)")}</p>
-        <dl class="campos"><dt>Prioridade</dt><dd>${esc(s.prioridade)}</dd><dt>Infrator</dt><dd>${esc(p.infrator_tipo || "—")}</dd><dt>Reincidências</dt><dd>${esc(p.reincidencias ?? "—")}</dd><dt>URL</dt><dd>${esc(p.url || "—")}</dd><dt>Regras</dt><dd>${esc((s.motivos || []).join("; ") || "nenhuma regra obrigatória: N1")}</dd></dl></div>
+      <div><div class="mut">Descrição do caso (texto original)</div><p class="desc">${esc(c.descricao || "(sem texto)")}</p>
+        <dl class="campos"><dt>Cliente</dt><dd>${esc(s.cliente)} (${esc(c.plano)})</dd><dt>Infrator</dt><dd>${esc(c.infrator_tipo || "—")}</dd><dt>Reincidências</dt><dd>${esc(c.reincidencias ?? "—")}${c.reabertura === "sim" ? " · reabertura" : ""}</dd><dt>URL</dt><dd>${esc(c.url_infracao || "—")}</dd><dt>Evidência</dt><dd>print ${esc(c.evidencia_print)} · captura ${esc(c.data_captura)} · entrada ${esc(c.data_entrada)}</dd><dt>Regras</dt><dd>${esc((s.motivos || []).join("; ") || "nenhuma regra obrigatória: N1")}</dd></dl></div>
       <div class="sugestao" style="--c:var(--${n2 ? "n2" : "n1"});--cc:var(--${n2 ? "n2" : "n1"}-claro)">
         <div class="mut">Sugestão</div><div class="dest">${esc(d)}</div>
         <div class="mut" style="margin-top:6px">IA: ${esc(sinais.join(", ") || "sem sinais de exceção")} · confiança ${s.confianca_ia == null ? "—" : fmt(s.confianca_ia, 2)}</div>
+        ${s.resumo_ia ? `<div class="mut" style="margin-top:6px">Resumo da IA: ${esc(s.resumo_ia)}</div>` : ""}
         ${(s.alertas || []).map(a => `<div class="alerta">${esc(a)}</div>`).join("")}
       </div>
     </div>
@@ -328,7 +329,7 @@ $("#medir").onclick = async () => {
       ["Inválidos que chegam ao analista", a.invalidos_que_chegam_ao_analista, 0],
       ["Toques humanos na triagem", a.toques_humanos_triagem, d.toques_humanos_triagem]];
     const t = r.tempos, tempo = t.media_triagem_manual_s != null
-      ? `<table><tr><th></th><th>Antes (sem sugestão)</th><th>Depois (revisão)</th></tr><tr><td>Segundos por decisão (média)</td><td>${fmt(t.media_triagem_manual_s)}</td><td>${fmt(t.media_revisao_s)}</td></tr><tr><td>Segundos humanos na amostra</td><td>${fmt(t.segundos_humanos_amostra_antes, 0)}</td><td>${fmt(t.segundos_humanos_amostra_depois, 0)}</td></tr></table><p class="mut">${esc(t.status)}. ${t.casos_cronometrados_manual} casos na linha de base, ${t.revisoes_cronometradas} revisões.</p>`
+      ? `<table><tr><th></th><th>Antes (sem sugestão)</th><th>Depois (revisão)</th></tr><tr><td>Segundos por decisão (média)</td><td>${fmt(t.media_triagem_manual_s)}</td><td>${fmt(t.media_revisao_s)}</td></tr><tr><td>Acerto contra o gabarito</td><td>${esc(t.acerto_linha_base)}</td><td>${esc(t.acerto_revisao)}</td></tr><tr><td>Decisões em menos de 2 s</td><td>${t.decisoes_manuais_abaixo_de_2s}</td><td>${t.revisoes_abaixo_de_2s}</td></tr>${t.comparacao_valida ? `<tr><td>Segundos humanos na amostra</td><td>${fmt(t.segundos_humanos_amostra_antes, 0)}</td><td>${fmt(t.segundos_humanos_amostra_depois, 0)}</td></tr>` : ""}</table><p class="${t.comparacao_valida ? "mut" : "ruim"}">${esc(t.status)}.</p>`
       : `<p class="mut">Tempo ainda não medido: faça a Linha de base e a Fila de revisão.</p>`;
     const cor = r.veredito.startsWith("SUCESSO") ? "ok" : r.veredito.startsWith("FALHA") ? "risco" : "alerta";
     const nomes = {n2_perdidos_auto: "Nenhum caso de N2 em automático para N1", erro_auto: "Erro no automático ≤ 3%", acuracia_final: "Acerto final ≥ 97%", toques_humanos: "Toques humanos ≤ 40% da base", invalidos: "100% dos inválidos devolvidos"};

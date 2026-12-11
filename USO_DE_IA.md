@@ -6,7 +6,7 @@
 |---|---|---|
 | Análise do case, cálculos, código, dados fictícios, testes e documentação | Claude (Anthropic), modelo Claude Opus 5.5, no app Claude, com execução de código em ambiente isolado | 08/12/2026 |
 | Etapa de IA dentro do protótipo (opcional) | API da Anthropic, modelo configurável em `ANTHROPIC_MODEL` (padrão `claude-haiku-5-5`), prompt em `prompts/triagem_llm.md` | – |
-| Etapa de IA via agente (opcional) | Muse, conectado ao servidor MCP do projeto (`src/mcp_server.py`); modelo registrado em `dados/respostas_llm.json` | – |
+| Etapa de IA via agente (opcional) | Muse, conectado ao servidor MCP do projeto (`src/mcp_server.py`); modelo registrado em `dados/respostas_llm_prompt_v2.json` e `_v3.json` | 09/12/2026 |
 | Etapa de IA na demonstração padrão | **Provedor simulado** (`src/llm.py`), sem LLM, para rodar sem custo e sem rede | – |
 
 O LLM ajudou a construir; ele não está presente em toda execução. Os cálculos de capacidade são determinísticos e
@@ -21,8 +21,18 @@ não passam por LLM.
 | 3. Simulador | Calcular capacidade, saldo, fila e pessoas necessárias a partir de um JSON de parâmetros | `src/simulador.py` + relatórios |
 | 4. Triagem | Validação, regras, sinais do LLM, trava de conflito, revisão humana, log e exportação idempotente | `src/triagem.py`, `src/llm.py` |
 | 5. Dados | 34 casos fictícios cobrindo padrão, exceções, inválidos e casos difíceis, com gabarito | `src/dados_ficticios.py` |
-| 6. Testes | Os 5 cenários mínimos do case + kill switch + contas de capacidade | `tests/` (33 testes) |
+| 6. Testes | Os 5 cenários mínimos do case + kill switch + contas de capacidade | `tests/` (34 testes) |
 | 7. Documentação | README, PROJETO, TESTES e este arquivo | Arquivos `.md` |
+
+Trechos literais de pedidos de construção (meus) e das respostas do assistente:
+
+| Momento | Meu pedido (literal) | Trecho da resposta do assistente |
+|---|---|---|
+| Início | "Vamos seguir a mesma lógica do iFood e nos preparar pra esse case" | "O N2 já é gargalo hoje: a fila de 180 cresce cerca de 30 casos por semana." |
+| Teste de estresse | "antes de subir, quero estressar todas alternativas" | "Achei um bug. Se a versão da regra mudar, o mesmo caso é exportado de novo e fica duplicado no sistema." |
+| LLM real | "Não conseguimos fazer algo mais 'profissional' como uma aplicação, com frontend e no backend chamando o muse por mcp?" | "Pelo MCP, quem chama é o agente. O Muse se conectaria a um servidor MCP da aplicação e chamaria as ferramentas dela." |
+| Resultado do v2 | "retorno do muse" | "Com o LLM real, a solução reprovou num dos critérios. [...] 5 casos eram produto falsificado à venda que o modelo leu como risco ao consumidor." |
+| Revisão externa | "Tivemos esse retorno após rodada feita e testada pelo Fred" | "Ele está certo: a sua linha de base acertou 1 de 15 casos. A comparação de tempo do jeito que está não se sustenta." |
 
 Trecho do prompt usado na etapa de IA do protótipo (completo em `prompts/triagem_llm.md`):
 
@@ -59,6 +69,8 @@ e o LLM real acertou nas duas versões.
 | 6d | Validar a melhoria só na amostra | **Corrigido** | Conjunto de validação com 20 casos novos | `dados/casos_validacao.csv` |
 | 6e | Prompt v3 | **Aceito** | Revisão na amostra 50% → 26%; acerto 100% nos 20 casos novos; 0 erro automático | TESTES.md 4c |
 | 6f | Mudar o critério de esforço depois de ver a validação a 50% | **Rejeitado** | Critério mantido; proposta de separar revisão evitável e necessária só para o piloto | TESTES.md 4c, item 5 |
+| 6g | Medição de tempo de 09/12 (linha de base só com casos padrão; tela de revisão mostrando o resumo do LLM) | **Invalidada** após revisão externa | Linha de base estratificada e pontuada, tela com a descrição original, checagem de validade da medição | TESTES.md, seção Tempo; `test_10` |
+| 6h | Correção humana mantinha playbook e pacote de passagem antigos | **Corrigido** (revisão externa) | Encaminhamento recalculado após a decisão; só casos em revisão aceitam decisão | `test_10` |
 | 7 | Proposta preliminar de 7 + 7 | **Rejeitado** como recomendação | 10/11 agora; N1 até 7 só após piloto; N2 sem redução | `saidas/capacidade_proposta_7x7.md` |
 
 ## Revisão do autor
@@ -84,11 +96,14 @@ Usei o Claude como parceiro de construção e o Muse Spark como LLM da triagem. 
 **O que foi conferido**
 - Capacidade do N2 hoje, conferível à mão: 40 h × 60 × 65% = 1.560 min; 9 × 1.560 ÷ (3 × 12) = 390 casos/semana,
   contra 420 entradas (saldo −30).
-- 33 testes automatizados aprovados (`python -m pytest -q`).
+- 34 testes automatizados aprovados (`python -m pytest -q`).
 - Linha de base e revisão feitas por mim na aplicação, seguindo `GUIA_TRIAGEM.md`, como um analista recém-treinado:
-  15 casos triados sem sugestão (média de 12,3 s por decisão) e 9 revisões de sugestão do prompt v3 (média de 7,3 s),
-  nenhuma sugestão corrigida. Resultado pelos critérios fixados antes: sucesso na amostra.
-  Uma pessoa e amostra pequena: serve para comparar, não para projetar.
+  a primeira medição (15 casos sem sugestão a 12,3 s e 9 revisões a 7,3 s) foi invalidada por uma revisão externa:
+  a linha de base só tinha casos padrão e acertou 1 de 15, e a tela de revisão mostrava o resumo do LLM em vez da
+  descrição original. Corrigimos o código e refizemos a medição (TESTES.md, seção Tempo). Uma pessoa e amostra
+  pequena: serve para comparar, não para projetar.
+- Pedi uma revisão independente do repositório a um amigo arquiteto (Fred), que encontrou esses e outros defeitos;
+  as correções estão no histórico de 11/12.
 
 **O que ainda não está validado**
 - Tempo por ação na operação real, gabarito feito por outra pessoa e proporção real de casos com sinal só no texto.

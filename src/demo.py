@@ -15,7 +15,12 @@ def passo(t):
 
 
 def main():
-    shutil.rmtree(SAIDAS, ignore_errors=True)
+    # Apaga só o que esta demonstração gera de novo; o resto de saidas/ (ex.: pytest.txt, medição feita na
+    # aplicação) e a pasta evidencias/ ficam intactos.
+    for f in ("sugestoes.json", "sugestoes.csv", "fila_revisao.csv", "decisoes.jsonl", "integracao_sistema.json"):
+        (SAIDAS / f).unlink(missing_ok=True)
+    for d in ("volume", "teste_ia_indisponivel", "teste_kill_switch"):
+        shutil.rmtree(SAIDAS / d, ignore_errors=True)
     passo("1. Capacidade: cenários do case")
     simulador.main(["--saida", str(SAIDAS / "capacidade.md")])
     simulador.main(["--equipe", "N1=7,N2=7", "--saida", str(SAIDAS / "capacidade_proposta_7x7.md")])

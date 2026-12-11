@@ -34,6 +34,8 @@ def minutos_disponiveis(p: dict) -> float:
 
 def capacidade_casos(pessoas: float, acoes_por_caso: float, min_por_acao: float, min_disp: float) -> float:
     """Casos/semana = pessoas x min disponíveis / (ações por caso x min por ação)."""
+    if pessoas <= 0 or acoes_por_caso <= 0 or min_por_acao <= 0:
+        raise ValueError("pessoas, ações por caso e minutos por ação precisam ser maiores que zero")
     return pessoas * min_disp / (acoes_por_caso * min_por_acao)
 
 
@@ -216,6 +218,9 @@ def main(argv: list[str] | None = None) -> None:
     ap.add_argument("--saida", default=str(SAIDAS / "capacidade.md"))
     a = ap.parse_args(argv)
     p = carregar_parametros(Path(a.params))
+    for nivel, n in (_parse_equipe(a.equipe) or {}).items():
+        if n <= 0:
+            ap.error(f"equipe do {nivel} precisa ser maior que zero")
     texto = relatorio(p, _parse_equipe(a.equipe), a.desvio_n2, a.pico)
     Path(a.saida).parent.mkdir(parents=True, exist_ok=True)
     Path(a.saida).write_text(texto, encoding="utf-8")

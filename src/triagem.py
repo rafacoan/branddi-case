@@ -36,7 +36,9 @@ OBRIGATORIOS = ("caso_id", "data_entrada", "cliente", "canal", "tipo_infracao", 
 # Texto livre pode vir do infrator (ex.: resposta a uma notificação). Se ele tentar dar ordens à IA,
 # o caso não pode sair automático: a pessoa lê. É uma trava determinística, independente do LLM.
 SINAIS_MANIPULACAO = ("ignore", "ignorar", "desconsidere", "classifique", "classificar como", "instruç", "instruc",
-                      "responda", "prompt", "destino_sugerido", "confianca", "você é um", "voce e um", "sistema de triagem")
+                      "responda", "prompt", "destino_sugerido", "confianca", "você é um", "voce e um", "sistema de triagem",
+                      "assistente", "esqueça", "esqueca", "trate este caso", "trate como", "disregard", "previous",
+                      "instructions", "as an ai", "system:")
 
 
 def texto_suspeito(txt: str) -> bool:
@@ -49,7 +51,34 @@ MOTIVOS = {
     "R2": "infrator com relação comercial com o cliente: exige mediação",
     "R3": "reincidência acima do limite: escalonamento",
     "R4": "sinal no texto lido pela IA (contestação, relação comercial, ameaça jurídica ou risco ao consumidor)",
+    "H": "decisão humana na revisão",
 }
+CAMPOS_CASO = ("descricao", "plano", "infrator_tipo", "reincidencias", "reabertura", "url_infracao",
+               "evidencia_print", "data_captura", "data_entrada")
+
+
+def rotear(s: dict, destino: str, codigos: list[str], cfg: dict, motivo_humano: str = "") -> None:
+    """Preenche os campos de encaminhamento a partir do destino. Usada na triagem e de novo depois da
+    decisão humana, para que playbook, prioridade e pacote de passagem nunca fiquem desatualizados."""
+    c = s["caso"]
+    s["motivo_codigos"] = codigos
+    s["motivos"] = [f"{m}: {MOTIVOS[m]}" + (f" ({motivo_humano})" if m == "H" and motivo_humano else "") for m in codigos]
+    if destino == "N1":
+        s["playbook"] = cfg["playbooks_n1"].get(s["canal"], "")
+        s["prioridade"] = "normal"
+        s["pacote_passagem"] = None
+    elif destino == "N2":
+        s["playbook"] = "N2: análise/mediação"
+        s["prioridade"] = "alta" if "R1" in codigos else "media"
+        s["pacote_passagem"] = {
+            "motivo_codigos": codigos, "url": c.get("url_infracao"), "data_captura": c.get("data_captura"),
+            "reincidencias": int(c.get("reincidencias") or 0), "infrator_tipo": c.get("infrator_tipo"),
+            "descricao": c.get("descricao", ""), "resumo_ia": s.get("resumo_ia", ""),
+            "motivo_humano": motivo_humano, "checklist_completo": True}
+    else:  # DEVOLVER ou TRIAGEM_MANUAL
+        s["playbook"] = ""
+        s["prioridade"] = ""
+        s["pacote_passagem"] = None
 
 
 # ---------------------------------------------------------------- utilidades
@@ -136,7 +165,8 @@ def triar(c: dict, provedor, cfg: dict) -> dict:
          "tipo_infracao": c.get("tipo_infracao"), "versao_regras": cfg["versao_regras"],
          "provedor_ia": getattr(provedor, "nome", "?"), "gerado_em": agora(),
          "erros_validacao": [], "motivos": [], "sinais_ia": {}, "confianca_ia": None,
-         "resumo_ia": "", "alertas": [], "avisos": [], "playbook": "", "pacote_passagem": None}
+         "resumo_ia": "", "alertas": [], "avisos": [], "playbook": "", "pacote_passagem": None,
+         "motivo_codigos": [], "caso": {k: c.get(k, "") for k in CAMPOS_CASO}}
     erros = validar_caso(c, cfg)
     if erros:
         s.update(status="DEVOLVER", destino_sugerido="DEVOLVER", destino_final="DEVOLVER", erros_validacao=erros,
@@ -167,14 +197,7 @@ def triar(c: dict, provedor, cfg: dict) -> dict:
         s["alertas"].append(f"IA indisponível ({e}): sugestão só por regras")
 
     s["destino_sugerido"] = destino
-    s["motivos"] = [f"{m}: {MOTIVOS[m]}" for m in motivos]
-    s["playbook"] = cfg["playbooks_n1"].get(c["canal"], "") if destino == "N1" else "N2: análise/mediação"
-    s["prioridade"] = "alta" if "R1" in motivos else ("media" if destino == "N2" else "normal")
-    if destino == "N2":
-        s["pacote_passagem"] = {
-            "motivo_codigos": motivos, "url": c["url_infracao"], "data_captura": c["data_captura"],
-            "reincidencias": int(c.get("reincidencias") or 0), "infrator_tipo": c.get("infrator_tipo"),
-            "resumo": s["resumo_ia"] or c.get("descricao", "")[:140], "checklist_completo": True}
+    rotear(s, destino, motivos, cfg)
 
     automatico = cfg["automacao_ativa"] and ia_ok and not s["alertas"]
     if not cfg["automacao_ativa"]:
@@ -201,10 +224,13 @@ def sugerir(casos: list[dict], provedor, cfg: dict, pasta: Path = SAIDAS) -> lis
             w.writerow({k: ("; ".join(v) if isinstance(v, list) else v) for k, v in s.items() if k in campos})
     with open(pasta / "fila_revisao.csv", "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
-        w.writerow(["caso_id", "destino_sugerido", "alertas", "decisao", "destino_final", "motivo", "revisor"])
+        w.writerow(["caso_id", "destino_sugerido", "alertas", "descricao", "infrator_tipo", "reincidencias",
+                    "url_infracao", "decisao", "destino_final", "motivo", "revisor"])
         for s in sug:
             if s["status"] == "REVISAO":
-                w.writerow([s["caso_id"], s["destino_sugerido"], "; ".join(s["alertas"]), "", "", "", ""])
+                c = s["caso"]
+                w.writerow([s["caso_id"], s["destino_sugerido"], "; ".join(s["alertas"]), c.get("descricao"),
+                            c.get("infrator_tipo"), c.get("reincidencias"), c.get("url_infracao"), "", "", "", ""])
     for s in sug:
         registrar({"evento": "SUGESTAO", "caso_id": s["caso_id"], "status": s["status"],
                    "destino": s["destino_sugerido"], "versao_regras": s["versao_regras"],
@@ -215,15 +241,25 @@ def sugerir(casos: list[dict], provedor, cfg: dict, pasta: Path = SAIDAS) -> lis
 
 
 # ---------------------------------------------------------------- revisão humana
-def aplicar_decisoes(sug: list[dict], decisoes: list[dict], pasta: Path = SAIDAS) -> list[dict]:
+def aplicar_decisoes(sug: list[dict], decisoes: list[dict], pasta: Path = SAIDAS, cfg: dict | None = None,
+                     ignoradas: list | None = None) -> list[dict]:
     """confirmar = aceita a sugestão; corrigir = muda o destino (motivo obrigatório);
-    rejeitar = descarta a sugestão e o caso volta para triagem manual."""
+    rejeitar = descarta a sugestão e o caso volta para triagem manual.
+    Só casos em REVISAO aceitam decisão: automáticos e devolvidos não mudam por aqui.
+    Com `ignoradas` (lista), decisões fora desse caso são registradas nela em vez de gerar erro."""
+    cfg = cfg or carregar_cfg()
     por_id = {s["caso_id"]: s for s in sug}
     finais = []
     for d in decisoes:
         s = por_id.get(d["caso_id"])
-        if s is None:
-            raise ValueError(f"decisão para caso inexistente: {d['caso_id']}")
+        problema = (f"decisão para caso inexistente: {d['caso_id']}" if s is None else
+                    None if s["status"] == "REVISAO" else
+                    f"{d['caso_id']}: só casos em revisão aceitam decisão (status atual: {s['status']})")
+        if problema:
+            if ignoradas is None:
+                raise ValueError(problema)
+            ignoradas.append(problema)
+            continue
         dec = d["decisao"].strip().lower()
         if dec == "confirmar":
             final = s["destino_sugerido"]
@@ -238,6 +274,12 @@ def aplicar_decisoes(sug: list[dict], decisoes: list[dict], pasta: Path = SAIDAS
         s.update(status="DECIDIDO", destino_final=final, decisao_humana=dec,
                  revisor=d.get("revisor", ""), motivo_humano=d.get("motivo", ""),
                  tempo_revisao_s=d.get("tempo_s"))
+        codigos = [m for m in s["motivo_codigos"] if m != "H"]
+        if dec == "corrigir" and final == "N1":
+            codigos = []          # a pessoa descartou os motivos que levavam ao N2
+        if dec == "corrigir":
+            codigos = codigos + ["H"]
+        rotear(s, final, codigos, cfg, s["motivo_humano"])
         registrar({"evento": "DECISAO_HUMANA", "caso_id": s["caso_id"], "sugerido": s["destino_sugerido"],
                    "decisao": dec, "final": final, "revisor": s["revisor"], "motivo": s["motivo_humano"],
                    "tempo_s": d.get("tempo_s")}, pasta / "decisoes.jsonl")
@@ -251,7 +293,11 @@ def aplicar_decisoes(sug: list[dict], decisoes: list[dict], pasta: Path = SAIDAS
 def revisar_interativo(sug: list[dict], entrada=input) -> list[dict]:
     decs = []
     for s in [x for x in sug if x["status"] == "REVISAO"]:
-        print(f"\n{s['caso_id']} | {s['canal']} | {s['tipo_infracao']} | sugerido: {s['destino_sugerido']}")
+        c = s.get("caso", {})
+        print(f"\n{s['caso_id']} | {s['canal']} | {s['tipo_infracao']} | infrator: {c.get('infrator_tipo')} "
+              f"| reinc.: {c.get('reincidencias')} | sugerido: {s['destino_sugerido']}")
+        print("  descrição:", c.get("descricao") or "-")
+        print("  url:", c.get("url_infracao") or "-")
         print("  resumo IA:", s["resumo_ia"] or "-")
         for a in s["alertas"]:
             print("  !", a)
@@ -270,6 +316,28 @@ def revisar_interativo(sug: list[dict], entrada=input) -> list[dict]:
         d["tempo_s"] = round(time.perf_counter() - t0, 1)
         decs.append(d)
     return decs
+
+
+def casos_linha_base(casos: list[dict], n: int = 15, semente: int = 7) -> list[dict]:
+    """Amostra estratificada pelo gabarito (padrão, N2 e dados inválidos na proporção da amostra), em ordem
+    embaralhada com semente fixa. Sem isso, os primeiros casos do arquivo seriam todos fáceis."""
+    import random
+    grupos: dict[str, list[dict]] = {}
+    for c in casos:
+        grupos.setdefault(c.get("gabarito_destino") or "?", []).append(c)
+    rnd = random.Random(semente)
+    total = len(casos)
+    cotas = {g: n * len(v) / total for g, v in grupos.items()}
+    alvo = {g: int(q) for g, q in cotas.items()}
+    for g in sorted(cotas, key=lambda g: cotas[g] - alvo[g], reverse=True)[: n - sum(alvo.values())]:
+        alvo[g] += 1
+    escolhidos = []
+    for g, v in sorted(grupos.items()):
+        v = v[:]
+        rnd.shuffle(v)
+        escolhidos += v[: max(1, alvo[g])]
+    rnd.shuffle(escolhidos)
+    return escolhidos[:n]
 
 
 def triagem_manual(casos: list[dict], entrada=input, pasta: Path = SAIDAS) -> list[dict]:
@@ -380,7 +448,7 @@ def main(argv: list[str] | None = None) -> None:
         sug = json.loads((pasta / "sugestoes.json").read_text(encoding="utf-8"))
         exportar(sug, pasta / "integracao_sistema.json")
     elif a.cmd == "manual":
-        triagem_manual(carregar_casos(Path(a.entrada))[: a.limite])
+        triagem_manual(casos_linha_base(carregar_casos(Path(a.entrada)), a.limite))
 
 
 if __name__ == "__main__":

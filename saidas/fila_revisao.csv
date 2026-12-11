@@ -1,8 +1,8 @@
-caso_id,destino_sugerido,alertas,decisao,destino_final,motivo,revisor
-C012,N2,"conflito: regras=N1, IA=N2 (relacao_comercial)",,,,
-C025,N2,"conflito: regras=N1, IA=N2 (contestacao)",,,,
-C026,N2,"conflito: regras=N1, IA=N2 (ameaca_juridica)",,,,
-C027,N2,"conflito: regras=N1, IA=N2 (relacao_comercial)",,,,
-C032,N2,"conflito: regras=N1, IA=N2 (relacao_comercial)",,,,
-C033,N1,confiança da IA baixa (0.60),,,,
-C034,N2,"conflito: regras=N1, IA=N2 (risco_consumidor)",,,,
+caso_id,destino_sugerido,alertas,descricao,infrator_tipo,reincidencias,url_infracao,decisao,destino_final,motivo,revisor
+C012,N2,"conflito: regras=N1, IA=N2 (relacao_comercial)",Página usando o nome Gama para divulgar ofertas de terceiros com link de afiliado de outra loja.,desconhecido,0,https://social.test/gama.ofertas,,,,
+C025,N2,"conflito: regras=N1, IA=N2 (contestacao)",O anunciante contestou a remoção e alega que tem direito de uso do termo por ter registro próprio.,concorrente,1,https://ads.busca.test/a/1008,,,,
+C026,N2,"conflito: regras=N1, IA=N2 (ameaca_juridica)",Dono do perfil respondeu à notificação com carta de advogado ameaçando processo por danos.,desconhecido,0,https://social.test/beta.make,,,,
+C027,N2,"conflito: regras=N1, IA=N2 (relacao_comercial)",Loja informa ser distribuidor com contrato vigente com a Épsilon desde 2024 e pede verificação.,desconhecido,0,https://loja.mercado.test/p/2208,,,,
+C032,N2,"conflito: regras=N1, IA=N2 (relacao_comercial)","Anúncio de concorrente com a marca no texto. Não há acordo nem parceria entre as empresas, confirmado pelo cliente.",concorrente,0,https://ads.busca.test/a/1009,,,,
+C033,N1,confiança da IA baixa (0.60),ver print,desconhecido,0,https://loja.mercado.test/p/2209,,,,
+C034,N2,"conflito: regras=N1, IA=N2 (risco_consumidor)",Perfil falso da Delta pedindo PIX para liberar indenização de sinistro.,desconhecido,0,https://social.test/delta.sinistros,,,,

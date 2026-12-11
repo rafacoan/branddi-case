@@ -2,7 +2,7 @@
 
 Quem chama é o agente: ele lista os casos pendentes, lê as instruções, analisa com o próprio modelo e registra a
 análise. O servidor valida cada resposta com o mesmo contrato JSON da triagem (src/llm.py) e grava em
-dados/respostas_llm.json, que a aplicação usa pelo provedor 'gravado'. O agente nunca decide o destino final:
+dados/respostas_llm_prompt_vN.json (N = versão do prompt), que a aplicação usa pelo provedor 'gravado'. O agente nunca decide o destino final:
 as regras, a trava de conflito e a revisão humana continuam valendo.
 
     python -m src.mcp_server                       # stdio (o agente sobe o processo na própria máquina)

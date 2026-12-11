@@ -20,8 +20,8 @@ from pydantic import BaseModel
 from . import simulador
 from .llm import FalhaLLM, arquivos_respostas, obter_provedor
 from .medicao import medir
-from .triagem import (RAIZ, SAIDAS, aplicar_decisoes, carregar_casos, carregar_cfg, exportar, registrar,
-                      sugerir)
+from .triagem import (RAIZ, SAIDAS, aplicar_decisoes, carregar_casos, carregar_cfg, casos_linha_base, exportar,
+                      registrar, sugerir)
 
 WEB = RAIZ / "web"
 CASOS = RAIZ / "dados" / "casos_amostra.csv"
@@ -30,7 +30,10 @@ BASE = SAIDAS / "linha_base_manual.json"
 CAMPOS_DEC = ["caso_id", "decisao", "destino_final", "motivo", "revisor", "tempo_s"]
 
 app = FastAPI(title="Triagem Branddi (case)")
+ESTADO_ARQ = SAIDAS / "estado_app.json"
 ESTADO = {"automacao_ativa": carregar_cfg()["automacao_ativa"], "provedor": "simulado", "conjunto": "amostra"}
+if ESTADO_ARQ.exists():   # o kill switch sobrevive a reinício da aplicação
+    ESTADO.update(json.loads(ESTADO_ARQ.read_text(encoding="utf-8")))
 
 
 # ------------------------------------------------------------------ util
@@ -73,6 +76,8 @@ class Automacao(BaseModel):
 @app.post("/api/automacao")
 def automacao(a: Automacao):
     ESTADO["automacao_ativa"] = a.ativa
+    SAIDAS.mkdir(parents=True, exist_ok=True)
+    ESTADO_ARQ.write_text(json.dumps({"automacao_ativa": a.ativa}), encoding="utf-8")
     registrar({"evento": "KILL_SWITCH", "automacao_ativa": a.ativa, "origem": "app"}, SAIDAS / "decisoes.jsonl")
     return ESTADO
 
@@ -92,8 +97,7 @@ def triagem(t: Triagem):
     except (FalhaLLM, KeyError) as e:
         raise HTTPException(400, f"provedor indisponível: {e}")
     ESTADO["provedor"] = t.provedor
-    for f in ("sugestoes.json", "integracao_sistema.json"):
-        (SAIDAS / f).unlink(missing_ok=True)
+    (SAIDAS / "sugestoes.json").unlink(missing_ok=True)
     DECISOES_UI.unlink(missing_ok=True)
     ESTADO["conjunto"] = t.conjunto
     return sugerir(carregar_casos(_conj(t.conjunto)), prov, cfg, SAIDAS)
@@ -145,7 +149,7 @@ def exportar_api():
 @app.get("/api/linha-base/casos")
 def base_casos(limite: int = 15):
     ocultar = {"gabarito_destino", "gabarito_motivo"}
-    return [{k: v for k, v in c.items() if k not in ocultar} for c in carregar_casos(CASOS)[:limite]]
+    return [{k: v for k, v in c.items() if k not in ocultar} for c in casos_linha_base(carregar_casos(CASOS), limite)]
 
 
 class Base(BaseModel):
@@ -203,7 +207,12 @@ def capacidade(c: Capacidade):
                 p["niveis"][n].update(campos)
         else:
             p[k] = v
-    cen = [r.__dict__ for r in simulador.cenarios_do_case(p, c.pico)]
+    try:
+        cen = [r.__dict__ for r in simulador.cenarios_do_case(p, c.pico)]
+        if any(v <= 0 for v in c.equipe.values()):
+            raise ValueError("equipe precisa ser maior que zero")
+    except ValueError as e:
+        raise HTTPException(400, str(e))
     filas = {}
     for n, pessoas in c.equipe.items():
         cfg = p["niveis"][n]
