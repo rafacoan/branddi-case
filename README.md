@@ -152,6 +152,10 @@ C025,2026-12-04,Alfa Calçados,padrao,busca_paga,uso_marca_anuncio,concorrente,h
 ```
 
 Campos obrigatórios: `caso_id, data_entrada, cliente, canal, tipo_infracao, url_infracao, evidencia_print, data_captura`.
+
+Vocabulário: `uso_marca_anuncio` em `busca_paga` corresponde a *brand bidding*; `revenda_nao_autorizada` a *seller não
+autorizado*; `phishing` e o sinal `risco_consumidor` a *golpes*; a "notificação/denúncia" dos playbooks é o pedido de
+*takedown* à plataforma. O canal `app` é hipotético, incluído só para testar regras por canal.
 Validações: URL com http(s) e domínio; print = `sim`; captura até 30 dias antes da entrada e não posterior a ela;
 canal e tipo dentro das listas; reincidência numérica. A coluna `gabarito_destino` só é usada pela medição.
 

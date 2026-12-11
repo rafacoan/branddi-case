@@ -62,7 +62,7 @@ Fila (12 semanas, `saidas/capacidade.md`):
 
 | | N1 | N2 | Justificativa |
 |---|---|---|---|
-| SLA de conclusão | 2 dias úteis | 5 dias úteis | N1 é tratativa padronizada com playbook; N2 depende de terceiros (mediação, resposta do infrator, jurídico). |
+| SLA de conclusão | 2 dias úteis | 5 dias úteis | N1 é tratativa padronizada com playbook; N2 depende de terceiros (mediação, resposta do infrator, jurídico). O relógio pausa enquanto o caso aguarda decisão do cliente (ex.: qual ação tomar num caso de brand bidding) ou resposta da plataforma, e essa espera é medida à parte. |
 | Fila-alvo | 0,5 dia útil de entradas = 80 casos | 1 dia útil = 84 casos | A espera em fila deve consumir no máximo 25% (N1) e 20% (N2) do SLA, deixando o resto para execução e variabilidade. |
 | Excesso a reduzir | 140 − 80 = 60 | 180 − 84 = 96 | |
 | Janela de redução | 4 semanas (15 casos/sem extras) | 4 semanas (24 casos/sem extras) | Curta o bastante para estabilizar antes do crescimento; longa o bastante para não exigir hora extra. |
